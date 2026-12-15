@@ -1,0 +1,150 @@
+{
+  "style": "Informal second person singular, as in Apple's Polish iOS (Stuknij, Twoje). Buttons use the imperative (Zachowaj, Usuń, Anuluj); confirmation questions use the infinitive (Usunąć budżet?). Status adjectives agree with transakcja (zaksięgowana, oczekująca, uzgodniona); home/default currency is always waluta główna.",
+  "terms": {
+    "account": {
+      "note": "A place money is kept: bank account, card, cash, and so on",
+      "translation": "konto"
+    },
+    "assets": {
+      "translation": "aktywa"
+    },
+    "attribute": {
+      "note": "A custom field the user adds to a category",
+      "translation": "atrybut"
+    },
+    "backup": {
+      "note": "Noun: a saved copy of the user's data",
+      "translation": "kopia zapasowa"
+    },
+    "balance": {
+      "note": "The amount in an account",
+      "translation": "saldo"
+    },
+    "budget": {
+      "note": "A spending limit for a period",
+      "translation": "budżet"
+    },
+    "card issuer": {
+      "note": "The card's brand, such as Visa or Mastercard",
+      "translation": "wydawca karty"
+    },
+    "cash": {
+      "translation": "gotówka"
+    },
+    "category": {
+      "note": "Spending or income group, may be nested",
+      "translation": "kategoria"
+    },
+    "cleared": {
+      "note": "Transaction status: the bank has processed it",
+      "translation": "zaksięgowana"
+    },
+    "credit card": {
+      "translation": "karta kredytowa"
+    },
+    "credit limit": {
+      "translation": "limit kredytowy"
+    },
+    "currency": {
+      "translation": "waluta"
+    },
+    "debit card": {
+      "translation": "karta debetowa"
+    },
+    "exchange rate": {
+      "translation": "kurs wymiany"
+    },
+    "expense": {
+      "translation": "wydatek"
+    },
+    "filter": {
+      "translation": "filtr"
+    },
+    "income": {
+      "translation": "przychód"
+    },
+    "liabilities": {
+      "translation": "zobowiązania"
+    },
+    "location": {
+      "note": "Where a transaction happened",
+      "translation": "miejsce"
+    },
+    "net worth": {
+      "note": "Assets minus liabilities",
+      "translation": "majątek netto"
+    },
+    "opening balance": {
+      "note": "The amount an account starts with",
+      "translation": "saldo początkowe"
+    },
+    "payee": {
+      "note": "Who was paid, or who paid the user",
+      "translation": "kontrahent"
+    },
+    "pending": {
+      "note": "Transaction status: not yet processed",
+      "translation": "oczekująca"
+    },
+    "project": {
+      "note": "A user-defined tag that groups transactions across categories",
+      "translation": "projekt"
+    },
+    "receipt": {
+      "note": "Proof of a purchase, from a shop",
+      "translation": "paragon"
+    },
+    "reconcile": {
+      "note": "Verb: confirm a transaction against the bank's statement",
+      "translation": "uzgodnić"
+    },
+    "reconciled": {
+      "note": "Transaction status: confirmed against a statement",
+      "translation": "uzgodniona"
+    },
+    "recurring": {
+      "note": "Adjective: repeating on a schedule",
+      "translation": "cykliczny"
+    },
+    "report": {
+      "note": "A chart or summary of spending",
+      "translation": "raport"
+    },
+    "restore": {
+      "note": "Verb: bring data back from a backup",
+      "translation": "przywrócić"
+    },
+    "scheduled": {
+      "note": "Adjective: a transaction set to happen at a future date",
+      "translation": "zaplanowany"
+    },
+    "split": {
+      "note": "Noun: one transaction divided across several categories",
+      "translation": "podział"
+    },
+    "statement": {
+      "note": "A document from the bank listing transactions",
+      "translation": "wyciąg"
+    },
+    "sync": {
+      "note": "Keeping data the same across the user's devices",
+      "translation": "synchronizacja"
+    },
+    "template": {
+      "note": "A saved transaction to reuse",
+      "translation": "szablon"
+    },
+    "transaction": {
+      "note": "One recorded money movement",
+      "translation": "transakcja"
+    },
+    "transfer": {
+      "note": "Noun: money moved between two of the user's own accounts",
+      "translation": "przelew"
+    },
+    "unreconciled": {
+      "note": "Transaction status: not yet confirmed",
+      "translation": "nieuzgodniona"
+    }
+  }
+}

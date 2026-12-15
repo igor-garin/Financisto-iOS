@@ -1,0 +1,150 @@
+{
+  "style": "Polite and concise, as in Apple's Simplified Chinese; use 您 only where a pronoun is needed. Use full-width Chinese punctuation. Follow Apple's spacing between Chinese and Latin text or numbers. Counts have one plural form.",
+  "terms": {
+    "account": {
+      "note": "A place money is kept: bank account, card, cash, and so on",
+      "translation": "账户"
+    },
+    "assets": {
+      "translation": "资产"
+    },
+    "attribute": {
+      "note": "A custom field the user adds to a category",
+      "translation": "属性"
+    },
+    "backup": {
+      "note": "Noun: a saved copy of the user's data",
+      "translation": "备份"
+    },
+    "balance": {
+      "note": "The amount in an account",
+      "translation": "余额"
+    },
+    "budget": {
+      "note": "A spending limit for a period",
+      "translation": "预算"
+    },
+    "card issuer": {
+      "note": "The card's brand, such as Visa or Mastercard",
+      "translation": "发卡机构"
+    },
+    "cash": {
+      "translation": "现金"
+    },
+    "category": {
+      "note": "Spending or income group, may be nested",
+      "translation": "分类"
+    },
+    "cleared": {
+      "note": "Transaction status: the bank has processed it",
+      "translation": "已结算"
+    },
+    "credit card": {
+      "translation": "信用卡"
+    },
+    "credit limit": {
+      "translation": "信用额度"
+    },
+    "currency": {
+      "translation": "货币"
+    },
+    "debit card": {
+      "translation": "借记卡"
+    },
+    "exchange rate": {
+      "translation": "汇率"
+    },
+    "expense": {
+      "translation": "支出"
+    },
+    "filter": {
+      "translation": "筛选"
+    },
+    "income": {
+      "translation": "收入"
+    },
+    "liabilities": {
+      "translation": "负债"
+    },
+    "location": {
+      "note": "Where a transaction happened",
+      "translation": "地点"
+    },
+    "net worth": {
+      "note": "Assets minus liabilities",
+      "translation": "净资产"
+    },
+    "opening balance": {
+      "note": "The amount an account starts with",
+      "translation": "期初余额"
+    },
+    "payee": {
+      "note": "Who was paid, or who paid the user",
+      "translation": "交易对方"
+    },
+    "pending": {
+      "note": "Transaction status: not yet processed",
+      "translation": "待处理"
+    },
+    "project": {
+      "note": "A user-defined tag that groups transactions across categories",
+      "translation": "项目"
+    },
+    "receipt": {
+      "note": "Proof of a purchase, from a shop",
+      "translation": "收据"
+    },
+    "reconcile": {
+      "note": "Verb: confirm a transaction against the bank's statement",
+      "translation": "对账"
+    },
+    "reconciled": {
+      "note": "Transaction status: confirmed against a statement",
+      "translation": "已对账"
+    },
+    "recurring": {
+      "note": "Adjective: repeating on a schedule",
+      "translation": "重复"
+    },
+    "report": {
+      "note": "A chart or summary of spending",
+      "translation": "报表"
+    },
+    "restore": {
+      "note": "Verb: bring data back from a backup",
+      "translation": "恢复"
+    },
+    "scheduled": {
+      "note": "Adjective: a transaction set to happen at a future date",
+      "translation": "已计划"
+    },
+    "split": {
+      "note": "Noun: one transaction divided across several categories",
+      "translation": "拆分"
+    },
+    "statement": {
+      "note": "A document from the bank listing transactions",
+      "translation": "对账单"
+    },
+    "sync": {
+      "note": "Keeping data the same across the user's devices",
+      "translation": "同步"
+    },
+    "template": {
+      "note": "A saved transaction to reuse",
+      "translation": "模板"
+    },
+    "transaction": {
+      "note": "One recorded money movement",
+      "translation": "交易"
+    },
+    "transfer": {
+      "note": "Noun: money moved between two of the user's own accounts",
+      "translation": "转账"
+    },
+    "unreconciled": {
+      "note": "Transaction status: not yet confirmed",
+      "translation": "未对账"
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "style": "Neutral and businesslike, as in Apple's Russian. Buttons use the infinitive (Сохранить). Avoid addressing the user with ты; use вы where it can't be avoided. Use ё in счёт and отчёт.",
+  "terms": {
+    "account": {
+      "note": "A place money is kept: bank account, card, cash, and so on",
+      "translation": "счёт"
+    },
+    "assets": {
+      "translation": "активы"
+    },
+    "attribute": {
+      "note": "A custom field the user adds to a category",
+      "translation": "атрибут"
+    },
+    "backup": {
+      "note": "Noun: a saved copy of the user's data",
+      "translation": "резервная копия"
+    },
+    "balance": {
+      "note": "The amount in an account",
+      "translation": "остаток"
+    },
+    "budget": {
+      "note": "A spending limit for a period",
+      "translation": "бюджет"
+    },
+    "card issuer": {
+      "note": "The card's brand, such as Visa or Mastercard",
+      "translation": "платёжная система"
+    },
+    "cash": {
+      "translation": "наличные"
+    },
+    "category": {
+      "note": "Spending or income group, may be nested",
+      "translation": "категория"
+    },
+    "cleared": {
+      "note": "Transaction status: the bank has processed it",
+      "translation": "проведено"
+    },
+    "credit card": {
+      "translation": "кредитная карта"
+    },
+    "credit limit": {
+      "translation": "кредитный лимит"
+    },
+    "currency": {
+      "translation": "валюта"
+    },
+    "debit card": {
+      "translation": "дебетовая карта"
+    },
+    "exchange rate": {
+      "translation": "курс валюты"
+    },
+    "expense": {
+      "translation": "расход"
+    },
+    "filter": {
+      "translation": "фильтр"
+    },
+    "income": {
+      "translation": "доход"
+    },
+    "liabilities": {
+      "translation": "обязательства"
+    },
+    "location": {
+      "note": "Where a transaction happened",
+      "translation": "место"
+    },
+    "net worth": {
+      "note": "Assets minus liabilities",
+      "translation": "чистая стоимость активов"
+    },
+    "opening balance": {
+      "note": "The amount an account starts with",
+      "translation": "начальный остаток"
+    },
+    "payee": {
+      "note": "Who was paid, or who paid the user",
+      "translation": "контрагент"
+    },
+    "pending": {
+      "note": "Transaction status: not yet processed",
+      "translation": "в обработке"
+    },
+    "project": {
+      "note": "A user-defined tag that groups transactions across categories",
+      "translation": "проект"
+    },
+    "receipt": {
+      "note": "Proof of a purchase, from a shop",
+      "translation": "чек"
+    },
+    "reconcile": {
+      "note": "Verb: confirm a transaction against the bank's statement",
+      "translation": "сверить"
+    },
+    "reconciled": {
+      "note": "Transaction status: confirmed against a statement",
+      "translation": "сверено"
+    },
+    "recurring": {
+      "note": "Adjective: repeating on a schedule",
+      "translation": "повторяющийся"
+    },
+    "report": {
+      "note": "A chart or summary of spending",
+      "translation": "отчёт"
+    },
+    "restore": {
+      "note": "Verb: bring data back from a backup",
+      "translation": "восстановить"
+    },
+    "scheduled": {
+      "note": "Adjective: a transaction set to happen at a future date",
+      "translation": "запланированный"
+    },
+    "split": {
+      "note": "Noun: one transaction divided across several categories",
+      "translation": "разбивка"
+    },
+    "statement": {
+      "note": "A document from the bank listing transactions",
+      "translation": "выписка"
+    },
+    "sync": {
+      "note": "Keeping data the same across the user's devices",
+      "translation": "синхронизация"
+    },
+    "template": {
+      "note": "A saved transaction to reuse",
+      "translation": "шаблон"
+    },
+    "transaction": {
+      "note": "One recorded money movement. A line of an imported bank statement is an операция, not a транзакция",
+      "translation": "транзакция"
+    },
+    "transfer": {
+      "note": "Noun: money moved between two of the user's own accounts",
+      "translation": "перевод"
+    },
+    "unreconciled": {
+      "note": "Transaction status: not yet confirmed",
+      "translation": "не сверено"
+    }
+  }
+}

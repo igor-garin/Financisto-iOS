@@ -1,0 +1,150 @@
+{
+  "style": "Polite plural «ви» in messages and instructions (Виберіть, Спробуйте ще раз), as in Apple's Ukrainian; buttons and menu items use the infinitive (Зберегти, Скасувати, Видалити), Done is «Готово», Settings is «Параметри», and default is «типовий». Use current Ukrainian orthography (проєкт) and the apostrophe ’; avoid Russian calques.",
+  "terms": {
+    "account": {
+      "note": "A place money is kept: bank account, card, cash, and so on",
+      "translation": "рахунок"
+    },
+    "assets": {
+      "translation": "активи"
+    },
+    "attribute": {
+      "note": "A custom field the user adds to a category",
+      "translation": "атрибут"
+    },
+    "backup": {
+      "note": "Noun: a saved copy of the user's data",
+      "translation": "резервна копія"
+    },
+    "balance": {
+      "note": "The amount in an account",
+      "translation": "баланс"
+    },
+    "budget": {
+      "note": "A spending limit for a period",
+      "translation": "бюджет"
+    },
+    "card issuer": {
+      "note": "The card's brand, such as Visa or Mastercard",
+      "translation": "платіжна система"
+    },
+    "cash": {
+      "translation": "готівка"
+    },
+    "category": {
+      "note": "Spending or income group, may be nested",
+      "translation": "категорія"
+    },
+    "cleared": {
+      "note": "Transaction status: the bank has processed it Status badge uses the impersonal form; the Clear button is \"Позначити проведеними\", never \"Провести\".",
+      "translation": "проведено"
+    },
+    "credit card": {
+      "translation": "кредитна картка"
+    },
+    "credit limit": {
+      "translation": "кредитний ліміт"
+    },
+    "currency": {
+      "translation": "валюта"
+    },
+    "debit card": {
+      "translation": "дебетова картка"
+    },
+    "exchange rate": {
+      "translation": "курс валют"
+    },
+    "expense": {
+      "translation": "витрата"
+    },
+    "filter": {
+      "translation": "фільтр"
+    },
+    "income": {
+      "translation": "дохід"
+    },
+    "liabilities": {
+      "translation": "зобов’язання"
+    },
+    "location": {
+      "note": "Where a transaction happened",
+      "translation": "місце"
+    },
+    "net worth": {
+      "note": "Assets minus liabilities",
+      "translation": "чисті активи"
+    },
+    "opening balance": {
+      "note": "The amount an account starts with",
+      "translation": "початковий баланс"
+    },
+    "payee": {
+      "note": "Who was paid, or who paid the user Direction-neutral; never \"одержувач\".",
+      "translation": "контрагент"
+    },
+    "pending": {
+      "note": "Transaction status: not yet processed",
+      "translation": "в обробці"
+    },
+    "project": {
+      "note": "A user-defined tag that groups transactions across categories",
+      "translation": "проєкт"
+    },
+    "receipt": {
+      "note": "Proof of a purchase, from a shop",
+      "translation": "чек"
+    },
+    "reconcile": {
+      "note": "Verb: confirm a transaction against the bank's statement",
+      "translation": "звірити"
+    },
+    "reconciled": {
+      "note": "Transaction status: confirmed against a statement",
+      "translation": "звірено"
+    },
+    "recurring": {
+      "note": "Adjective: repeating on a schedule",
+      "translation": "повторюваний"
+    },
+    "report": {
+      "note": "A chart or summary of spending",
+      "translation": "звіт"
+    },
+    "restore": {
+      "note": "Verb: bring data back from a backup",
+      "translation": "відновити"
+    },
+    "scheduled": {
+      "note": "Adjective: a transaction set to happen at a future date",
+      "translation": "запланований"
+    },
+    "split": {
+      "note": "Noun: one transaction divided across several categories Each part of a split is \"частина\"; the remainder not yet assigned is \"нерозподілено\".",
+      "translation": "розподіл"
+    },
+    "statement": {
+      "note": "A document from the bank listing transactions",
+      "translation": "виписка"
+    },
+    "sync": {
+      "note": "Keeping data the same across the user's devices",
+      "translation": "синхронізація"
+    },
+    "template": {
+      "note": "A saved transaction to reuse",
+      "translation": "шаблон"
+    },
+    "transaction": {
+      "note": "One recorded money movement As in Apple Wallet; statement lines in Smart Import are \"операції\".",
+      "translation": "транзакція"
+    },
+    "transfer": {
+      "note": "Noun: money moved between two of the user's own accounts",
+      "translation": "переказ"
+    },
+    "unreconciled": {
+      "note": "Transaction status: not yet confirmed",
+      "translation": "не звірено"
+    }
+  }
+}

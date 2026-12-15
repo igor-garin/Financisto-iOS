@@ -1,0 +1,150 @@
+{
+  "style": "Informal tu, as in Apple's Italian. Buttons and actions use the second-person imperative (Salva, Elimina, Annulla), confirmations ask with the infinitive (Eliminare la categoria?), and labels use sentence case.",
+  "terms": {
+    "account": {
+      "note": "A place money is kept: bank account, card, cash, and so on",
+      "translation": "conto"
+    },
+    "assets": {
+      "translation": "attività"
+    },
+    "attribute": {
+      "note": "A custom field the user adds to a category",
+      "translation": "attributo"
+    },
+    "backup": {
+      "note": "Noun: a saved copy of the user's data",
+      "translation": "backup"
+    },
+    "balance": {
+      "note": "The amount in an account",
+      "translation": "saldo"
+    },
+    "budget": {
+      "note": "A spending limit for a period",
+      "translation": "budget"
+    },
+    "card issuer": {
+      "note": "The card's brand, such as Visa or Mastercard",
+      "translation": "circuito carta"
+    },
+    "cash": {
+      "translation": "contanti"
+    },
+    "category": {
+      "note": "Spending or income group, may be nested",
+      "translation": "categoria"
+    },
+    "cleared": {
+      "note": "Transaction status: the bank has processed it",
+      "translation": "contabilizzata"
+    },
+    "credit card": {
+      "translation": "carta di credito"
+    },
+    "credit limit": {
+      "translation": "limite di credito"
+    },
+    "currency": {
+      "translation": "valuta"
+    },
+    "debit card": {
+      "translation": "carta di debito"
+    },
+    "exchange rate": {
+      "translation": "tasso di cambio"
+    },
+    "expense": {
+      "translation": "spesa"
+    },
+    "filter": {
+      "translation": "filtro"
+    },
+    "income": {
+      "translation": "entrata"
+    },
+    "liabilities": {
+      "translation": "passività"
+    },
+    "location": {
+      "note": "Where a transaction happened",
+      "translation": "luogo"
+    },
+    "net worth": {
+      "note": "Assets minus liabilities",
+      "translation": "patrimonio netto"
+    },
+    "opening balance": {
+      "note": "The amount an account starts with",
+      "translation": "saldo iniziale"
+    },
+    "payee": {
+      "note": "Who was paid, or who paid the user",
+      "translation": "controparte"
+    },
+    "pending": {
+      "note": "Transaction status: not yet processed",
+      "translation": "in sospeso"
+    },
+    "project": {
+      "note": "A user-defined tag that groups transactions across categories",
+      "translation": "progetto"
+    },
+    "receipt": {
+      "note": "Proof of a purchase, from a shop",
+      "translation": "scontrino"
+    },
+    "reconcile": {
+      "note": "Verb: confirm a transaction against the bank's statement",
+      "translation": "riconciliare"
+    },
+    "reconciled": {
+      "note": "Transaction status: confirmed against a statement",
+      "translation": "riconciliata"
+    },
+    "recurring": {
+      "note": "Adjective: repeating on a schedule",
+      "translation": "ricorrente"
+    },
+    "report": {
+      "note": "A chart or summary of spending",
+      "translation": "report"
+    },
+    "restore": {
+      "note": "Verb: bring data back from a backup",
+      "translation": "ripristinare"
+    },
+    "scheduled": {
+      "note": "Adjective: a transaction set to happen at a future date",
+      "translation": "programmata"
+    },
+    "split": {
+      "note": "Noun: one transaction divided across several categories",
+      "translation": "suddivisione"
+    },
+    "statement": {
+      "note": "A document from the bank listing transactions",
+      "translation": "estratto conto"
+    },
+    "sync": {
+      "note": "Keeping data the same across the user's devices",
+      "translation": "sincronizzazione"
+    },
+    "template": {
+      "note": "A saved transaction to reuse",
+      "translation": "modello"
+    },
+    "transaction": {
+      "note": "One recorded money movement",
+      "translation": "transazione"
+    },
+    "transfer": {
+      "note": "Noun: money moved between two of the user's own accounts",
+      "translation": "giroconto"
+    },
+    "unreconciled": {
+      "note": "Transaction status: not yet confirmed",
+      "translation": "non riconciliata"
+    }
+  }
+}

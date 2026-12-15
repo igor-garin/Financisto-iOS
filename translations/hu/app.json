@@ -1,0 +1,4169 @@
+{
+  "%@ (Active)": {
+    "source": "%@ (Active)",
+    "status": "machine",
+    "text": "%@ (aktív)"
+  },
+  "%@ and %lld more": {
+    "source": {
+      "one": "%1$@ and %2$lld more",
+      "other": "%1$@ and %2$lld more"
+    },
+    "status": "machine",
+    "text": {
+      "one": "%1$@ és még %2$lld",
+      "other": "%1$@ és még %2$lld"
+    }
+  },
+  "%@ for %lld times": {
+    "source": {
+      "one": "%1$@ for %2$lld time",
+      "other": "%1$@ for %2$lld times"
+    },
+    "status": "machine",
+    "text": {
+      "one": "%1$@, összesen %2$lld alkalommal",
+      "other": "%1$@, összesen %2$lld alkalommal"
+    }
+  },
+  "%@ is in another currency.": {
+    "source": "%@ is in another currency.",
+    "status": "machine",
+    "text": "%@ más pénznemben van."
+  },
+  "%@ is not one of your accounts.": {
+    "source": "%@ is not one of your accounts.",
+    "status": "machine",
+    "text": "%@ nem tartozik a számláid közé."
+  },
+  "%@ on %@": {
+    "source": "%1$@ on %2$@",
+    "status": "machine",
+    "text": "%1$@: %2$@"
+  },
+  "%@ on day %lld": {
+    "source": "%1$@ on day %2$lld",
+    "status": "machine",
+    "text": "%1$@, a hónap %2$lld. napján"
+  },
+  "%@ until %@": {
+    "source": "%1$@ until %2$@",
+    "status": "machine",
+    "text": "%1$@, eddig: %2$@"
+  },
+  "%@. The backup file may be corrupted or from an incompatible version.": {
+    "source": "%@. The backup file may be corrupted or from an incompatible version.",
+    "status": "machine",
+    "text": "%@. Lehet, hogy a biztonsági mentés fájlja sérült, vagy nem kompatibilis verzióból származik."
+  },
+  "%lld items": {
+    "source": {
+      "one": "%lld item",
+      "other": "%lld items"
+    },
+    "status": "machine",
+    "text": {
+      "one": "%lld tétel",
+      "other": "%lld tétel"
+    }
+  },
+  "%lld of %lld Selected": {
+    "source": "%1$lld of %2$lld Selected",
+    "status": "machine",
+    "text": "%1$lld / %2$lld kijelölve"
+  },
+  "%lld of %lld entities": {
+    "source": "%1$lld of %2$lld entities",
+    "status": "machine",
+    "text": "%1$lld / %2$lld elem"
+  },
+  "%lld selected": {
+    "source": {
+      "one": "%lld selected",
+      "other": "%lld selected"
+    },
+    "status": "machine",
+    "text": {
+      "one": "%lld kijelölve",
+      "other": "%lld kijelölve"
+    }
+  },
+  "A photo could not be read.": {
+    "source": "A photo could not be read.",
+    "status": "machine",
+    "text": "Egy fotót nem sikerült beolvasni."
+  },
+  "A queued change names a table that does not sync: %@.": {
+    "source": "A queued change names a table that does not sync: %@.",
+    "status": "machine",
+    "text": "Egy várakozó módosítás olyan táblára hivatkozik, amely nem szinkronizálódik: %@."
+  },
+  "A receipt or a statement from Files: PDF, CSV, QIF, JPEG, PNG or HEIC.": {
+    "source": "A receipt or a statement from Files: PDF, CSV, QIF, JPEG, PNG or HEIC.",
+    "status": "machine",
+    "text": "Nyugta vagy számlakivonat a Fájlok appból: PDF, CSV, QIF, JPEG, PNG vagy HEIC."
+  },
+  "A statement can't be imported from several photos. Import it as one PDF or one screenshot.": {
+    "source": "A statement can't be imported from several photos. Import it as one PDF or one screenshot.",
+    "status": "machine",
+    "text": "Számlakivonatot nem lehet több fotóból importálni. Importáld egyetlen PDF-ként vagy egyetlen képernyőképként."
+  },
+  "A subcategory has its parent's type.": {
+    "source": "A subcategory has its parent's type.",
+    "status": "machine",
+    "text": "Az alkategória típusa megegyezik a szülőkategóriáéval."
+  },
+  "A transaction with the same amount is already entered. Updating it gives it this receipt's account, payee, date and categories; its amount stays.": {
+    "source": "A transaction with the same amount is already entered. Updating it gives it this receipt's account, payee, date and categories; its amount stays.",
+    "status": "machine",
+    "text": "Már van egy tranzakció ugyanezzel az összeggel. Frissítéskor megkapja a nyugta számláját, partnerét, dátumát és kategóriáit; az összeg marad."
+  },
+  "A transfer needs another account.": {
+    "source": "A transfer needs another account.",
+    "status": "machine",
+    "text": "Az átvezetéshez egy másik számla is kell."
+  },
+  "ALL %@ ACCOUNTS": {
+    "source": "ALL %@ ACCOUNTS",
+    "status": "machine",
+    "text": "ÖSSZES SZÁMLA (%@)"
+  },
+  "ALL %@ TRANSACTIONS": {
+    "source": "ALL %@ TRANSACTIONS",
+    "status": "machine",
+    "text": "ÖSSZES TRANZAKCIÓ (%@)"
+  },
+  "Account": {
+    "source": "Account",
+    "status": "machine",
+    "text": "Számla"
+  },
+  "Account Currency": {
+    "source": "Account Currency",
+    "status": "machine",
+    "text": "Számla pénzneme"
+  },
+  "Account Name": {
+    "source": "Account Name",
+    "status": "machine",
+    "text": "Számla neve"
+  },
+  "Account Type": {
+    "source": "Account Type",
+    "status": "machine",
+    "text": "Számla típusa"
+  },
+  "Account name is required": {
+    "source": "Account name is required",
+    "status": "machine",
+    "text": "A számla nevét meg kell adni"
+  },
+  "Account type: %@": {
+    "source": "Account type: %@",
+    "status": "machine",
+    "text": "Számla típusa: %@"
+  },
+  "Accounts": {
+    "source": "Accounts",
+    "status": "machine",
+    "text": "Számlák"
+  },
+  "Activate": {
+    "source": "Activate",
+    "status": "machine",
+    "text": "Aktiválás"
+  },
+  "Active": {
+    "source": "Active",
+    "status": "machine",
+    "text": "Aktív"
+  },
+  "Add Account": {
+    "source": "Add Account",
+    "status": "machine",
+    "text": "Számla hozzáadása"
+  },
+  "Add Attribute": {
+    "source": "Add Attribute",
+    "status": "machine",
+    "text": "Attribútum hozzáadása"
+  },
+  "Add Budget": {
+    "source": "Add Budget",
+    "status": "machine",
+    "text": "Költségvetés hozzáadása"
+  },
+  "Add Category": {
+    "source": "Add Category",
+    "status": "machine",
+    "text": "Kategória hozzáadása"
+  },
+  "Add Currency": {
+    "source": "Add Currency",
+    "status": "machine",
+    "text": "Pénznem hozzáadása"
+  },
+  "Add Exchange Rate": {
+    "source": "Add Exchange Rate",
+    "status": "machine",
+    "text": "Árfolyam hozzáadása"
+  },
+  "Add Location": {
+    "source": "Add Location",
+    "status": "machine",
+    "text": "Helyszín hozzáadása"
+  },
+  "Add Payee": {
+    "source": "Add Payee",
+    "status": "machine",
+    "text": "Partner hozzáadása"
+  },
+  "Add Project": {
+    "source": "Add Project",
+    "status": "machine",
+    "text": "Projekt hozzáadása"
+  },
+  "Add Split": {
+    "source": "Add Split",
+    "status": "machine",
+    "text": "Felosztás hozzáadása"
+  },
+  "Add Subcategory": {
+    "source": "Add Subcategory",
+    "status": "machine",
+    "text": "Alkategória hozzáadása"
+  },
+  "Add Template": {
+    "source": "Add Template",
+    "status": "machine",
+    "text": "Sablon hozzáadása"
+  },
+  "Add Transaction": {
+    "source": "Add Transaction",
+    "status": "machine",
+    "text": "Tranzakció hozzáadása"
+  },
+  "Add as New": {
+    "source": "Add as New",
+    "status": "machine",
+    "text": "Hozzáadás újként"
+  },
+  "Add value": {
+    "source": "Add value",
+    "status": "machine",
+    "text": "Érték hozzáadása"
+  },
+  "Add…": {
+    "source": "Add…",
+    "status": "machine",
+    "text": "Hozzáadás…"
+  },
+  "Adjust": {
+    "source": "Adjust",
+    "status": "machine",
+    "text": "Igazítás"
+  },
+  "Adjust Amount": {
+    "source": "Adjust Amount",
+    "status": "machine",
+    "text": "Összeg igazítása"
+  },
+  "Adjust Evenly": {
+    "source": "Adjust Evenly",
+    "status": "machine",
+    "text": "Egyenletes elosztás"
+  },
+  "Adjust Last": {
+    "source": "Adjust Last",
+    "status": "machine",
+    "text": "Maradék az utolsóhoz"
+  },
+  "After %lld times": {
+    "source": {
+      "one": "After %lld time",
+      "other": "After %lld times"
+    },
+    "status": "machine",
+    "text": {
+      "one": "%lld alkalom után",
+      "other": "%lld alkalom után"
+    }
+  },
+  "After N Times": {
+    "source": "After N Times",
+    "status": "machine",
+    "text": "N alkalom után"
+  },
+  "After N times": {
+    "source": "After N times",
+    "status": "machine",
+    "text": "N alkalom után"
+  },
+  "All Categories": {
+    "source": "All Categories",
+    "status": "machine",
+    "text": "Összes kategória"
+  },
+  "All Entries": {
+    "source": "All Entries",
+    "status": "machine",
+    "text": "Összes időszak"
+  },
+  "All Projects": {
+    "source": "All Projects",
+    "status": "machine",
+    "text": "Összes projekt"
+  },
+  "Allow": {
+    "source": "Allow",
+    "status": "machine",
+    "text": "Engedélyezés"
+  },
+  "Already Entered?": {
+    "source": "Already Entered?",
+    "status": "machine",
+    "text": "Már rögzítve?"
+  },
+  "Already entered: %@": {
+    "source": "Already entered: %@",
+    "status": "machine",
+    "text": "Már rögzítve: %@"
+  },
+  "Amount": {
+    "source": "Amount",
+    "status": "machine",
+    "text": "Összeg"
+  },
+  "An account needs a currency. Add one first.": {
+    "source": "An account needs a currency. Add one first.",
+    "status": "machine",
+    "text": "A számlához pénznem kell. Előbb adj hozzá egyet."
+  },
+  "Apply": {
+    "source": "Apply",
+    "status": "machine",
+    "text": "Alkalmaz"
+  },
+  "Archive": {
+    "source": "Archive",
+    "status": "machine",
+    "text": "Archiválás"
+  },
+  "Asset": {
+    "source": "Asset",
+    "status": "machine",
+    "text": "Eszköz"
+  },
+  "Assets": {
+    "source": "Assets",
+    "status": "machine",
+    "text": "Eszközök"
+  },
+  "Attribute Name": {
+    "source": "Attribute Name",
+    "status": "machine",
+    "text": "Attribútum neve"
+  },
+  "Attribute name is required": {
+    "source": "Attribute name is required",
+    "status": "machine",
+    "text": "Az attribútum nevét meg kell adni"
+  },
+  "Attributes": {
+    "source": "Attributes",
+    "status": "machine",
+    "text": "Attribútumok"
+  },
+  "Available credit: %lld%%": {
+    "source": "Available credit: %lld%%",
+    "status": "machine",
+    "text": "Felhasználható keret: %lld%%"
+  },
+  "Backup": {
+    "source": "Backup",
+    "status": "machine",
+    "text": "Biztonsági mentés"
+  },
+  "Bank": {
+    "source": "Bank",
+    "status": "machine",
+    "text": "Bank"
+  },
+  "Both": {
+    "source": "Both",
+    "status": "machine",
+    "text": "Mindkettő"
+  },
+  "Both accounts are required": {
+    "source": "Both accounts are required",
+    "status": "machine",
+    "text": "Mindkét számlát meg kell adni"
+  },
+  "Breakdown": {
+    "source": "Breakdown",
+    "status": "machine",
+    "text": "Részletezés"
+  },
+  "Budget By": {
+    "source": "Budget By",
+    "status": "machine",
+    "text": "Költségvetés alapja"
+  },
+  "Budget Title": {
+    "source": "Budget Title",
+    "status": "machine",
+    "text": "Költségvetés neve"
+  },
+  "Budget not found": {
+    "source": "Budget not found",
+    "status": "machine",
+    "text": "A költségvetés nem található"
+  },
+  "Budget progress: %lld%%": {
+    "source": "Budget progress: %lld%%",
+    "status": "machine",
+    "text": "Költségvetés állása: %lld%%"
+  },
+  "BudgetFilter.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "Mind"
+  },
+  "Budgets": {
+    "source": "Budgets",
+    "status": "machine",
+    "text": "Költségvetések"
+  },
+  "By Category": {
+    "source": "By Category",
+    "status": "machine",
+    "text": "Kategória szerint"
+  },
+  "By Location": {
+    "source": "By Location",
+    "status": "machine",
+    "text": "Helyszín szerint"
+  },
+  "By Payee": {
+    "source": "By Payee",
+    "status": "machine",
+    "text": "Partner szerint"
+  },
+  "By Period": {
+    "source": "By Period",
+    "status": "machine",
+    "text": "Időszak szerint"
+  },
+  "By Project": {
+    "source": "By Project",
+    "status": "machine",
+    "text": "Projekt szerint"
+  },
+  "CSV Export": {
+    "source": "CSV Export",
+    "status": "machine",
+    "text": "CSV-exportálás"
+  },
+  "CSV file": {
+    "source": "CSV file",
+    "status": "machine",
+    "text": "CSV-fájl"
+  },
+  "Camera": {
+    "source": "Camera",
+    "status": "machine",
+    "text": "Kamera"
+  },
+  "Cancel": {
+    "source": "Cancel",
+    "status": "machine",
+    "text": "Mégsem"
+  },
+  "Cannot Delete": {
+    "source": "Cannot Delete",
+    "status": "machine",
+    "text": "Nem törölhető"
+  },
+  "Cannot Use This File": {
+    "source": "Cannot Use This File",
+    "status": "machine",
+    "text": "Ez a fájl nem használható"
+  },
+  "Cannot be imported.": {
+    "source": "Cannot be imported.",
+    "status": "machine",
+    "text": "Nem importálható."
+  },
+  "Cannot transfer to the same account": {
+    "source": "Cannot transfer to the same account",
+    "status": "machine",
+    "text": "Ugyanarra a számlára nem lehet átvezetni"
+  },
+  "Card Network": {
+    "source": "Card Network",
+    "status": "machine",
+    "text": "Kártyatársaság"
+  },
+  "CardIssuer.default": {
+    "source": "None",
+    "status": "machine",
+    "text": "Nincs megadva"
+  },
+  "Cash": {
+    "source": "Cash",
+    "status": "machine",
+    "text": "Készpénz"
+  },
+  "Categories": {
+    "source": "Categories",
+    "status": "machine",
+    "text": "Kategóriák"
+  },
+  "Category": {
+    "source": "Category",
+    "status": "machine",
+    "text": "Kategória"
+  },
+  "Category Name": {
+    "source": "Category Name",
+    "status": "machine",
+    "text": "Kategória neve"
+  },
+  "Category name is required": {
+    "source": "Category name is required",
+    "status": "machine",
+    "text": "A kategória nevét meg kell adni"
+  },
+  "Change Category of All %lld": {
+    "source": {
+      "one": "Change Category of All %lld",
+      "other": "Change Category of All %lld"
+    },
+    "status": "machine",
+    "text": {
+      "one": "Kategória módosítása mindegyiknél (%lld)",
+      "other": "Kategória módosítása mindegyiknél (%lld)"
+    }
+  },
+  "Changes on this device have waited more than two weeks to sync. Last synced: %@.": {
+    "source": "Changes on this device have waited more than two weeks to sync. Last synced: %@.",
+    "status": "machine",
+    "text": "Az eszköz módosításai több mint két hete várnak szinkronizálásra. Utolsó szinkronizálás: %@."
+  },
+  "Checkbox": {
+    "source": "Checkbox",
+    "status": "machine",
+    "text": "Jelölőnégyzet"
+  },
+  "Choose Document": {
+    "source": "Choose Document",
+    "status": "machine",
+    "text": "Dokumentum kiválasztása"
+  },
+  "Choose File": {
+    "source": "Choose File",
+    "status": "machine",
+    "text": "Fájl kiválasztása"
+  },
+  "Choose a Document": {
+    "source": "Choose a Document",
+    "status": "machine",
+    "text": "Válassz egy dokumentumot"
+  },
+  "Choose a File": {
+    "source": "Choose a File",
+    "status": "machine",
+    "text": "Válassz egy fájlt"
+  },
+  "Choose a document to import.": {
+    "source": "Choose a document to import.",
+    "status": "machine",
+    "text": "Válaszd ki az importálandó dokumentumot."
+  },
+  "Choose the account this statement belongs to.": {
+    "source": "Choose the account this statement belongs to.",
+    "status": "machine",
+    "text": "Válaszd ki, melyik számlához tartozik ez a számlakivonat."
+  },
+  "Choose…": {
+    "source": "Choose…",
+    "status": "machine",
+    "text": "Kiválasztás…"
+  },
+  "Cleaning database...": {
+    "source": "Cleaning database...",
+    "status": "machine",
+    "text": "Adatbázis tisztítása…"
+  },
+  "Clear": {
+    "source": "Clear",
+    "status": "machine",
+    "text": "Megjelölés könyveltként"
+  },
+  "Clear %lld transactions?": {
+    "source": {
+      "one": "Clear %lld transaction?",
+      "other": "Clear %lld transactions?"
+    },
+    "status": "machine",
+    "text": {
+      "one": "%lld tranzakció megjelölése könyveltként?",
+      "other": "%lld tranzakció megjelölése könyveltként?"
+    }
+  },
+  "Clear failed: %@": {
+    "source": "Clear failed: %@",
+    "status": "machine",
+    "text": "Nem sikerült könyveltként megjelölni: %@"
+  },
+  "Cleared": {
+    "source": "Cleared",
+    "status": "machine",
+    "text": "Könyvelt"
+  },
+  "Clearing %lld transactions…": {
+    "source": {
+      "one": "Clearing %lld transaction…",
+      "other": "Clearing %lld transactions…"
+    },
+    "status": "machine",
+    "text": {
+      "one": "%lld tranzakció megjelölése könyveltként…",
+      "other": "%lld tranzakció megjelölése könyveltként…"
+    }
+  },
+  "Close": {
+    "source": "Close",
+    "status": "machine",
+    "text": "Bezárás"
+  },
+  "Closing Day": {
+    "source": "Closing Day",
+    "status": "machine",
+    "text": "Fordulónap"
+  },
+  "Closing day must be between 1 and 31": {
+    "source": "Closing day must be between 1 and 31",
+    "status": "machine",
+    "text": "A fordulónapnak 1 és 31 között kell lennie"
+  },
+  "Collapse": {
+    "source": "Collapse",
+    "status": "machine",
+    "text": "Becsukás"
+  },
+  "Collapse All": {
+    "source": "Collapse All",
+    "status": "machine",
+    "text": "Összes becsukása"
+  },
+  "Complete": {
+    "source": "Complete",
+    "status": "machine",
+    "text": "Kész"
+  },
+  "Completed via %@.": {
+    "source": "Completed via %@.",
+    "status": "machine",
+    "text": "Befejezve, módszer: %@."
+  },
+  "Continue with Google": {
+    "source": "Continue with Google",
+    "status": "machine",
+    "text": "Folytatás a Google-lal"
+  },
+  "Could not save budget. Please try again.": {
+    "source": "Could not save budget. Please try again.",
+    "status": "machine",
+    "text": "Nem sikerült menteni a költségvetést. Próbáld újra."
+  },
+  "Couldn't reach the server for market rates. Check the connection and try again.": {
+    "source": "Couldn't reach the server for market rates. Check the connection and try again.",
+    "status": "machine",
+    "text": "Nem érhető el a piaci árfolyamok szervere. Ellenőrizd a kapcsolatot, és próbáld újra."
+  },
+  "Create & Edit": {
+    "source": "Create & Edit",
+    "status": "machine",
+    "text": "Létrehozás és szerkesztés"
+  },
+  "Create templates from existing transactions using the Save as Template action.": {
+    "source": "Create templates from existing transactions using the Save as Template action.",
+    "status": "machine",
+    "text": "Meglévő tranzakciókból a Mentés sablonként művelettel hozhatsz létre sablonokat."
+  },
+  "Credit Card": {
+    "source": "Credit Card",
+    "status": "machine",
+    "text": "Hitelkártya"
+  },
+  "Credit Limit": {
+    "source": "Credit Limit",
+    "status": "machine",
+    "text": "Hitelkeret"
+  },
+  "Currencies": {
+    "source": "Currencies",
+    "status": "machine",
+    "text": "Pénznemek"
+  },
+  "Currency": {
+    "source": "Currency",
+    "status": "machine",
+    "text": "Pénznem"
+  },
+  "Currency Name": {
+    "source": "Currency Name",
+    "status": "machine",
+    "text": "Pénznem neve"
+  },
+  "Currency name is required": {
+    "source": "Currency name is required",
+    "status": "machine",
+    "text": "A pénznem nevét meg kell adni"
+  },
+  "Current & Next Month": {
+    "source": "Current & Next Month",
+    "status": "machine",
+    "text": "Ez és a következő hónap"
+  },
+  "Current & Previous Month": {
+    "source": "Current & Previous Month",
+    "status": "machine",
+    "text": "Ez és az előző hónap"
+  },
+  "Current & Previous Week": {
+    "source": "Current & Previous Week",
+    "status": "machine",
+    "text": "Ez és az előző hét"
+  },
+  "Current Month": {
+    "source": "Current Month",
+    "status": "machine",
+    "text": "Ez a hónap"
+  },
+  "Current Week": {
+    "source": "Current Week",
+    "status": "machine",
+    "text": "Ez a hét"
+  },
+  "Current Year": {
+    "source": "Current Year",
+    "status": "machine",
+    "text": "Ez az év"
+  },
+  "Custom": {
+    "source": "Custom",
+    "status": "machine",
+    "text": "Egyéni"
+  },
+  "Custom Currency…": {
+    "source": "Custom Currency…",
+    "status": "machine",
+    "text": "Egyéni pénznem…"
+  },
+  "Daily": {
+    "source": "Daily",
+    "status": "machine",
+    "text": "Naponta"
+  },
+  "Database repaired successfully.": {
+    "source": "Database repaired successfully.",
+    "status": "machine",
+    "text": "Az adatbázis javítása sikerült."
+  },
+  "Date": {
+    "source": "Date",
+    "status": "machine",
+    "text": "Dátum"
+  },
+  "Date Range": {
+    "source": "Date Range",
+    "status": "machine",
+    "text": "Időtartomány"
+  },
+  "Day": {
+    "source": "Day",
+    "status": "machine",
+    "text": "Nap"
+  },
+  "Day of month": {
+    "source": "Day of month",
+    "status": "machine",
+    "text": "A hónap napja"
+  },
+  "Day of week": {
+    "source": "Day of week",
+    "status": "machine",
+    "text": "A hét napja"
+  },
+  "Deactivate": {
+    "source": "Deactivate",
+    "status": "machine",
+    "text": "Inaktiválás"
+  },
+  "Debit Card": {
+    "source": "Debit Card",
+    "status": "machine",
+    "text": "Betéti kártya"
+  },
+  "Decimal Places: %lld": {
+    "source": "Decimal Places: %lld",
+    "status": "machine",
+    "text": "Tizedesjegyek: %lld"
+  },
+  "Default": {
+    "source": "Default",
+    "status": "machine",
+    "text": "Alapértelmezett"
+  },
+  "Default (Home Currency)": {
+    "source": "Default (Home Currency)",
+    "status": "machine",
+    "text": "Alapértelmezett (fő pénznem)"
+  },
+  "Default Currency": {
+    "source": "Default Currency",
+    "status": "machine",
+    "text": "Fő pénznem"
+  },
+  "Default Value": {
+    "source": "Default Value",
+    "status": "machine",
+    "text": "Alapértelmezett érték"
+  },
+  "Delete": {
+    "source": "Delete",
+    "status": "machine",
+    "text": "Törlés"
+  },
+  "Delete \"%@\"?": {
+    "source": "Delete \"%@\"?",
+    "status": "machine",
+    "text": "Törlöd ezt a költségvetést: „%@”?"
+  },
+  "Delete %lld transactions?": {
+    "source": {
+      "one": "Delete %lld transaction?",
+      "other": "Delete %lld transactions?"
+    },
+    "status": "machine",
+    "text": {
+      "one": "%lld tranzakció törlése?",
+      "other": "%lld tranzakció törlése?"
+    }
+  },
+  "Delete Account": {
+    "source": "Delete Account",
+    "status": "machine",
+    "text": "Fiók törlése"
+  },
+  "Delete Budget": {
+    "source": "Delete Budget",
+    "status": "machine",
+    "text": "Költségvetés törlése"
+  },
+  "Delete Budget?": {
+    "source": "Delete Budget?",
+    "status": "machine",
+    "text": "Törlöd a költségvetést?"
+  },
+  "Delete Scheduled Transaction": {
+    "source": "Delete Scheduled Transaction",
+    "status": "machine",
+    "text": "Ütemezett tranzakció törlése"
+  },
+  "Delete Template": {
+    "source": "Delete Template",
+    "status": "machine",
+    "text": "Sablon törlése"
+  },
+  "Delete Transaction": {
+    "source": "Delete Transaction",
+    "status": "machine",
+    "text": "Tranzakció törlése"
+  },
+  "Delete attribute?": {
+    "source": "Delete attribute?",
+    "status": "machine",
+    "text": "Törlöd az attribútumot?"
+  },
+  "Delete category?": {
+    "source": "Delete category?",
+    "status": "machine",
+    "text": "Törlöd a kategóriát?"
+  },
+  "Delete currency?": {
+    "source": "Delete currency?",
+    "status": "machine",
+    "text": "Törlöd a pénznemet?"
+  },
+  "Delete exchange rate?": {
+    "source": "Delete exchange rate?",
+    "status": "machine",
+    "text": "Törlöd az árfolyamot?"
+  },
+  "Delete failed: %@": {
+    "source": "Delete failed: %@",
+    "status": "machine",
+    "text": "A törlés sikertelen: %@"
+  },
+  "Delete location?": {
+    "source": "Delete location?",
+    "status": "machine",
+    "text": "Törlöd a helyszínt?"
+  },
+  "Delete payee?": {
+    "source": "Delete payee?",
+    "status": "machine",
+    "text": "Törlöd a partnert?"
+  },
+  "Delete project?": {
+    "source": "Delete project?",
+    "status": "machine",
+    "text": "Törlöd a projektet?"
+  },
+  "Delete scheduled transaction?": {
+    "source": "Delete scheduled transaction?",
+    "status": "machine",
+    "text": "Törlöd az ütemezett tranzakciót?"
+  },
+  "Delete this transaction?": {
+    "source": "Delete this transaction?",
+    "status": "machine",
+    "text": "Törlöd ezt a tranzakciót?"
+  },
+  "Delete this transaction? This cannot be undone.": {
+    "source": "Delete this transaction? This cannot be undone.",
+    "status": "machine",
+    "text": "Törlöd ezt a tranzakciót? Ez nem vonható vissza."
+  },
+  "Delete your account?": {
+    "source": "Delete your account?",
+    "status": "machine",
+    "text": "Törlöd a fiókodat?"
+  },
+  "Deleting %lld transactions…": {
+    "source": {
+      "one": "Deleting %lld transaction…",
+      "other": "Deleting %lld transactions…"
+    },
+    "status": "machine",
+    "text": {
+      "one": "%lld tranzakció törlése…",
+      "other": "%lld tranzakció törlése…"
+    }
+  },
+  "Deleting account…": {
+    "source": "Deleting account…",
+    "status": "machine",
+    "text": "Fiók törlése…"
+  },
+  "Describe one transaction at a time.": {
+    "source": "Describe one transaction at a time.",
+    "status": "machine",
+    "text": "Egyszerre csak egy tranzakciót írj le."
+  },
+  "Deselect All": {
+    "source": "Deselect All",
+    "status": "machine",
+    "text": "Kijelölés megszüntetése"
+  },
+  "Discard": {
+    "source": "Discard",
+    "status": "machine",
+    "text": "Elvetés"
+  },
+  "Done": {
+    "source": "Done",
+    "status": "machine",
+    "text": "Kész"
+  },
+  "Don’t Allow": {
+    "source": "Don’t Allow",
+    "status": "machine",
+    "text": "Tiltás"
+  },
+  "Downloading… %@ rows (%lld%%)": {
+    "source": "Downloading… %1$@ rows (%2$lld%%)",
+    "status": "machine",
+    "text": "Letöltés… %1$@ sor (%2$lld%%)"
+  },
+  "Duplicate": {
+    "source": "Duplicate",
+    "status": "machine",
+    "text": "Duplikálás"
+  },
+  "Edit": {
+    "source": "Edit",
+    "status": "machine",
+    "text": "Szerkesztés"
+  },
+  "Edit Account": {
+    "source": "Edit Account",
+    "status": "machine",
+    "text": "Számla szerkesztése"
+  },
+  "Edit Attribute": {
+    "source": "Edit Attribute",
+    "status": "machine",
+    "text": "Attribútum szerkesztése"
+  },
+  "Edit Budget": {
+    "source": "Edit Budget",
+    "status": "machine",
+    "text": "Költségvetés szerkesztése"
+  },
+  "Edit Category": {
+    "source": "Edit Category",
+    "status": "machine",
+    "text": "Kategória szerkesztése"
+  },
+  "Edit Currency": {
+    "source": "Edit Currency",
+    "status": "machine",
+    "text": "Pénznem szerkesztése"
+  },
+  "Edit Exchange Rate": {
+    "source": "Edit Exchange Rate",
+    "status": "machine",
+    "text": "Árfolyam szerkesztése"
+  },
+  "Edit Location": {
+    "source": "Edit Location",
+    "status": "machine",
+    "text": "Helyszín szerkesztése"
+  },
+  "Edit Payee": {
+    "source": "Edit Payee",
+    "status": "machine",
+    "text": "Partner szerkesztése"
+  },
+  "Edit Project": {
+    "source": "Edit Project",
+    "status": "machine",
+    "text": "Projekt szerkesztése"
+  },
+  "Edit Scheduled": {
+    "source": "Edit Scheduled",
+    "status": "machine",
+    "text": "Ütemezett tranzakció szerkesztése"
+  },
+  "Edit Template": {
+    "source": "Edit Template",
+    "status": "machine",
+    "text": "Sablon szerkesztése"
+  },
+  "Edit Templates": {
+    "source": "Edit Templates",
+    "status": "machine",
+    "text": "Sablonok szerkesztése"
+  },
+  "Edit Transaction": {
+    "source": "Edit Transaction",
+    "status": "machine",
+    "text": "Tranzakció szerkesztése"
+  },
+  "Edit Transfer": {
+    "source": "Edit Transfer",
+    "status": "machine",
+    "text": "Átvezetés szerkesztése"
+  },
+  "Electronic": {
+    "source": "Electronic",
+    "status": "machine",
+    "text": "Elektronikus pénz"
+  },
+  "End Date": {
+    "source": "End Date",
+    "status": "machine",
+    "text": "Befejező dátum"
+  },
+  "Ends": {
+    "source": "Ends",
+    "status": "machine",
+    "text": "Vége"
+  },
+  "Ensure the receipt is fully visible, well-lit, and text is clear.": {
+    "source": "Ensure the receipt is fully visible, well-lit, and text is clear.",
+    "status": "machine",
+    "text": "Ügyelj rá, hogy a nyugta teljesen látsszon, jól legyen megvilágítva, és a szöveg olvasható legyen."
+  },
+  "Enter a debt as a negative balance. When off, this account's transactions are left out of totals and reports.": {
+    "source": "Enter a debt as a negative balance. When off, this account's transactions are left out of totals and reports.",
+    "status": "machine",
+    "text": "A tartozást negatív egyenlegként adja meg. Kikapcsolva a számla tranzakciói kimaradnak az összesítésekből és a kimutatásokból."
+  },
+  "Entities": {
+    "source": "Entities",
+    "status": "machine",
+    "text": "Listák"
+  },
+  "Error": {
+    "source": "Error",
+    "status": "machine",
+    "text": "Hiba"
+  },
+  "Every %lld days": {
+    "source": {
+      "one": "Every %lld day",
+      "other": "Every %lld days"
+    },
+    "status": "machine",
+    "text": {
+      "one": "%lld naponta",
+      "other": "%lld naponta"
+    }
+  },
+  "Every %lld months": {
+    "source": {
+      "one": "Every %lld month",
+      "other": "Every %lld months"
+    },
+    "status": "machine",
+    "text": {
+      "one": "%lld havonta",
+      "other": "%lld havonta"
+    }
+  },
+  "Every %lld weeks": {
+    "source": {
+      "one": "Every %lld week",
+      "other": "Every %lld weeks"
+    },
+    "status": "machine",
+    "text": {
+      "one": "%lld hetente",
+      "other": "%lld hetente"
+    }
+  },
+  "Every day": {
+    "source": "Every day",
+    "status": "machine",
+    "text": "Naponta"
+  },
+  "Every month": {
+    "source": "Every month",
+    "status": "machine",
+    "text": "Havonta"
+  },
+  "Every week": {
+    "source": "Every week",
+    "status": "machine",
+    "text": "Hetente"
+  },
+  "Everything in this account is erased from the server and from this device: accounts, transactions, budgets and Smart Import history. Your other devices are signed out. This can't be undone.": {
+    "source": "Everything in this account is erased from the server and from this device: accounts, transactions, budgets and Smart Import history. Your other devices are signed out. This can't be undone.",
+    "status": "machine",
+    "text": "A fiókban lévő minden adat törlődik a szerverről és erről az eszközről: számlák, tranzakciók, költségvetések és a Smart Import előzményei. A többi eszközödön kijelentkezel. Ez nem vonható vissza."
+  },
+  "Exchange Rate Unavailable": {
+    "source": "Exchange Rate Unavailable",
+    "status": "machine",
+    "text": "Nincs elérhető árfolyam"
+  },
+  "Exchange Rates": {
+    "source": "Exchange Rates",
+    "status": "machine",
+    "text": "Árfolyamok"
+  },
+  "Exchange rate unavailable": {
+    "source": "Exchange rate unavailable",
+    "status": "machine",
+    "text": "Nincs elérhető árfolyam"
+  },
+  "Exchange rate unavailable — tap for details": {
+    "source": "Exchange rate unavailable — tap for details",
+    "status": "machine",
+    "text": "Nincs elérhető árfolyam – koppints a részletekért"
+  },
+  "Expand": {
+    "source": "Expand",
+    "status": "machine",
+    "text": "Kibontás"
+  },
+  "Expand All": {
+    "source": "Expand All",
+    "status": "machine",
+    "text": "Összes kibontása"
+  },
+  "Expense": {
+    "source": "Expense",
+    "status": "machine",
+    "text": "Kiadás"
+  },
+  "Expenses": {
+    "source": "Expenses",
+    "status": "machine",
+    "text": "Kiadások"
+  },
+  "Export Backup": {
+    "source": "Export Backup",
+    "status": "machine",
+    "text": "Biztonsági mentés exportálása"
+  },
+  "Export CSV": {
+    "source": "Export CSV",
+    "status": "machine",
+    "text": "CSV exportálása"
+  },
+  "Export Failed": {
+    "source": "Export Failed",
+    "status": "machine",
+    "text": "Sikertelen exportálás"
+  },
+  "Export failed: %@": {
+    "source": "Export failed: %@",
+    "status": "machine",
+    "text": "Az exportálás sikertelen: %@"
+  },
+  "Exporting...": {
+    "source": "Exporting...",
+    "status": "machine",
+    "text": "Exportálás…"
+  },
+  "Failed to archive: %@": {
+    "source": "Failed to archive: %@",
+    "status": "machine",
+    "text": "Nem sikerült archiválni: %@"
+  },
+  "Failed to create from template: %@": {
+    "source": "Failed to create from template: %@",
+    "status": "machine",
+    "text": "Nem sikerült létrehozni a sablonból: %@"
+  },
+  "Failed to delete currency: %@": {
+    "source": "Failed to delete currency: %@",
+    "status": "machine",
+    "text": "Nem sikerült törölni a pénznemet: %@"
+  },
+  "Failed to delete rate: %@": {
+    "source": "Failed to delete rate: %@",
+    "status": "machine",
+    "text": "Nem sikerült törölni az árfolyamot: %@"
+  },
+  "Failed to delete: %@": {
+    "source": "Failed to delete: %@",
+    "status": "machine",
+    "text": "Nem sikerült törölni: %@"
+  },
+  "Failed to duplicate: %@": {
+    "source": "Failed to duplicate: %@",
+    "status": "machine",
+    "text": "Nem sikerült duplikálni: %@"
+  },
+  "Failed to load accounts: %@": {
+    "source": "Failed to load accounts: %@",
+    "status": "machine",
+    "text": "Nem sikerült betölteni a számlákat: %@"
+  },
+  "Failed to load attributes: %@": {
+    "source": "Failed to load attributes: %@",
+    "status": "machine",
+    "text": "Nem sikerült betölteni az attribútumokat: %@"
+  },
+  "Failed to load budgets: %@": {
+    "source": "Failed to load budgets: %@",
+    "status": "machine",
+    "text": "Nem sikerült betölteni a költségvetéseket: %@"
+  },
+  "Failed to load categories: %@": {
+    "source": "Failed to load categories: %@",
+    "status": "machine",
+    "text": "Nem sikerült betölteni a kategóriákat: %@"
+  },
+  "Failed to load currencies: %@": {
+    "source": "Failed to load currencies: %@",
+    "status": "machine",
+    "text": "Nem sikerült betölteni a pénznemeket: %@"
+  },
+  "Failed to load currency: %@": {
+    "source": "Failed to load currency: %@",
+    "status": "machine",
+    "text": "Nem sikerült betölteni a pénznemet: %@"
+  },
+  "Failed to load locations: %@": {
+    "source": "Failed to load locations: %@",
+    "status": "machine",
+    "text": "Nem sikerült betölteni a helyszíneket: %@"
+  },
+  "Failed to load payees: %@": {
+    "source": "Failed to load payees: %@",
+    "status": "machine",
+    "text": "Nem sikerült betölteni a partnereket: %@"
+  },
+  "Failed to load projects: %@": {
+    "source": "Failed to load projects: %@",
+    "status": "machine",
+    "text": "Nem sikerült betölteni a projekteket: %@"
+  },
+  "Failed to load rates: %@": {
+    "source": "Failed to load rates: %@",
+    "status": "machine",
+    "text": "Nem sikerült betölteni az árfolyamokat: %@"
+  },
+  "Failed to load report.": {
+    "source": "Failed to load report.",
+    "status": "machine",
+    "text": "Nem sikerült betölteni a kimutatást."
+  },
+  "Failed to load templates: %@": {
+    "source": "Failed to load templates: %@",
+    "status": "machine",
+    "text": "Nem sikerült betölteni a sablonokat: %@"
+  },
+  "Failed to load transactions: %@": {
+    "source": "Failed to load transactions: %@",
+    "status": "machine",
+    "text": "Nem sikerült betölteni a tranzakciókat: %@"
+  },
+  "Failed to save as template: %@": {
+    "source": "Failed to save as template: %@",
+    "status": "machine",
+    "text": "Nem sikerült sablonként menteni: %@"
+  },
+  "Failed to save rate: %@": {
+    "source": "Failed to save rate: %@",
+    "status": "machine",
+    "text": "Nem sikerült menteni az árfolyamot: %@"
+  },
+  "Failed to save transfer: %@": {
+    "source": "Failed to save transfer: %@",
+    "status": "machine",
+    "text": "Nem sikerült menteni az átvezetést: %@"
+  },
+  "Failed to save: %@": {
+    "source": "Failed to save: %@",
+    "status": "machine",
+    "text": "Nem sikerült menteni: %@"
+  },
+  "Failed to set default: %@": {
+    "source": "Failed to set default: %@",
+    "status": "machine",
+    "text": "Nem sikerült beállítani alapértelmezettként: %@"
+  },
+  "Failed to write CSV file: %@": {
+    "source": "Failed to write CSV file: %@",
+    "status": "machine",
+    "text": "Nem sikerült írni a CSV-fájlt: %@"
+  },
+  "Failed to write export file: %@": {
+    "source": "Failed to write export file: %@",
+    "status": "machine",
+    "text": "Nem sikerült írni az exportfájlt: %@"
+  },
+  "Files": {
+    "source": "Files",
+    "status": "machine",
+    "text": "Fájlok"
+  },
+  "Filter Transactions": {
+    "source": "Filter Transactions",
+    "status": "machine",
+    "text": "Tranzakciók szűrése"
+  },
+  "Filter.account.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "Mind"
+  },
+  "Filter.category.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "Mind"
+  },
+  "Filter.clearRow": {
+    "source": "Clear",
+    "status": "machine",
+    "text": "Törlés"
+  },
+  "Filter.currency.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "Mind"
+  },
+  "Filter.location.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "Mind"
+  },
+  "Filter.payee.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "Mind"
+  },
+  "Filter.period.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "Mind"
+  },
+  "Filter.project.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "Mind"
+  },
+  "Filter.status.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "Mind"
+  },
+  "Financisto Can't Open": {
+    "source": "Financisto Can't Open",
+    "status": "machine",
+    "text": "A Financisto nem nyitható meg"
+  },
+  "Financisto can't open this file.": {
+    "source": "Financisto can't open this file.",
+    "status": "machine",
+    "text": "A Financisto nem tudja megnyitni ezt a fájlt."
+  },
+  "Financisto has no access to the camera. Allow it in Settings, or choose a photo or a file instead.": {
+    "source": "Financisto has no access to the camera. Allow it in Settings, or choose a photo or a file instead.",
+    "status": "machine",
+    "text": "A Financisto nem fér hozzá a kamerához. Engedélyezd a Beállításokban, vagy válassz inkább egy fotót vagy fájlt."
+  },
+  "Finishing…": {
+    "source": "Finishing…",
+    "status": "machine",
+    "text": "Befejezés…"
+  },
+  "Flash Off": {
+    "source": "Flash Off",
+    "status": "machine",
+    "text": "Vaku ki"
+  },
+  "Flash On": {
+    "source": "Flash On",
+    "status": "machine",
+    "text": "Vaku be"
+  },
+  "For example: “Milk, 8 pounds, from Revolut”, or “Lunch with Anna yesterday, 24.50 on my credit card, Mason's project”.": {
+    "source": "For example: “Milk, 8 pounds, from Revolut”, or “Lunch with Anna yesterday, 24.50 on my credit card, Mason's project”.",
+    "status": "machine",
+    "text": "Például: „Tej, 500 forint, Revolutról” vagy „Tegnapi ebéd Annával, 4500 a hitelkártyámmal, Mason projekt”."
+  },
+  "Frequency": {
+    "source": "Frequency",
+    "status": "machine",
+    "text": "Gyakoriság"
+  },
+  "From": {
+    "source": "From",
+    "status": "machine",
+    "text": "Kezdete"
+  },
+  "From Account": {
+    "source": "From Account",
+    "status": "machine",
+    "text": "Forrásszámla"
+  },
+  "From Currency": {
+    "source": "From Currency",
+    "status": "machine",
+    "text": "Forráspénznem"
+  },
+  "From Document…": {
+    "source": "From Document…",
+    "status": "machine",
+    "text": "Dokumentumból…"
+  },
+  "From and To currencies must be different.": {
+    "source": "From and To currencies must be different.",
+    "status": "machine",
+    "text": "A forrás- és a célpénznemnek különböznie kell."
+  },
+  "Get Market Rate": {
+    "source": "Get Market Rate",
+    "status": "machine",
+    "text": "Piaci árfolyam lekérése"
+  },
+  "Getting speech recognition ready…": {
+    "source": "Getting speech recognition ready…",
+    "status": "machine",
+    "text": "Beszédfelismerés előkészítése…"
+  },
+  "Got It": {
+    "source": "Got It",
+    "status": "machine",
+    "text": "Értem"
+  },
+  "Help Improve Financisto": {
+    "source": "Help Improve Financisto",
+    "status": "machine",
+    "text": "Segíts jobbá tenni a Financistót"
+  },
+  "Hide Tip": {
+    "source": "Hide Tip",
+    "status": "machine",
+    "text": "Tipp elrejtése"
+  },
+  "Import": {
+    "source": "Import",
+    "status": "machine",
+    "text": "Importálás"
+  },
+  "Import %lld Photos": {
+    "source": {
+      "one": "Import Photo",
+      "other": "Import %lld Photos"
+    },
+    "status": "machine",
+    "text": {
+      "one": "%lld fotó importálása",
+      "other": "%lld fotó importálása"
+    }
+  },
+  "Import Another Document": {
+    "source": "Import Another Document",
+    "status": "machine",
+    "text": "Másik dokumentum importálása"
+  },
+  "Import Backup": {
+    "source": "Import Backup",
+    "status": "machine",
+    "text": "Biztonsági mentés importálása"
+  },
+  "Import Complete": {
+    "source": "Import Complete",
+    "status": "machine",
+    "text": "Az importálás befejeződött"
+  },
+  "Import Failed": {
+    "source": "Import Failed",
+    "status": "machine",
+    "text": "Sikertelen importálás"
+  },
+  "Import backup? It replaces the data on this device and on the server.": {
+    "source": "Import backup? It replaces the data on this device and on the server.",
+    "status": "machine",
+    "text": "Importálod a biztonsági mentést? Lecseréli az eszközön és a szerveren lévő adatokat."
+  },
+  "Imported.": {
+    "source": "Imported.",
+    "status": "machine",
+    "text": "Importálva."
+  },
+  "Inactive.attribute": {
+    "source": "Inactive",
+    "status": "machine",
+    "text": "Inaktív"
+  },
+  "Inactive.category": {
+    "source": "Inactive",
+    "status": "machine",
+    "text": "Inaktív"
+  },
+  "Inactive.payee": {
+    "source": "Inactive",
+    "status": "machine",
+    "text": "Inaktív"
+  },
+  "Inactive.project": {
+    "source": "Inactive",
+    "status": "machine",
+    "text": "Inaktív"
+  },
+  "Include Income and Refunds": {
+    "source": "Include Income and Refunds",
+    "status": "machine",
+    "text": "Bevételek és visszatérítések beszámítása"
+  },
+  "Include Subcategories": {
+    "source": "Include Subcategories",
+    "status": "machine",
+    "text": "Alkategóriákkal együtt"
+  },
+  "Include in Totals": {
+    "source": "Include in Totals",
+    "status": "machine",
+    "text": "Beszámítás az összesítésbe"
+  },
+  "Income": {
+    "source": "Income",
+    "status": "machine",
+    "text": "Bevétel"
+  },
+  "Indefinitely": {
+    "source": "Indefinitely",
+    "status": "machine",
+    "text": "Korlátlanul"
+  },
+  "Integrity Fix": {
+    "source": "Integrity Fix",
+    "status": "machine",
+    "text": "Adatjavítás"
+  },
+  "Integrity Fix Complete": {
+    "source": "Integrity Fix Complete",
+    "status": "machine",
+    "text": "Az adatjavítás befejeződött"
+  },
+  "Integrity Fix Failed": {
+    "source": "Integrity Fix Failed",
+    "status": "machine",
+    "text": "Sikertelen adatjavítás"
+  },
+  "Interval": {
+    "source": "Interval",
+    "status": "machine",
+    "text": "Időköz"
+  },
+  "Invalid response": {
+    "source": "Invalid response",
+    "status": "machine",
+    "text": "Érvénytelen válasz"
+  },
+  "Items by Category": {
+    "source": "Items by Category",
+    "status": "machine",
+    "text": "Tételek kategóriánként"
+  },
+  "Last 4 Digits": {
+    "source": "Last 4 Digits",
+    "status": "machine",
+    "text": "Utolsó 4 számjegy"
+  },
+  "Left": {
+    "source": "Left",
+    "status": "machine",
+    "text": "Balra"
+  },
+  "Left with space": {
+    "source": "Left with space",
+    "status": "machine",
+    "text": "Balra, szóközzel"
+  },
+  "Liabilities": {
+    "source": "Liabilities",
+    "status": "machine",
+    "text": "Kötelezettségek"
+  },
+  "Liability": {
+    "source": "Liability",
+    "status": "machine",
+    "text": "Kötelezettség"
+  },
+  "List": {
+    "source": "List",
+    "status": "machine",
+    "text": "Lista"
+  },
+  "Listening… Tap to stop.": {
+    "source": "Listening… Tap to stop.",
+    "status": "machine",
+    "text": "Figyelés… Koppints a leállításhoz."
+  },
+  "Loading all selected transactions…": {
+    "source": "Loading all selected transactions…",
+    "status": "machine",
+    "text": "Az összes kijelölt tranzakció betöltése…"
+  },
+  "Location": {
+    "source": "Location",
+    "status": "machine",
+    "text": "Helyszín"
+  },
+  "Location Name": {
+    "source": "Location Name",
+    "status": "machine",
+    "text": "Helyszín neve"
+  },
+  "Location name is required": {
+    "source": "Location name is required",
+    "status": "machine",
+    "text": "A helyszín nevét meg kell adni"
+  },
+  "Locations": {
+    "source": "Locations",
+    "status": "machine",
+    "text": "Helyszínek"
+  },
+  "Log Out": {
+    "source": "Log Out",
+    "status": "machine",
+    "text": "Kijelentkezés"
+  },
+  "Log Out Anyway": {
+    "source": "Log Out Anyway",
+    "status": "machine",
+    "text": "Kijelentkezés mindenképp"
+  },
+  "Log out? This erases the data on this device. Your data stays on the server.": {
+    "source": "Log out? This erases the data on this device. Your data stays on the server.",
+    "status": "machine",
+    "text": "Kijelentkezel? Ezzel törlődnek az adatok erről az eszközről. Az adataid a szerveren maradnak."
+  },
+  "Logging in…": {
+    "source": "Logging in…",
+    "status": "machine",
+    "text": "Bejelentkezés…"
+  },
+  "Logging out…": {
+    "source": "Logging out…",
+    "status": "machine",
+    "text": "Kijelentkezés…"
+  },
+  "Market rates don't go back that far: add a rate in Settings → Exchange Rates.": {
+    "source": "Market rates don't go back that far: add a rate in Settings → Exchange Rates.",
+    "status": "machine",
+    "text": "A piaci árfolyamok nem nyúlnak vissza eddig: adj meg árfolyamot a Beállítások → Árfolyamok részen."
+  },
+  "Market rates will arrive with the next connection to the server.": {
+    "source": "Market rates will arrive with the next connection to the server.",
+    "status": "machine",
+    "text": "A piaci árfolyamok a szerverrel való következő kapcsolatkor érkeznek meg."
+  },
+  "Matching with your transactions…": {
+    "source": "Matching with your transactions…",
+    "status": "machine",
+    "text": "Összevetés a tranzakcióiddal…"
+  },
+  "Microphone access is off. Allow it in Settings, or type instead.": {
+    "source": "Microphone access is off. Allow it in Settings, or type instead.",
+    "status": "machine",
+    "text": "A mikrofonhoz való hozzáférés ki van kapcsolva. Engedélyezd a Beállításokban, vagy gépeld be a szöveget."
+  },
+  "Mode": {
+    "source": "Mode",
+    "status": "machine",
+    "text": "Típus"
+  },
+  "Month": {
+    "source": "Month",
+    "status": "machine",
+    "text": "Hónap"
+  },
+  "Monthly": {
+    "source": "Monthly",
+    "status": "machine",
+    "text": "Havonta"
+  },
+  "Monthly Pattern": {
+    "source": "Monthly Pattern",
+    "status": "machine",
+    "text": "Havi minta"
+  },
+  "Move To…": {
+    "source": "Move To…",
+    "status": "machine",
+    "text": "Áthelyezés ide…"
+  },
+  "Multiplier: %lld": {
+    "source": "Multiplier: %lld",
+    "status": "machine",
+    "text": "Szorzó: %lld"
+  },
+  "N/A": {
+    "source": "N/A",
+    "status": "machine",
+    "text": "N/A"
+  },
+  "Name": {
+    "source": "Name",
+    "status": "machine",
+    "text": "Név"
+  },
+  "Net Worth": {
+    "source": "Net Worth",
+    "status": "machine",
+    "text": "Nettó vagyon"
+  },
+  "Net Worth: %@, Assets: %@, Liabilities: %@": {
+    "source": "Net Worth: %1$@, Assets: %2$@, Liabilities: %3$@",
+    "status": "machine",
+    "text": "Nettó vagyon: %1$@, eszközök: %2$@, kötelezettségek: %3$@"
+  },
+  "New Account": {
+    "source": "New Account",
+    "status": "machine",
+    "text": "Új számla"
+  },
+  "New Attribute": {
+    "source": "New Attribute",
+    "status": "machine",
+    "text": "Új attribútum"
+  },
+  "New Budget": {
+    "source": "New Budget",
+    "status": "machine",
+    "text": "Új költségvetés"
+  },
+  "New Category": {
+    "source": "New Category",
+    "status": "machine",
+    "text": "Új kategória"
+  },
+  "New Currency": {
+    "source": "New Currency",
+    "status": "machine",
+    "text": "Új pénznem"
+  },
+  "New Exchange Rate": {
+    "source": "New Exchange Rate",
+    "status": "machine",
+    "text": "Új árfolyam"
+  },
+  "New Location": {
+    "source": "New Location",
+    "status": "machine",
+    "text": "Új helyszín"
+  },
+  "New Payee": {
+    "source": "New Payee",
+    "status": "machine",
+    "text": "Új partner"
+  },
+  "New Project": {
+    "source": "New Project",
+    "status": "machine",
+    "text": "Új projekt"
+  },
+  "New Scheduled": {
+    "source": "New Scheduled",
+    "status": "machine",
+    "text": "Új ütemezett tranzakció"
+  },
+  "New Template": {
+    "source": "New Template",
+    "status": "machine",
+    "text": "Új sablon"
+  },
+  "New Transaction": {
+    "source": "New Transaction",
+    "status": "machine",
+    "text": "Új tranzakció"
+  },
+  "New Transfer": {
+    "source": "New Transfer",
+    "status": "machine",
+    "text": "Új átvezetés"
+  },
+  "New payee": {
+    "source": "New payee",
+    "status": "machine",
+    "text": "Új partner"
+  },
+  "Newest First": {
+    "source": "Newest First",
+    "status": "machine",
+    "text": "Legújabb elöl"
+  },
+  "Next 3 Months": {
+    "source": "Next 3 Months",
+    "status": "machine",
+    "text": "Következő 3 hónap"
+  },
+  "Next Month": {
+    "source": "Next Month",
+    "status": "machine",
+    "text": "Következő hónap"
+  },
+  "Next Week": {
+    "source": "Next Week",
+    "status": "machine",
+    "text": "Következő hét"
+  },
+  "No": {
+    "source": "No",
+    "status": "machine",
+    "text": "Nem"
+  },
+  "No Accounts": {
+    "source": "No Accounts",
+    "status": "machine",
+    "text": "Nincsenek számlák"
+  },
+  "No Attributes": {
+    "source": "No Attributes",
+    "status": "machine",
+    "text": "Nincsenek attribútumok"
+  },
+  "No Budgets": {
+    "source": "No Budgets",
+    "status": "machine",
+    "text": "Nincsenek költségvetések"
+  },
+  "No Camera": {
+    "source": "No Camera",
+    "status": "machine",
+    "text": "Nincs kamera"
+  },
+  "No Camera Access": {
+    "source": "No Camera Access",
+    "status": "machine",
+    "text": "Nincs hozzáférés a kamerához"
+  },
+  "No Categories": {
+    "source": "No Categories",
+    "status": "machine",
+    "text": "Nincsenek kategóriák"
+  },
+  "No Category": {
+    "source": "No Category",
+    "status": "machine",
+    "text": "Nincs kategória"
+  },
+  "No Currencies": {
+    "source": "No Currencies",
+    "status": "machine",
+    "text": "Nincsenek pénznemek"
+  },
+  "No Data": {
+    "source": "No Data",
+    "status": "machine",
+    "text": "Nincs adat"
+  },
+  "No Exchange Rates": {
+    "source": "No Exchange Rates",
+    "status": "machine",
+    "text": "Nincsenek árfolyamok"
+  },
+  "No Location": {
+    "source": "No Location",
+    "status": "machine",
+    "text": "Nincs helyszín"
+  },
+  "No Locations": {
+    "source": "No Locations",
+    "status": "machine",
+    "text": "Nincsenek helyszínek"
+  },
+  "No Matching Transactions": {
+    "source": "No Matching Transactions",
+    "status": "machine",
+    "text": "Nincs egyező tranzakció"
+  },
+  "No Parent (root category)": {
+    "source": "No Parent (root category)",
+    "status": "machine",
+    "text": "Nincs szülő (főkategória)"
+  },
+  "No Payee": {
+    "source": "No Payee",
+    "status": "machine",
+    "text": "Nincs partner"
+  },
+  "No Payees": {
+    "source": "No Payees",
+    "status": "machine",
+    "text": "Nincsenek partnerek"
+  },
+  "No Project": {
+    "source": "No Project",
+    "status": "machine",
+    "text": "Nincs projekt"
+  },
+  "No Projects": {
+    "source": "No Projects",
+    "status": "machine",
+    "text": "Nincsenek projektek"
+  },
+  "No Recurrence": {
+    "source": "No Recurrence",
+    "status": "machine",
+    "text": "Nincs ismétlődés"
+  },
+  "No Scheduled Transactions": {
+    "source": "No Scheduled Transactions",
+    "status": "machine",
+    "text": "Nincsenek ütemezett tranzakciók"
+  },
+  "No Templates": {
+    "source": "No Templates",
+    "status": "machine",
+    "text": "Nincsenek sablonok"
+  },
+  "No Transactions": {
+    "source": "No Transactions",
+    "status": "machine",
+    "text": "Nincsenek tranzakciók"
+  },
+  "No accounts to display.": {
+    "source": "No accounts to display.",
+    "status": "machine",
+    "text": "Nincs megjeleníthető számla."
+  },
+  "No active payees found.": {
+    "source": "No active payees found.",
+    "status": "machine",
+    "text": "Nem található aktív partner."
+  },
+  "No active projects found.": {
+    "source": "No active projects found.",
+    "status": "machine",
+    "text": "Nem található aktív projekt."
+  },
+  "No amount was read.": {
+    "source": "No amount was read.",
+    "status": "machine",
+    "text": "Nem sikerült összeget beolvasni."
+  },
+  "No attributes defined": {
+    "source": "No attributes defined",
+    "status": "machine",
+    "text": "Nincsenek megadott attribútumok"
+  },
+  "No budgets for this period.": {
+    "source": "No budgets for this period.",
+    "status": "machine",
+    "text": "Ehhez az időszakhoz nincs költségvetés."
+  },
+  "No camera is available. Choose a photo or a file instead.": {
+    "source": "No camera is available. Choose a photo or a file instead.",
+    "status": "machine",
+    "text": "Nem érhető el kamera. Válassz inkább egy fotót vagy fájlt."
+  },
+  "No categories found.": {
+    "source": "No categories found.",
+    "status": "machine",
+    "text": "Nem található kategória."
+  },
+  "No connection to the server.": {
+    "source": "No connection to the server.",
+    "status": "machine",
+    "text": "Nincs kapcsolat a szerverrel."
+  },
+  "No date was read.": {
+    "source": "No date was read.",
+    "status": "machine",
+    "text": "Nem sikerült dátumot beolvasni."
+  },
+  "No exchange rate on %@ to convert %@ to %@.": {
+    "source": "No exchange rate on %1$@ to convert %2$@ to %3$@.",
+    "status": "machine",
+    "text": "Nincs árfolyam erre a napra: %1$@ (%2$@ → %3$@)."
+  },
+  "No locations found.": {
+    "source": "No locations found.",
+    "status": "machine",
+    "text": "Nem található helyszín."
+  },
+  "No payee": {
+    "source": "No payee",
+    "status": "machine",
+    "text": "Nincs partner"
+  },
+  "No payees found.": {
+    "source": "No payees found.",
+    "status": "machine",
+    "text": "Nem található partner."
+  },
+  "No recurrence": {
+    "source": "No recurrence",
+    "status": "machine",
+    "text": "Nincs ismétlődés"
+  },
+  "No transactions for this period.": {
+    "source": "No transactions for this period.",
+    "status": "machine",
+    "text": "Ebben az időszakban nincsenek tranzakciók."
+  },
+  "No transactions found for the selected filters.": {
+    "source": "No transactions found for the selected filters.",
+    "status": "machine",
+    "text": "A kiválasztott szűrőknek nem felel meg tranzakció."
+  },
+  "None": {
+    "source": "None",
+    "status": "machine",
+    "text": "Nincs"
+  },
+  "Not Synced": {
+    "source": "Not Synced",
+    "status": "machine",
+    "text": "Nincs szinkronizálva"
+  },
+  "Not a Transfer": {
+    "source": "Not a Transfer",
+    "status": "machine",
+    "text": "Nem átvezetés"
+  },
+  "Not selected": {
+    "source": "Not selected",
+    "status": "machine",
+    "text": "Nincs kijelölve"
+  },
+  "Not synced yet": {
+    "source": "Not synced yet",
+    "status": "machine",
+    "text": "Még nincs szinkronizálva"
+  },
+  "Not synced: no connection": {
+    "source": "Not synced: no connection",
+    "status": "machine",
+    "text": "Nincs szinkronizálva: nincs kapcsolat"
+  },
+  "Not synced: the server didn't accept a change": {
+    "source": "Not synced: the server didn't accept a change",
+    "status": "machine",
+    "text": "Nincs szinkronizálva: a szerver nem fogadott el egy módosítást"
+  },
+  "Not synced: will try again": {
+    "source": "Not synced: will try again",
+    "status": "machine",
+    "text": "Nincs szinkronizálva: újrapróbálkozik"
+  },
+  "Note": {
+    "source": "Note",
+    "status": "machine",
+    "text": "Megjegyzés"
+  },
+  "Nothing was imported.": {
+    "source": "Nothing was imported.",
+    "status": "machine",
+    "text": "Nem történt importálás."
+  },
+  "Number": {
+    "source": "Number",
+    "status": "machine",
+    "text": "Szám"
+  },
+  "OK": {
+    "source": "OK",
+    "status": "machine",
+    "text": "OK"
+  },
+  "Oldest First": {
+    "source": "Oldest First",
+    "status": "machine",
+    "text": "Legrégebbi elöl"
+  },
+  "On Date": {
+    "source": "On Date",
+    "status": "machine",
+    "text": "Adott napon"
+  },
+  "On day %lld": {
+    "source": "On day %lld",
+    "status": "machine",
+    "text": "%lld. napon"
+  },
+  "On the statement": {
+    "source": "On the statement",
+    "status": "machine",
+    "text": "A számlakivonaton"
+  },
+  "Open Settings": {
+    "source": "Open Settings",
+    "status": "machine",
+    "text": "Beállítások megnyitása"
+  },
+  "Opening Balance": {
+    "source": "Opening Balance",
+    "status": "machine",
+    "text": "Nyitóegyenleg"
+  },
+  "Opening amount (%@)": {
+    "source": "Opening amount (%@)",
+    "status": "machine",
+    "text": "Nyitó összeg (%@)"
+  },
+  "Operation": {
+    "source": "Operation",
+    "status": "machine",
+    "text": "Tétel"
+  },
+  "Ordinal": {
+    "source": "Ordinal",
+    "status": "machine",
+    "text": "Hányadik"
+  },
+  "Other": {
+    "source": "Other",
+    "status": "machine",
+    "text": "Egyéb"
+  },
+  "PDF document": {
+    "source": "PDF document",
+    "status": "machine",
+    "text": "PDF-dokumentum"
+  },
+  "Paid with": {
+    "source": "Paid with",
+    "status": "machine",
+    "text": "Fizetve ezzel"
+  },
+  "Parent": {
+    "source": "Parent",
+    "status": "machine",
+    "text": "Szülőkategória"
+  },
+  "Parsing backup...": {
+    "source": "Parsing backup...",
+    "status": "machine",
+    "text": "Biztonsági mentés feldolgozása…"
+  },
+  "Partly selected": {
+    "source": "Partly selected",
+    "status": "machine",
+    "text": "Részben kijelölve"
+  },
+  "Payee": {
+    "source": "Payee",
+    "status": "machine",
+    "text": "Partner"
+  },
+  "Payee Name": {
+    "source": "Payee Name",
+    "status": "machine",
+    "text": "Partner neve"
+  },
+  "Payee name is required": {
+    "source": "Payee name is required",
+    "status": "machine",
+    "text": "A partner nevét meg kell adni"
+  },
+  "Payees": {
+    "source": "Payees",
+    "status": "machine",
+    "text": "Partnerek"
+  },
+  "Payment Day": {
+    "source": "Payment Day",
+    "status": "machine",
+    "text": "Esedékesség napja"
+  },
+  "Payment Type": {
+    "source": "Payment Type",
+    "status": "machine",
+    "text": "Fizetési szolgáltatás"
+  },
+  "Payment day must be between 1 and 31": {
+    "source": "Payment day must be between 1 and 31",
+    "status": "machine",
+    "text": "Az esedékesség napjának 1 és 31 között kell lennie"
+  },
+  "Pending": {
+    "source": "Pending",
+    "status": "machine",
+    "text": "Függőben"
+  },
+  "Pending changes": {
+    "source": "Pending changes",
+    "status": "machine",
+    "text": "Függő módosítások"
+  },
+  "Period": {
+    "source": "Period",
+    "status": "machine",
+    "text": "Időszak"
+  },
+  "Photo": {
+    "source": "Photo",
+    "status": "machine",
+    "text": "Fotó"
+  },
+  "Photos": {
+    "source": "Photos",
+    "status": "machine",
+    "text": "Fotók"
+  },
+  "Please select a currency.": {
+    "source": "Please select a currency.",
+    "status": "machine",
+    "text": "Válassz pénznemet."
+  },
+  "Previous Month": {
+    "source": "Previous Month",
+    "status": "machine",
+    "text": "Előző hónap"
+  },
+  "Previous Week": {
+    "source": "Previous Week",
+    "status": "machine",
+    "text": "Előző hét"
+  },
+  "Previous Year": {
+    "source": "Previous Year",
+    "status": "machine",
+    "text": "Előző év"
+  },
+  "Privacy Policy": {
+    "source": "Privacy Policy",
+    "status": "machine",
+    "text": "Adatvédelmi irányelvek"
+  },
+  "Probably already entered": {
+    "source": "Probably already entered",
+    "status": "machine",
+    "text": "Valószínűleg már rögzítve"
+  },
+  "Project": {
+    "source": "Project",
+    "status": "machine",
+    "text": "Projekt"
+  },
+  "Project Name": {
+    "source": "Project Name",
+    "status": "machine",
+    "text": "Projekt neve"
+  },
+  "Project name is required": {
+    "source": "Project name is required",
+    "status": "machine",
+    "text": "A projekt nevét meg kell adni"
+  },
+  "Projects": {
+    "source": "Projects",
+    "status": "machine",
+    "text": "Projektek"
+  },
+  "QIF file": {
+    "source": "QIF file",
+    "status": "machine",
+    "text": "QIF-fájl"
+  },
+  "Rate": {
+    "source": "Rate",
+    "status": "machine",
+    "text": "Árfolyam"
+  },
+  "Rate must be a positive number.": {
+    "source": "Rate must be a positive number.",
+    "status": "machine",
+    "text": "Az árfolyamnak pozitív számnak kell lennie."
+  },
+  "Reading documents is unavailable right now. Try again in a few minutes.": {
+    "source": "Reading documents is unavailable right now. Try again in a few minutes.",
+    "status": "machine",
+    "text": "A dokumentumok beolvasása most nem érhető el. Próbáld újra néhány perc múlva."
+  },
+  "Reading the document…": {
+    "source": "Reading the document…",
+    "status": "machine",
+    "text": "A dokumentum beolvasása…"
+  },
+  "Ready to review.": {
+    "source": "Ready to review.",
+    "status": "machine",
+    "text": "Ellenőrzésre kész."
+  },
+  "Rebuilding balances...": {
+    "source": "Rebuilding balances...",
+    "status": "machine",
+    "text": "Egyenlegek újraszámítása…"
+  },
+  "Receipt": {
+    "source": "Receipt",
+    "status": "machine",
+    "text": "Nyugta"
+  },
+  "Receipt in %lld Photos": {
+    "source": {
+      "one": "Receipt in %lld Photo",
+      "other": "Receipt in %lld Photos"
+    },
+    "status": "machine",
+    "text": {
+      "one": "Nyugta %lld fotón",
+      "other": "Nyugta %lld fotón"
+    }
+  },
+  "Reconcile": {
+    "source": "Reconcile",
+    "status": "machine",
+    "text": "Egyeztetés"
+  },
+  "Reconcile %lld transactions?": {
+    "source": {
+      "one": "Reconcile %lld transaction?",
+      "other": "Reconcile %lld transactions?"
+    },
+    "status": "machine",
+    "text": {
+      "one": "%lld tranzakció megjelölése egyeztetettként?",
+      "other": "%lld tranzakció megjelölése egyeztetettként?"
+    }
+  },
+  "Reconcile failed: %@": {
+    "source": "Reconcile failed: %@",
+    "status": "machine",
+    "text": "Nem sikerült egyeztetettként megjelölni: %@"
+  },
+  "Reconciled": {
+    "source": "Reconciled",
+    "status": "machine",
+    "text": "Egyeztetett"
+  },
+  "Reconciling %lld transactions…": {
+    "source": {
+      "one": "Reconciling %lld transaction…",
+      "other": "Reconciling %lld transactions…"
+    },
+    "status": "machine",
+    "text": {
+      "one": "%lld tranzakció megjelölése egyeztetettként…",
+      "other": "%lld tranzakció megjelölése egyeztetettként…"
+    }
+  },
+  "Reconstructing categories...": {
+    "source": "Reconstructing categories...",
+    "status": "machine",
+    "text": "Kategóriák helyreállítása…"
+  },
+  "Recurrence": {
+    "source": "Recurrence",
+    "status": "machine",
+    "text": "Ismétlődés"
+  },
+  "Reference Currency": {
+    "source": "Reference Currency",
+    "status": "machine",
+    "text": "Referencia-pénznem"
+  },
+  "Refreshing…": {
+    "source": "Refreshing…",
+    "status": "machine",
+    "text": "Frissítés…"
+  },
+  "Remember Last Account": {
+    "source": "Remember Last Account",
+    "status": "machine",
+    "text": "Utoljára használt számla megőrzése"
+  },
+  "Remove Photo %lld": {
+    "source": "Remove Photo %lld",
+    "status": "machine",
+    "text": "%lld. fotó eltávolítása"
+  },
+  "Repeat %lld times": {
+    "source": {
+      "one": "Repeat %lld time",
+      "other": "Repeat %lld times"
+    },
+    "status": "machine",
+    "text": {
+      "one": "Ismétlés %lld alkalommal",
+      "other": "Ismétlés %lld alkalommal"
+    }
+  },
+  "Repeat On": {
+    "source": "Repeat On",
+    "status": "machine",
+    "text": "Ismétlés napjai"
+  },
+  "Report Filter": {
+    "source": "Report Filter",
+    "status": "machine",
+    "text": "Kimutatás szűrője"
+  },
+  "Report Preferences": {
+    "source": "Report Preferences",
+    "status": "machine",
+    "text": "Kimutatás beállításai"
+  },
+  "Reports": {
+    "source": "Reports",
+    "status": "machine",
+    "text": "Kimutatások"
+  },
+  "Reset": {
+    "source": "Reset",
+    "status": "machine",
+    "text": "Visszaállítás"
+  },
+  "Restore": {
+    "source": "Restore",
+    "status": "machine",
+    "text": "Visszaállítás"
+  },
+  "Restored": {
+    "source": "Restored",
+    "status": "machine",
+    "text": "Visszaállított"
+  },
+  "Restoring %@… %lld rows processed": {
+    "source": {
+      "one": "Restoring %1$@… %2$lld row processed",
+      "other": "Restoring %1$@… %2$lld rows processed"
+    },
+    "status": "machine",
+    "text": {
+      "one": "%1$@ visszaállítása… %2$lld sor feldolgozva",
+      "other": "%1$@ visszaállítása… %2$lld sor feldolgozva"
+    }
+  },
+  "Restoring system entities...": {
+    "source": "Restoring system entities...",
+    "status": "machine",
+    "text": "Rendszeradatok visszaállítása…"
+  },
+  "Review and Save": {
+    "source": "Review and Save",
+    "status": "machine",
+    "text": "Ellenőrzés és mentés"
+  },
+  "Right": {
+    "source": "Right",
+    "status": "machine",
+    "text": "Jobbra"
+  },
+  "Right with space": {
+    "source": "Right with space",
+    "status": "machine",
+    "text": "Jobbra, szóközzel"
+  },
+  "Run": {
+    "source": "Run",
+    "status": "machine",
+    "text": "Futtatás"
+  },
+  "Run Integrity Fix?": {
+    "source": "Run Integrity Fix?",
+    "status": "machine",
+    "text": "Futtatod az adatjavítást?"
+  },
+  "Running restore scripts...": {
+    "source": "Running restore scripts...",
+    "status": "machine",
+    "text": "Visszaállító szkriptek futtatása…"
+  },
+  "Save": {
+    "source": "Save",
+    "status": "machine",
+    "text": "Mentés"
+  },
+  "Save %lld Transactions": {
+    "source": {
+      "one": "Save 1 Transaction",
+      "other": "Save %lld Transactions"
+    },
+    "status": "machine",
+    "text": {
+      "one": "%lld tranzakció mentése",
+      "other": "%lld tranzakció mentése"
+    }
+  },
+  "Save & New": {
+    "source": "Save & New",
+    "status": "machine",
+    "text": "Mentés és új"
+  },
+  "Save as Template": {
+    "source": "Save as Template",
+    "status": "machine",
+    "text": "Mentés sablonként"
+  },
+  "Saved.": {
+    "source": "Saved.",
+    "status": "machine",
+    "text": "Mentve."
+  },
+  "Saving Mode": {
+    "source": "Saving Mode",
+    "status": "machine",
+    "text": "Megtakarítási mód"
+  },
+  "Saving to device… %@ of %@ rows": {
+    "source": "Saving to device… %1$@ of %2$@ rows",
+    "status": "machine",
+    "text": "Mentés az eszközre… %1$@ / %2$@ sor"
+  },
+  "Say It": {
+    "source": "Say It",
+    "status": "machine",
+    "text": "Mondd be"
+  },
+  "Say It…": {
+    "source": "Say It…",
+    "status": "machine",
+    "text": "Mondd be…"
+  },
+  "Scheduled Transactions": {
+    "source": "Scheduled Transactions",
+    "status": "machine",
+    "text": "Ütemezett tranzakciók"
+  },
+  "Search Categories": {
+    "source": "Search Categories",
+    "status": "machine",
+    "text": "Kategória keresése"
+  },
+  "Search notes": {
+    "source": "Search notes",
+    "status": "machine",
+    "text": "Keresés a megjegyzésekben"
+  },
+  "Search payees": {
+    "source": "Search payees",
+    "status": "machine",
+    "text": "Partner keresése"
+  },
+  "Search templates": {
+    "source": "Search templates",
+    "status": "machine",
+    "text": "Sablon keresése"
+  },
+  "Select Account": {
+    "source": "Select Account",
+    "status": "machine",
+    "text": "Számla kiválasztása"
+  },
+  "Select All": {
+    "source": "Select All",
+    "status": "machine",
+    "text": "Összes kijelölése"
+  },
+  "Select Categories": {
+    "source": "Select Categories",
+    "status": "machine",
+    "text": "Kategóriák kiválasztása"
+  },
+  "Select Category": {
+    "source": "Select Category",
+    "status": "machine",
+    "text": "Kategória kiválasztása"
+  },
+  "Select Currency": {
+    "source": "Select Currency",
+    "status": "machine",
+    "text": "Pénznem kiválasztása"
+  },
+  "Select Locations": {
+    "source": "Select Locations",
+    "status": "machine",
+    "text": "Helyszínek kiválasztása"
+  },
+  "Select Parent": {
+    "source": "Select Parent",
+    "status": "machine",
+    "text": "Szülőkategória kiválasztása"
+  },
+  "Select Payee": {
+    "source": "Select Payee",
+    "status": "machine",
+    "text": "Partner kiválasztása"
+  },
+  "Select Payees": {
+    "source": "Select Payees",
+    "status": "machine",
+    "text": "Partnerek kiválasztása"
+  },
+  "Select Projects": {
+    "source": "Select Projects",
+    "status": "machine",
+    "text": "Projektek kiválasztása"
+  },
+  "Select Template": {
+    "source": "Select Template",
+    "status": "machine",
+    "text": "Sablon kiválasztása"
+  },
+  "Select Transactions": {
+    "source": "Select Transactions",
+    "status": "machine",
+    "text": "Tranzakciók kijelölése"
+  },
+  "Selected": {
+    "source": "Selected",
+    "status": "machine",
+    "text": "Kijelölve"
+  },
+  "Selected account has no currency.": {
+    "source": "Selected account has no currency.",
+    "status": "machine",
+    "text": "A kiválasztott számlának nincs pénzneme."
+  },
+  "Server retrying %@… %lld rows processed": {
+    "source": {
+      "one": "Server retrying %1$@… %2$lld row processed",
+      "other": "Server retrying %1$@… %2$lld rows processed"
+    },
+    "status": "machine",
+    "text": {
+      "one": "A szerver újrapróbálja: %1$@… %2$lld sor feldolgozva",
+      "other": "A szerver újrapróbálja: %1$@… %2$lld sor feldolgozva"
+    }
+  },
+  "Server retrying restore…": {
+    "source": "Server retrying restore…",
+    "status": "machine",
+    "text": "A szerver újrapróbálja a visszaállítást…"
+  },
+  "Set Recurrence": {
+    "source": "Set Recurrence",
+    "status": "machine",
+    "text": "Ismétlődés beállítása"
+  },
+  "Set as Default": {
+    "source": "Set as Default",
+    "status": "machine",
+    "text": "Beállítás fő pénznemként"
+  },
+  "Set home currency": {
+    "source": "Set home currency",
+    "status": "machine",
+    "text": "Fő pénznem beállítása"
+  },
+  "Setting up…": {
+    "source": "Setting up…",
+    "status": "machine",
+    "text": "Beállítás…"
+  },
+  "Settings": {
+    "source": "Settings",
+    "status": "machine",
+    "text": "Beállítások"
+  },
+  "Setup couldn't be finished.": {
+    "source": "Setup couldn't be finished.",
+    "status": "machine",
+    "text": "Nem sikerült befejezni a beállítást."
+  },
+  "Share Analytics": {
+    "source": "Share Analytics",
+    "status": "machine",
+    "text": "Elemzési adatok megosztása"
+  },
+  "Share usage data and crash reports to help improve Financisto": {
+    "source": "Share usage data and crash reports to help improve Financisto",
+    "status": "machine",
+    "text": "Használati adatok és hibajelentések megosztása a Financisto fejlesztéséhez"
+  },
+  "Short Code": {
+    "source": "Short Code",
+    "status": "machine",
+    "text": "Rövid kód"
+  },
+  "Show Category in Transfers": {
+    "source": "Show Category in Transfers",
+    "status": "machine",
+    "text": "Kategória megjelenítése átvezetéseknél"
+  },
+  "Show Location": {
+    "source": "Show Location",
+    "status": "machine",
+    "text": "Helyszín megjelenítése"
+  },
+  "Show Payee": {
+    "source": "Show Payee",
+    "status": "machine",
+    "text": "Partner megjelenítése"
+  },
+  "Show Tip": {
+    "source": "Show Tip",
+    "status": "machine",
+    "text": "Tipp megjelenítése"
+  },
+  "Sign in again to import documents.": {
+    "source": "Sign in again to import documents.",
+    "status": "machine",
+    "text": "Dokumentumok importálásához jelentkezz be újra."
+  },
+  "Sign in before syncing.": {
+    "source": "Sign in before syncing.",
+    "status": "machine",
+    "text": "Szinkronizálás előtt jelentkezz be."
+  },
+  "Sign-in failed (%lld): %@": {
+    "source": "Sign-in failed (%1$lld): %2$@",
+    "status": "machine",
+    "text": "Sikertelen bejelentkezés (%1$lld): %2$@"
+  },
+  "Signing out failed.": {
+    "source": "Signing out failed.",
+    "status": "machine",
+    "text": "A kijelentkezés sikertelen."
+  },
+  "Some changes on this device haven't reached the server. Log out anyway and lose them?": {
+    "source": "Some changes on this device haven't reached the server. Log out anyway and lose them?",
+    "status": "machine",
+    "text": "Néhány módosítás erről az eszközről nem jutott el a szerverre. Mindenképp kijelentkezel, és elveszíted őket?"
+  },
+  "Sort": {
+    "source": "Sort",
+    "status": "machine",
+    "text": "Rendezés"
+  },
+  "Sort Alphabetically": {
+    "source": "Sort Alphabetically",
+    "status": "machine",
+    "text": "Rendezés ábécérendben"
+  },
+  "Sort Order": {
+    "source": "Sort Order",
+    "status": "machine",
+    "text": "Rendezési sorrend"
+  },
+  "Sort Subcategories A–Z": {
+    "source": "Sort Subcategories A–Z",
+    "status": "machine",
+    "text": "Alkategóriák rendezése ábécérendben"
+  },
+  "Source": {
+    "source": "Source",
+    "status": "machine",
+    "text": "Forrás"
+  },
+  "Speak": {
+    "source": "Speak",
+    "status": "machine",
+    "text": "Beszéd"
+  },
+  "Speech recognition isn't available for this language on this iPhone. Type instead.": {
+    "source": "Speech recognition isn't available for this language on this iPhone. Type instead.",
+    "status": "machine",
+    "text": "Ezen az iPhone-on ehhez a nyelvhez nem érhető el beszédfelismerés. Gépeld be a szöveget."
+  },
+  "Speech recognition stopped. Tap to try again, or type.": {
+    "source": "Speech recognition stopped. Tap to try again, or type.",
+    "status": "machine",
+    "text": "A beszédfelismerés leállt. Koppints az újrapróbáláshoz, vagy gépeld be a szöveget."
+  },
+  "Split": {
+    "source": "Split",
+    "status": "machine",
+    "text": "Felosztás"
+  },
+  "Splits must equal the transaction amount": {
+    "source": "Splits must equal the transaction amount",
+    "status": "machine",
+    "text": "A felosztások összegének meg kell egyeznie a tranzakció összegével"
+  },
+  "Spoken Language": {
+    "source": "Spoken Language",
+    "status": "machine",
+    "text": "Beszélt nyelv"
+  },
+  "Start Date": {
+    "source": "Start Date",
+    "status": "machine",
+    "text": "Kezdő dátum"
+  },
+  "Statement": {
+    "source": "Statement",
+    "status": "machine",
+    "text": "Számlakivonat"
+  },
+  "Status": {
+    "source": "Status",
+    "status": "machine",
+    "text": "Állapot"
+  },
+  "Stop Listening": {
+    "source": "Stop Listening",
+    "status": "machine",
+    "text": "Figyelés leállítása"
+  },
+  "Stopped.": {
+    "source": "Stopped.",
+    "status": "machine",
+    "text": "Leállítva."
+  },
+  "Stops on date": {
+    "source": "Stops on date",
+    "status": "machine",
+    "text": "Adott napon véget ér"
+  },
+  "Summary": {
+    "source": "Summary",
+    "status": "machine",
+    "text": "Összegzés"
+  },
+  "Support": {
+    "source": "Support",
+    "status": "machine",
+    "text": "Támogatás"
+  },
+  "Symbol": {
+    "source": "Symbol",
+    "status": "machine",
+    "text": "Szimbólum"
+  },
+  "Symbol Format": {
+    "source": "Symbol Format",
+    "status": "machine",
+    "text": "Szimbólum helye"
+  },
+  "Sync Complete": {
+    "source": "Sync Complete",
+    "status": "machine",
+    "text": "A szinkronizálás befejeződött"
+  },
+  "Sync Failed": {
+    "source": "Sync Failed",
+    "status": "machine",
+    "text": "Sikertelen szinkronizálás"
+  },
+  "Sync Now": {
+    "source": "Sync Now",
+    "status": "machine",
+    "text": "Szinkronizálás most"
+  },
+  "Sync failed, so the document cannot be matched to your accounts. %@": {
+    "source": "Sync failed, so the document cannot be matched to your accounts. %@",
+    "status": "machine",
+    "text": "A szinkronizálás nem sikerült, ezért a dokumentum nem párosítható a számláidhoz. %@"
+  },
+  "Sync failed, so the transaction cannot be matched to your accounts. %@": {
+    "source": "Sync failed, so the transaction cannot be matched to your accounts. %@",
+    "status": "machine",
+    "text": "A szinkronizálás sikertelen, ezért a tranzakció nem rendelhető a számláidhoz. %@"
+  },
+  "Synced %@": {
+    "source": "Synced %@",
+    "status": "machine",
+    "text": "Szinkronizálva: %@"
+  },
+  "Synced just now": {
+    "source": "Synced just now",
+    "status": "machine",
+    "text": "Szinkronizálva az imént"
+  },
+  "Syncing your data…": {
+    "source": "Syncing your data…",
+    "status": "machine",
+    "text": "Adataid szinkronizálása…"
+  },
+  "Syncing…": {
+    "source": "Syncing…",
+    "status": "machine",
+    "text": "Szinkronizálás…"
+  },
+  "TOTAL IN HOME CURRENCY": {
+    "source": "TOTAL IN HOME CURRENCY",
+    "status": "machine",
+    "text": "ÖSSZESEN FŐ PÉNZNEMBEN"
+  },
+  "Take Next Photo": {
+    "source": "Take Next Photo",
+    "status": "machine",
+    "text": "Következő fotó készítése"
+  },
+  "Take Photo": {
+    "source": "Take Photo",
+    "status": "machine",
+    "text": "Fotó készítése"
+  },
+  "Tap + to add your first attribute.": {
+    "source": "Tap + to add your first attribute.",
+    "status": "machine",
+    "text": "Az első attribútum hozzáadásához koppints a + gombra."
+  },
+  "Tap + to add your first category.": {
+    "source": "Tap + to add your first category.",
+    "status": "machine",
+    "text": "Az első kategória hozzáadásához koppints a + gombra."
+  },
+  "Tap + to add your first currency.": {
+    "source": "Tap + to add your first currency.",
+    "status": "machine",
+    "text": "Az első pénznem hozzáadásához koppints a + gombra."
+  },
+  "Tap + to add your first location.": {
+    "source": "Tap + to add your first location.",
+    "status": "machine",
+    "text": "Az első helyszín hozzáadásához koppints a + gombra."
+  },
+  "Tap + to add your first payee.": {
+    "source": "Tap + to add your first payee.",
+    "status": "machine",
+    "text": "Az első partner hozzáadásához koppints a + gombra."
+  },
+  "Tap + to add your first project.": {
+    "source": "Tap + to add your first project.",
+    "status": "machine",
+    "text": "Az első projekt hozzáadásához koppints a + gombra."
+  },
+  "Tap + to create a new template, or save an existing transaction as a template from the Transactions tab.": {
+    "source": "Tap + to create a new template, or save an existing transaction as a template from the Transactions tab.",
+    "status": "machine",
+    "text": "Új sablon létrehozásához koppints a + gombra, vagy ments el egy meglévő tranzakciót sablonként a Tranzakciók lapon."
+  },
+  "Tap + to create a recurring transaction template.": {
+    "source": "Tap + to create a recurring transaction template.",
+    "status": "machine",
+    "text": "Ismétlődő tranzakció sablonjának létrehozásához koppints a + gombra."
+  },
+  "Tap + to create your first budget.": {
+    "source": "Tap + to create your first budget.",
+    "status": "machine",
+    "text": "Az első költségvetés létrehozásához koppints a + gombra."
+  },
+  "Tap + to record your first transaction.": {
+    "source": "Tap + to record your first transaction.",
+    "status": "machine",
+    "text": "Az első tranzakció rögzítéséhez koppints a + gombra."
+  },
+  "Tap to speak, or tap the text to type.": {
+    "source": "Tap to speak, or tap the text to type.",
+    "status": "machine",
+    "text": "Koppints a beszédhez, vagy koppints a szövegre a gépeléshez."
+  },
+  "Template Name": {
+    "source": "Template Name",
+    "status": "machine",
+    "text": "Sablon neve"
+  },
+  "Template Saved": {
+    "source": "Template Saved",
+    "status": "machine",
+    "text": "Sablon elmentve"
+  },
+  "Templates": {
+    "source": "Templates",
+    "status": "machine",
+    "text": "Sablonok"
+  },
+  "Terms of Use": {
+    "source": "Terms of Use",
+    "status": "machine",
+    "text": "Felhasználási feltételek"
+  },
+  "Text": {
+    "source": "Text",
+    "status": "machine",
+    "text": "Szöveg"
+  },
+  "The account was not deleted. Check the connection and try again.": {
+    "source": "The account was not deleted. Check the connection and try again.",
+    "status": "machine",
+    "text": "A fiók nem lett törölve. Ellenőrizd a kapcsolatot, és próbáld újra."
+  },
+  "The connection was interrupted. Try again.": {
+    "source": "The connection was interrupted. Try again.",
+    "status": "machine",
+    "text": "A kapcsolat megszakadt. Próbáld újra."
+  },
+  "The database couldn't be updated for this version of the app. To keep your data safe, the app stays closed and nothing is synced.": {
+    "source": "The database couldn't be updated for this version of the app. To keep your data safe, the app stays closed and nothing is synced.",
+    "status": "machine",
+    "text": "Az adatbázist nem sikerült frissíteni az app ezen verziójához. Az adataid védelmében az app zárva marad, és semmi sem szinkronizálódik."
+  },
+  "The document could not be read.": {
+    "source": "The document could not be read.",
+    "status": "machine",
+    "text": "A dokumentumot nem sikerült beolvasni."
+  },
+  "The import failed. Try again.": {
+    "source": "The import failed. Try again.",
+    "status": "machine",
+    "text": "Az importálás sikertelen. Próbáld újra."
+  },
+  "The operations do not match the statement's balances; some may be missing or misread.": {
+    "source": "The operations do not match the statement's balances; some may be missing or misread.",
+    "status": "machine",
+    "text": "A tételek nem egyeznek a számlakivonat egyenlegeivel; lehet, hogy némelyik hiányzik vagy hibásan lett beolvasva."
+  },
+  "The operations match the statement's balances.": {
+    "source": "The operations match the statement's balances.",
+    "status": "machine",
+    "text": "A tételek egyeznek a számlakivonat egyenlegeivel."
+  },
+  "The photo could not be taken. Try again.": {
+    "source": "The photo could not be taken. Try again.",
+    "status": "machine",
+    "text": "Nem sikerült elkészíteni a fotót. Próbáld újra."
+  },
+  "The photos don't look like one receipt. Import each receipt on its own.": {
+    "source": "The photos don't look like one receipt. Import each receipt on its own.",
+    "status": "machine",
+    "text": "A fotók nem egyetlen nyugtát mutatnak. Minden nyugtát külön importálj."
+  },
+  "The secure sign-in window could not be opened.": {
+    "source": "The secure sign-in window could not be opened.",
+    "status": "machine",
+    "text": "Nem sikerült megnyitni a biztonságos bejelentkezési ablakot."
+  },
+  "The server address in Settings → Sync is not valid.": {
+    "source": "The server address in Settings → Sync is not valid.",
+    "status": "machine",
+    "text": "A Beállítások → Szinkronizálás alatt megadott szervercím érvénytelen."
+  },
+  "The server could not import this device's data: %@": {
+    "source": "The server could not import this device's data: %@",
+    "status": "machine",
+    "text": "A szerver nem tudta importálni az eszköz adatait: %@"
+  },
+  "The server did not accept the sign-in. Sign in again.": {
+    "source": "The server did not accept the sign-in. Sign in again.",
+    "status": "machine",
+    "text": "A szerver nem fogadta el a bejelentkezést. Jelentkezz be újra."
+  },
+  "The server did not finish importing this device's data in time.": {
+    "source": "The server did not finish importing this device's data in time.",
+    "status": "machine",
+    "text": "A szerver nem fejezte be időben az eszköz adatainak importálását."
+  },
+  "The server didn't accept a change made on this device. Last synced: %@.": {
+    "source": "The server didn't accept a change made on this device. Last synced: %@.",
+    "status": "machine",
+    "text": "A szerver nem fogadott el egy ezen az eszközön végzett módosítást. Utolsó szinkronizálás: %@."
+  },
+  "The server failed (HTTP %lld). Try again later.": {
+    "source": "The server failed (HTTP %lld). Try again later.",
+    "status": "machine",
+    "text": "Szerverhiba (HTTP %lld). Próbáld újra később."
+  },
+  "The server rejected the request (HTTP %lld).": {
+    "source": "The server rejected the request (HTTP %lld).",
+    "status": "machine",
+    "text": "A szerver elutasította a kérést (HTTP %lld)."
+  },
+  "The server rejected the request (HTTP %lld): %@": {
+    "source": "The server rejected the request (HTTP %1$lld): %2$@",
+    "status": "machine",
+    "text": "A szerver elutasította a kérést (HTTP %1$lld): %2$@"
+  },
+  "The server sent a response the app could not read.": {
+    "source": "The server sent a response the app could not read.",
+    "status": "machine",
+    "text": "A szerver olyan választ küldött, amelyet az app nem tudott értelmezni."
+  },
+  "The session could not be saved securely (Keychain error %d).": {
+    "source": "The session could not be saved securely (Keychain error %d).",
+    "status": "machine",
+    "text": "A munkamenetet nem sikerült biztonságosan menteni (kulcskarika-hiba: %d)."
+  },
+  "The sign-in response did not match this request. Please try again.": {
+    "source": "The sign-in response did not match this request. Please try again.",
+    "status": "machine",
+    "text": "A bejelentkezési válasz nem egyezett ezzel a kéréssel. Próbáld újra."
+  },
+  "The sign-in response was not valid. Please try again.": {
+    "source": "The sign-in response was not valid. Please try again.",
+    "status": "machine",
+    "text": "A bejelentkezési válasz érvénytelen volt. Próbáld újra."
+  },
+  "The sign-in response was not valid: %@.": {
+    "source": "The sign-in response was not valid: %@.",
+    "status": "machine",
+    "text": "A bejelentkezési válasz érvénytelen volt: %@."
+  },
+  "The statement closes on the closing day; the payment is due on the payment day.": {
+    "source": "The statement closes on the closing day; the payment is due on the payment day.",
+    "status": "machine",
+    "text": "A kivonat a fordulónapon zárul; a befizetés az esedékesség napján esedékes."
+  },
+  "The sync server could not be reached.": {
+    "source": "The sync server could not be reached.",
+    "status": "machine",
+    "text": "A szinkronizálási szerver nem érhető el."
+  },
+  "The sync tables are missing: the database migration has not run.": {
+    "source": "The sync tables are missing: the database migration has not run.",
+    "status": "machine",
+    "text": "Hiányoznak a szinkronizálási táblák: az adatbázis-migráció nem futott le."
+  },
+  "The transaction is saved on this device and synced as usual.": {
+    "source": "The transaction is saved on this device and synced as usual.",
+    "status": "machine",
+    "text": "A tranzakció mentve lett ezen az eszközön, és a szokásos módon szinkronizálódik."
+  },
+  "The transactions are saved on this device and synced as usual.": {
+    "source": "The transactions are saved on this device and synced as usual.",
+    "status": "machine",
+    "text": "A tranzakciók mentve lettek ezen az eszközön, és a szokásos módon szinkronizálódnak."
+  },
+  "The upload did not finish. Try again.": {
+    "source": "The upload did not finish. Try again.",
+    "status": "machine",
+    "text": "A feltöltés nem fejeződött be. Próbáld újra."
+  },
+  "The upload failed. Try again.": {
+    "source": "The upload failed. Try again.",
+    "status": "machine",
+    "text": "A feltöltés sikertelen. Próbáld újra."
+  },
+  "There are no market rates for this currency: add a rate in Settings → Exchange Rates.": {
+    "source": "There are no market rates for this currency: add a rate in Settings → Exchange Rates.",
+    "status": "machine",
+    "text": "Ehhez a pénznemhez nincsenek piaci árfolyamok: adj meg árfolyamot a Beállítások → Árfolyamok részen."
+  },
+  "There are no market rates for this pair.": {
+    "source": "There are no market rates for this pair.",
+    "status": "machine",
+    "text": "Ehhez a párhoz nincsenek piaci árfolyamok."
+  },
+  "There is no market rate for this date.": {
+    "source": "There is no market rate for this date.",
+    "status": "machine",
+    "text": "Erre a dátumra nincs piaci árfolyam."
+  },
+  "These photos don't look like parts of one receipt or one statement. Try again with clearer photos.": {
+    "source": "These photos don't look like parts of one receipt or one statement. Try again with clearer photos.",
+    "status": "machine",
+    "text": "A fotók nem egyetlen nyugta vagy számlakivonat részeinek tűnnek. Próbáld újra élesebb fotókkal."
+  },
+  "These screenshots are from different accounts. Import each account on its own.": {
+    "source": "These screenshots are from different accounts. Import each account on its own.",
+    "status": "machine",
+    "text": "Ezek a képernyőképek különböző számlákról származnak. Minden számlát külön importálj."
+  },
+  "These words don't describe a transaction. Say what you paid or received, how much, and from which account.": {
+    "source": "These words don't describe a transaction. Say what you paid or received, how much, and from which account.",
+    "status": "machine",
+    "text": "Ezek a szavak nem írnak le tranzakciót. Mondd el, mit fizettél vagy kaptál, mennyit és melyik számláról."
+  },
+  "This CSV file is larger than 10 MB.": {
+    "source": "This CSV file is larger than 10 MB.",
+    "status": "machine",
+    "text": "Ez a CSV-fájl nagyobb 10 MB-nál."
+  },
+  "This Entry": {
+    "source": "This Entry",
+    "status": "machine",
+    "text": "Csak ez az időszak"
+  },
+  "This PDF is larger than 50 MB.": {
+    "source": "This PDF is larger than 50 MB.",
+    "status": "machine",
+    "text": "Ez a PDF nagyobb 50 MB-nál."
+  },
+  "This QIF file is larger than 10 MB.": {
+    "source": "This QIF file is larger than 10 MB.",
+    "status": "machine",
+    "text": "Ez a QIF-fájl nagyobb 10 MB-nál."
+  },
+  "This account has been deleted.": {
+    "source": "This account has been deleted.",
+    "status": "machine",
+    "text": "Ez a fiók törölve lett."
+  },
+  "This attribute is used by categories or transactions. Remove it from those first.": {
+    "source": "This attribute is used by categories or transactions. Remove it from those first.",
+    "status": "machine",
+    "text": "Ezt az attribútumot kategóriák vagy tranzakciók használják. Előbb távolítsd el belőlük."
+  },
+  "This cannot be undone.": {
+    "source": "This cannot be undone.",
+    "status": "machine",
+    "text": "Ez nem vonható vissza."
+  },
+  "This cannot be undone. Running balances will be recalculated.": {
+    "source": "This cannot be undone. Running balances will be recalculated.",
+    "status": "machine",
+    "text": "Ez nem vonható vissza. A folyó egyenlegek újra lesznek számolva."
+  },
+  "This category has subcategories. Delete them first.": {
+    "source": "This category has subcategories. Delete them first.",
+    "status": "machine",
+    "text": "Ennek a kategóriának alkategóriái vannak. Előbb azokat töröld."
+  },
+  "This category is used by transactions.": {
+    "source": "This category is used by transactions.",
+    "status": "machine",
+    "text": "Ezt a kategóriát tranzakciók használják."
+  },
+  "This currency is used by %lld accounts. Remove the currency from those accounts first.": {
+    "source": {
+      "one": "This currency is used by %lld account. Remove the currency from that account first.",
+      "other": "This currency is used by %lld accounts. Remove the currency from those accounts first."
+    },
+    "status": "machine",
+    "text": {
+      "one": "Ezt a pénznemet %lld számla használja. Előbb távolítsd el a pénznemet arról a számláról.",
+      "other": "Ezt a pénznemet %lld számla használja. Előbb távolítsd el a pénznemet azokról a számlákról."
+    }
+  },
+  "This document can't be imported yet.": {
+    "source": "This document can't be imported yet.",
+    "status": "machine",
+    "text": "Ez a dokumentum még nem importálható."
+  },
+  "This document is too long to import at once: at most 20 pages, or about 150 statement lines.": {
+    "source": "This document is too long to import at once: at most 20 pages, or about 150 statement lines.",
+    "status": "machine",
+    "text": "Ez a dokumentum túl hosszú ahhoz, hogy egyszerre importáld: legfeljebb 20 oldal vagy nagyjából 150 számlakivonat-tétel lehet."
+  },
+  "This doesn't look like a receipt or a statement.": {
+    "source": "This doesn't look like a receipt or a statement.",
+    "status": "machine",
+    "text": "Ez nem tűnik nyugtának vagy számlakivonatnak."
+  },
+  "This file could not be read.": {
+    "source": "This file could not be read.",
+    "status": "machine",
+    "text": "Ezt a fájlt nem sikerült beolvasni."
+  },
+  "This file has several accounts. Import each account on its own.": {
+    "source": "This file has several accounts. Import each account on its own.",
+    "status": "machine",
+    "text": "Ez a fájl több számlát tartalmaz. Minden számlát külön importálj."
+  },
+  "This image could not be read.": {
+    "source": "This image could not be read.",
+    "status": "machine",
+    "text": "Ezt a képet nem sikerült beolvasni."
+  },
+  "This kind of file cannot be imported.": {
+    "source": "This kind of file cannot be imported.",
+    "status": "machine",
+    "text": "Ilyen típusú fájl nem importálható."
+  },
+  "This payee is used by transactions. Remove it from those transactions first.": {
+    "source": "This payee is used by transactions. Remove it from those transactions first.",
+    "status": "machine",
+    "text": "Ezt a partnert tranzakciók használják. Előbb távolítsd el azokból a tranzakciókból."
+  },
+  "This project is used by transactions. Remove it from those transactions first.": {
+    "source": "This project is used by transactions. Remove it from those transactions first.",
+    "status": "machine",
+    "text": "Ezt a projektet tranzakciók használják. Előbb távolítsd el azokból a tranzakciókból."
+  },
+  "This statement has too many operations to import at once: %lld. The limit is %lld.": {
+    "source": "This statement has too many operations to import at once: %1$lld. The limit is %2$lld.",
+    "status": "machine",
+    "text": "Ez a számlakivonat túl sok tételt tartalmaz ahhoz, hogy egyszerre importáld: %lld. A korlát %lld."
+  },
+  "This will mark the selected transactions as cleared.": {
+    "source": "This will mark the selected transactions as cleared.",
+    "status": "machine",
+    "text": "A kijelölt tranzakciók könyveltként lesznek megjelölve."
+  },
+  "This will mark the selected transactions as reconciled.": {
+    "source": "This will mark the selected transactions as reconciled.",
+    "status": "machine",
+    "text": "A kijelölt tranzakciók egyeztetettként lesznek megjelölve."
+  },
+  "This will permanently delete this scheduled transaction template.": {
+    "source": "This will permanently delete this scheduled transaction template.",
+    "status": "machine",
+    "text": "Ez véglegesen törli ezt az ütemezett tranzakciósablont."
+  },
+  "This will permanently delete this template.": {
+    "source": "This will permanently delete this template.",
+    "status": "machine",
+    "text": "Ez véglegesen törli ezt a sablont."
+  },
+  "This will repair account balances and system entities.": {
+    "source": "This will repair account balances and system entities.",
+    "status": "machine",
+    "text": "Ez kijavítja a számlaegyenlegeket és a rendszeradatokat."
+  },
+  "To": {
+    "source": "To",
+    "status": "machine",
+    "text": "Vége"
+  },
+  "To Account": {
+    "source": "To Account",
+    "status": "machine",
+    "text": "Célszámla"
+  },
+  "To Currency": {
+    "source": "To Currency",
+    "status": "machine",
+    "text": "Célpénznem"
+  },
+  "Today": {
+    "source": "Today",
+    "status": "machine",
+    "text": "Ma"
+  },
+  "Tomorrow": {
+    "source": "Tomorrow",
+    "status": "machine",
+    "text": "Holnap"
+  },
+  "Total": {
+    "source": "Total",
+    "status": "machine",
+    "text": "Összesen"
+  },
+  "Totals use market rates automatically. Tap + to use your own rates for a pair.": {
+    "source": "Totals use market rates automatically. Tap + to use your own rates for a pair.",
+    "status": "machine",
+    "text": "Az összesítések automatikusan piaci árfolyamokat használnak. Koppints a + gombra, ha egy párhoz saját árfolyamokat szeretnél."
+  },
+  "Transaction": {
+    "source": "Transaction",
+    "status": "machine",
+    "text": "Tranzakció"
+  },
+  "Transaction Form": {
+    "source": "Transaction Form",
+    "status": "machine",
+    "text": "Tranzakciós űrlap"
+  },
+  "Transaction Total": {
+    "source": "Transaction Total",
+    "status": "machine",
+    "text": "Tranzakciók összege"
+  },
+  "Transaction Total: %@": {
+    "source": "Transaction Total: %@",
+    "status": "machine",
+    "text": "Tranzakciók összege: %@"
+  },
+  "Transaction Total: Set home currency": {
+    "source": "Transaction Total: Set home currency",
+    "status": "machine",
+    "text": "Tranzakciók összege: Fő pénznem beállítása"
+  },
+  "Transaction saved as a reusable template.": {
+    "source": "Transaction saved as a reusable template.",
+    "status": "machine",
+    "text": "A tranzakció újrafelhasználható sablonként mentve."
+  },
+  "Transactions": {
+    "source": "Transactions",
+    "status": "machine",
+    "text": "Tranzakciók"
+  },
+  "Transfer": {
+    "source": "Transfer",
+    "status": "machine",
+    "text": "Átvezetés"
+  },
+  "Transfer from %@": {
+    "source": "Transfer from %@",
+    "status": "machine",
+    "text": "Átvezetés innen: %@"
+  },
+  "Transfer to %@": {
+    "source": "Transfer to %@",
+    "status": "machine",
+    "text": "Átvezetés ide: %@"
+  },
+  "Try Again": {
+    "source": "Try Again",
+    "status": "machine",
+    "text": "Újrapróbálás"
+  },
+  "Try Another Document": {
+    "source": "Try Another Document",
+    "status": "machine",
+    "text": "Másik dokumentum kipróbálása"
+  },
+  "Try adjusting your filters.": {
+    "source": "Try adjusting your filters.",
+    "status": "machine",
+    "text": "Próbáld módosítani a szűrőket."
+  },
+  "Type": {
+    "source": "Type",
+    "status": "machine",
+    "text": "Típus"
+  },
+  "Type cannot be changed while attribute is in use.": {
+    "source": "Type cannot be changed while attribute is in use.",
+    "status": "machine",
+    "text": "A típus nem módosítható, amíg az attribútum használatban van."
+  },
+  "Unable to save category. Try again.": {
+    "source": "Unable to save category. Try again.",
+    "status": "machine",
+    "text": "Nem sikerült menteni a kategóriát. Próbáld újra."
+  },
+  "Unchecked operations are not saved. Operations that look like transactions you already have start unchecked.": {
+    "source": "Unchecked operations are not saved. Operations that look like transactions you already have start unchecked.",
+    "status": "machine",
+    "text": "A be nem jelölt tételek nem lesznek mentve. A már meglévő tranzakcióidhoz hasonló tételek eleve nincsenek bejelölve."
+  },
+  "Understanding your words…": {
+    "source": "Understanding your words…",
+    "status": "machine",
+    "text": "Szavaid értelmezése…"
+  },
+  "Unknown": {
+    "source": "Unknown",
+    "status": "machine",
+    "text": "Ismeretlen"
+  },
+  "Unknown error": {
+    "source": "Unknown error",
+    "status": "machine",
+    "text": "Ismeretlen hiba"
+  },
+  "Unreconciled": {
+    "source": "Unreconciled",
+    "status": "machine",
+    "text": "Nem egyeztetett"
+  },
+  "Unsplit": {
+    "source": "Unsplit",
+    "status": "machine",
+    "text": "Fel nem osztott"
+  },
+  "Update This Transaction": {
+    "source": "Update This Transaction",
+    "status": "machine",
+    "text": "Tranzakció frissítése"
+  },
+  "Uploading…": {
+    "source": "Uploading…",
+    "status": "machine",
+    "text": "Feltöltés…"
+  },
+  "Values": {
+    "source": "Values",
+    "status": "machine",
+    "text": "Értékek"
+  },
+  "Waiting for server restore…": {
+    "source": "Waiting for server restore…",
+    "status": "machine",
+    "text": "Várakozás a szerveroldali visszaállításra…"
+  },
+  "Waiting to be read…": {
+    "source": "Waiting to be read…",
+    "status": "machine",
+    "text": "Beolvasásra vár…"
+  },
+  "Week": {
+    "source": "Week",
+    "status": "machine",
+    "text": "Hét"
+  },
+  "Weekly": {
+    "source": "Weekly",
+    "status": "machine",
+    "text": "Hetente"
+  },
+  "When off, this account's transactions are left out of totals and reports.": {
+    "source": "When off, this account's transactions are left out of totals and reports.",
+    "status": "machine",
+    "text": "Kikapcsolva a számla tranzakciói kimaradnak az összesítésekből és a kimutatásokból."
+  },
+  "Working…": {
+    "source": "Working…",
+    "status": "machine",
+    "text": "Folyamatban…"
+  },
+  "Year": {
+    "source": "Year",
+    "status": "machine",
+    "text": "Év"
+  },
+  "Yes": {
+    "source": "Yes",
+    "status": "machine",
+    "text": "Igen"
+  },
+  "Yesterday": {
+    "source": "Yesterday",
+    "status": "machine",
+    "text": "Tegnap"
+  },
+  "You manage the pairs below: totals use only your rates for them, never market rates. Delete a pair's rates to use market rates again.": {
+    "source": "You manage the pairs below: totals use only your rates for them, never market rates. Delete a pair's rates to use market rates again.",
+    "status": "machine",
+    "text": "Az alábbi párokat te kezeled: az összesítések ezekhez csak a te árfolyamaidat használják, piaci árfolyamot soha. Ha újra piaci árfolyamokat szeretnél, töröld a pár árfolyamait."
+  },
+  "You manage this pair's rates: add one on or before that date in Settings → Exchange Rates.": {
+    "source": "You manage this pair's rates: add one on or before that date in Settings → Exchange Rates.",
+    "status": "machine",
+    "text": "Ennek a párnak az árfolyamait te kezeled: adj meg egyet erre a dátumra vagy korábbra a Beállítások → Árfolyamok részen."
+  },
+  "You've reached this month's limit for importing documents. Try again next month.": {
+    "source": "You've reached this month's limit for importing documents. Try again next month.",
+    "status": "machine",
+    "text": "Elérted az e havi dokumentumimportálási korlátot. Próbáld újra jövő hónapban."
+  },
+  "You've reached today's limit for Say It. Try again tomorrow.": {
+    "source": "You've reached today's limit for Say It. Try again tomorrow.",
+    "status": "machine",
+    "text": "Elérted a Mondd be mai keretét. Próbáld újra holnap."
+  },
+  "You've reached today's limit for importing documents. Try again tomorrow.": {
+    "source": "You've reached today's limit for importing documents. Try again tomorrow.",
+    "status": "machine",
+    "text": "Elérted a mai dokumentumimportálási korlátot. Próbáld újra holnap."
+  },
+  "Your data has been imported successfully.": {
+    "source": "Your data has been imported successfully.",
+    "status": "machine",
+    "text": "Az adatok importálása sikerült."
+  },
+  "[Custom: %@]": {
+    "source": "[Custom: %@]",
+    "status": "machine",
+    "text": "[Egyéni: %@]"
+  },
+  "category.alcohol": {
+    "source": "Alcohol & Tobacco",
+    "status": "machine",
+    "text": "Alkohol és dohány"
+  },
+  "category.alcohol.alcohol": {
+    "source": "Alcohol",
+    "status": "machine",
+    "text": "Alkohol"
+  },
+  "category.alcohol.tobacco": {
+    "source": "Tobacco",
+    "status": "machine",
+    "text": "Dohány"
+  },
+  "category.education": {
+    "source": "Education",
+    "status": "machine",
+    "text": "Oktatás"
+  },
+  "category.education.supplies": {
+    "source": "Books & Supplies",
+    "status": "machine",
+    "text": "Könyvek és taneszközök"
+  },
+  "category.education.tuition": {
+    "source": "Tuition & Courses",
+    "status": "machine",
+    "text": "Tandíj és tanfolyamok"
+  },
+  "category.entertainment": {
+    "source": "Entertainment",
+    "status": "machine",
+    "text": "Szórakozás"
+  },
+  "category.entertainment.events": {
+    "source": "Events & Tickets",
+    "status": "machine",
+    "text": "Programok és jegyek"
+  },
+  "category.entertainment.hobbies": {
+    "source": "Hobbies",
+    "status": "machine",
+    "text": "Hobbik"
+  },
+  "category.entertainment.subscriptions": {
+    "source": "Subscriptions",
+    "status": "machine",
+    "text": "Előfizetések"
+  },
+  "category.family": {
+    "source": "Family & Pets",
+    "status": "machine",
+    "text": "Család és háziállatok"
+  },
+  "category.family.childcare": {
+    "source": "Childcare",
+    "status": "machine",
+    "text": "Gyermekfelügyelet"
+  },
+  "category.family.kids": {
+    "source": "Kids' Activities",
+    "status": "machine",
+    "text": "Gyerekprogramok"
+  },
+  "category.family.pets": {
+    "source": "Pets",
+    "status": "machine",
+    "text": "Háziállatok"
+  },
+  "category.finance": {
+    "source": "Finance",
+    "status": "machine",
+    "text": "Pénzügyek"
+  },
+  "category.finance.fees": {
+    "source": "Bank Fees & Interest",
+    "status": "machine",
+    "text": "Banki díjak és kamatok"
+  },
+  "category.finance.fines": {
+    "source": "Fines",
+    "status": "machine",
+    "text": "Bírságok"
+  },
+  "category.finance.insurance": {
+    "source": "Insurance",
+    "status": "machine",
+    "text": "Biztosítások"
+  },
+  "category.finance.taxes": {
+    "source": "Taxes",
+    "status": "machine",
+    "text": "Adók"
+  },
+  "category.food": {
+    "source": "Food",
+    "status": "machine",
+    "text": "Étkezés"
+  },
+  "category.food.groceries": {
+    "source": "Groceries",
+    "status": "machine",
+    "text": "Élelmiszer"
+  },
+  "category.food.restaurants": {
+    "source": "Restaurants & Cafés",
+    "status": "machine",
+    "text": "Éttermek és kávézók"
+  },
+  "category.food.takeaway": {
+    "source": "Takeaway & Delivery",
+    "status": "machine",
+    "text": "Elvitel és kiszállítás"
+  },
+  "category.gifts": {
+    "source": "Gifts & Donations",
+    "status": "machine",
+    "text": "Ajándékok és adományok"
+  },
+  "category.gifts.charity": {
+    "source": "Charity",
+    "status": "machine",
+    "text": "Jótékonyság"
+  },
+  "category.gifts.gifts": {
+    "source": "Gifts",
+    "status": "machine",
+    "text": "Ajándékok"
+  },
+  "category.health": {
+    "source": "Health & Personal Care",
+    "status": "machine",
+    "text": "Egészség és testápolás"
+  },
+  "category.health.beauty": {
+    "source": "Hair & Beauty",
+    "status": "machine",
+    "text": "Fodrász és kozmetika"
+  },
+  "category.health.fitness": {
+    "source": "Sport & Fitness",
+    "status": "machine",
+    "text": "Sport és fitnesz"
+  },
+  "category.health.medical": {
+    "source": "Medical",
+    "status": "machine",
+    "text": "Orvosi ellátás"
+  },
+  "category.health.pharmacy": {
+    "source": "Pharmacy",
+    "status": "machine",
+    "text": "Gyógyszertár"
+  },
+  "category.housing": {
+    "source": "Housing",
+    "status": "machine",
+    "text": "Lakhatás"
+  },
+  "category.housing.household": {
+    "source": "Repairs & Household",
+    "status": "machine",
+    "text": "Javítás és háztartás"
+  },
+  "category.housing.internet": {
+    "source": "Internet & Phone",
+    "status": "machine",
+    "text": "Internet és telefon"
+  },
+  "category.housing.mortgage": {
+    "source": "Mortgage",
+    "status": "machine",
+    "text": "Lakáshitel"
+  },
+  "category.housing.rent": {
+    "source": "Rent",
+    "status": "machine",
+    "text": "Lakbér"
+  },
+  "category.housing.utilities": {
+    "source": "Utilities",
+    "status": "machine",
+    "text": "Rezsi"
+  },
+  "category.income": {
+    "source": "Income",
+    "status": "machine",
+    "text": "Bevétel"
+  },
+  "category.income.bonus": {
+    "source": "Bonus",
+    "status": "machine",
+    "text": "Prémium"
+  },
+  "category.income.freelance": {
+    "source": "Freelance & Business",
+    "status": "machine",
+    "text": "Szabadúszás és vállalkozás"
+  },
+  "category.income.gifts": {
+    "source": "Gifts Received",
+    "status": "machine",
+    "text": "Kapott ajándékok"
+  },
+  "category.income.investments": {
+    "source": "Interest & Dividends",
+    "status": "machine",
+    "text": "Kamatok és osztalékok"
+  },
+  "category.income.refunds": {
+    "source": "Refunds",
+    "status": "machine",
+    "text": "Visszatérítések"
+  },
+  "category.income.rental": {
+    "source": "Rental Income",
+    "status": "machine",
+    "text": "Bérleti bevétel"
+  },
+  "category.income.salary": {
+    "source": "Salary",
+    "status": "machine",
+    "text": "Munkabér"
+  },
+  "category.shopping": {
+    "source": "Shopping",
+    "status": "machine",
+    "text": "Vásárlás"
+  },
+  "category.shopping.clothing": {
+    "source": "Clothing & Shoes",
+    "status": "machine",
+    "text": "Ruha és cipő"
+  },
+  "category.shopping.electronics": {
+    "source": "Electronics",
+    "status": "machine",
+    "text": "Elektronika"
+  },
+  "category.transport": {
+    "source": "Transport",
+    "status": "machine",
+    "text": "Közlekedés"
+  },
+  "category.transport.car": {
+    "source": "Car Service & Repairs",
+    "status": "machine",
+    "text": "Autószerviz és javítás"
+  },
+  "category.transport.fuel": {
+    "source": "Fuel",
+    "status": "machine",
+    "text": "Üzemanyag"
+  },
+  "category.transport.parking": {
+    "source": "Parking & Tolls",
+    "status": "machine",
+    "text": "Parkolás és útdíj"
+  },
+  "category.transport.public": {
+    "source": "Public Transport & Taxi",
+    "status": "machine",
+    "text": "Tömegközlekedés és taxi"
+  },
+  "category.travel": {
+    "source": "Travel",
+    "status": "machine",
+    "text": "Utazás"
+  },
+  "category.travel.bookings": {
+    "source": "Tickets & Bookings",
+    "status": "machine",
+    "text": "Jegyek és foglalások"
+  },
+  "category.travel.holiday": {
+    "source": "Holiday Spending",
+    "status": "machine",
+    "text": "Nyaralási kiadások"
+  },
+  "day": {
+    "source": "day",
+    "status": "machine",
+    "text": "nap"
+  },
+  "first": {
+    "source": "first",
+    "status": "machine",
+    "text": "első"
+  },
+  "fourth": {
+    "source": "fourth",
+    "status": "machine",
+    "text": "negyedik"
+  },
+  "home currency": {
+    "source": "home currency",
+    "status": "machine",
+    "text": "fő pénznem"
+  },
+  "last": {
+    "source": "last",
+    "status": "machine",
+    "text": "utolsó"
+  },
+  "never": {
+    "source": "never",
+    "status": "machine",
+    "text": "soha"
+  },
+  "on the first Friday": {
+    "source": "on the first Friday",
+    "status": "machine",
+    "text": "az első pénteken"
+  },
+  "on the first Monday": {
+    "source": "on the first Monday",
+    "status": "machine",
+    "text": "az első hétfőn"
+  },
+  "on the first Saturday": {
+    "source": "on the first Saturday",
+    "status": "machine",
+    "text": "az első szombaton"
+  },
+  "on the first Sunday": {
+    "source": "on the first Sunday",
+    "status": "machine",
+    "text": "az első vasárnap"
+  },
+  "on the first Thursday": {
+    "source": "on the first Thursday",
+    "status": "machine",
+    "text": "az első csütörtökön"
+  },
+  "on the first Tuesday": {
+    "source": "on the first Tuesday",
+    "status": "machine",
+    "text": "az első kedden"
+  },
+  "on the first Wednesday": {
+    "source": "on the first Wednesday",
+    "status": "machine",
+    "text": "az első szerdán"
+  },
+  "on the first day": {
+    "source": "on the first day",
+    "status": "machine",
+    "text": "az első napon"
+  },
+  "on the first weekday": {
+    "source": "on the first weekday",
+    "status": "machine",
+    "text": "az első munkanapon"
+  },
+  "on the first weekend day": {
+    "source": "on the first weekend day",
+    "status": "machine",
+    "text": "az első hétvégi napon"
+  },
+  "on the fourth Friday": {
+    "source": "on the fourth Friday",
+    "status": "machine",
+    "text": "a negyedik pénteken"
+  },
+  "on the fourth Monday": {
+    "source": "on the fourth Monday",
+    "status": "machine",
+    "text": "a negyedik hétfőn"
+  },
+  "on the fourth Saturday": {
+    "source": "on the fourth Saturday",
+    "status": "machine",
+    "text": "a negyedik szombaton"
+  },
+  "on the fourth Sunday": {
+    "source": "on the fourth Sunday",
+    "status": "machine",
+    "text": "a negyedik vasárnap"
+  },
+  "on the fourth Thursday": {
+    "source": "on the fourth Thursday",
+    "status": "machine",
+    "text": "a negyedik csütörtökön"
+  },
+  "on the fourth Tuesday": {
+    "source": "on the fourth Tuesday",
+    "status": "machine",
+    "text": "a negyedik kedden"
+  },
+  "on the fourth Wednesday": {
+    "source": "on the fourth Wednesday",
+    "status": "machine",
+    "text": "a negyedik szerdán"
+  },
+  "on the fourth day": {
+    "source": "on the fourth day",
+    "status": "machine",
+    "text": "a negyedik napon"
+  },
+  "on the fourth weekday": {
+    "source": "on the fourth weekday",
+    "status": "machine",
+    "text": "a negyedik munkanapon"
+  },
+  "on the fourth weekend day": {
+    "source": "on the fourth weekend day",
+    "status": "machine",
+    "text": "a negyedik hétvégi napon"
+  },
+  "on the last Friday": {
+    "source": "on the last Friday",
+    "status": "machine",
+    "text": "az utolsó pénteken"
+  },
+  "on the last Monday": {
+    "source": "on the last Monday",
+    "status": "machine",
+    "text": "az utolsó hétfőn"
+  },
+  "on the last Saturday": {
+    "source": "on the last Saturday",
+    "status": "machine",
+    "text": "az utolsó szombaton"
+  },
+  "on the last Sunday": {
+    "source": "on the last Sunday",
+    "status": "machine",
+    "text": "az utolsó vasárnap"
+  },
+  "on the last Thursday": {
+    "source": "on the last Thursday",
+    "status": "machine",
+    "text": "az utolsó csütörtökön"
+  },
+  "on the last Tuesday": {
+    "source": "on the last Tuesday",
+    "status": "machine",
+    "text": "az utolsó kedden"
+  },
+  "on the last Wednesday": {
+    "source": "on the last Wednesday",
+    "status": "machine",
+    "text": "az utolsó szerdán"
+  },
+  "on the last day": {
+    "source": "on the last day",
+    "status": "machine",
+    "text": "az utolsó napon"
+  },
+  "on the last weekday": {
+    "source": "on the last weekday",
+    "status": "machine",
+    "text": "az utolsó munkanapon"
+  },
+  "on the last weekend day": {
+    "source": "on the last weekend day",
+    "status": "machine",
+    "text": "az utolsó hétvégi napon"
+  },
+  "on the second Friday": {
+    "source": "on the second Friday",
+    "status": "machine",
+    "text": "a második pénteken"
+  },
+  "on the second Monday": {
+    "source": "on the second Monday",
+    "status": "machine",
+    "text": "a második hétfőn"
+  },
+  "on the second Saturday": {
+    "source": "on the second Saturday",
+    "status": "machine",
+    "text": "a második szombaton"
+  },
+  "on the second Sunday": {
+    "source": "on the second Sunday",
+    "status": "machine",
+    "text": "a második vasárnap"
+  },
+  "on the second Thursday": {
+    "source": "on the second Thursday",
+    "status": "machine",
+    "text": "a második csütörtökön"
+  },
+  "on the second Tuesday": {
+    "source": "on the second Tuesday",
+    "status": "machine",
+    "text": "a második kedden"
+  },
+  "on the second Wednesday": {
+    "source": "on the second Wednesday",
+    "status": "machine",
+    "text": "a második szerdán"
+  },
+  "on the second day": {
+    "source": "on the second day",
+    "status": "machine",
+    "text": "a második napon"
+  },
+  "on the second weekday": {
+    "source": "on the second weekday",
+    "status": "machine",
+    "text": "a második munkanapon"
+  },
+  "on the second weekend day": {
+    "source": "on the second weekend day",
+    "status": "machine",
+    "text": "a második hétvégi napon"
+  },
+  "on the third Friday": {
+    "source": "on the third Friday",
+    "status": "machine",
+    "text": "a harmadik pénteken"
+  },
+  "on the third Monday": {
+    "source": "on the third Monday",
+    "status": "machine",
+    "text": "a harmadik hétfőn"
+  },
+  "on the third Saturday": {
+    "source": "on the third Saturday",
+    "status": "machine",
+    "text": "a harmadik szombaton"
+  },
+  "on the third Sunday": {
+    "source": "on the third Sunday",
+    "status": "machine",
+    "text": "a harmadik vasárnap"
+  },
+  "on the third Thursday": {
+    "source": "on the third Thursday",
+    "status": "machine",
+    "text": "a harmadik csütörtökön"
+  },
+  "on the third Tuesday": {
+    "source": "on the third Tuesday",
+    "status": "machine",
+    "text": "a harmadik kedden"
+  },
+  "on the third Wednesday": {
+    "source": "on the third Wednesday",
+    "status": "machine",
+    "text": "a harmadik szerdán"
+  },
+  "on the third day": {
+    "source": "on the third day",
+    "status": "machine",
+    "text": "a harmadik napon"
+  },
+  "on the third weekday": {
+    "source": "on the third weekday",
+    "status": "machine",
+    "text": "a harmadik munkanapon"
+  },
+  "on the third weekend day": {
+    "source": "on the third weekend day",
+    "status": "machine",
+    "text": "a harmadik hétvégi napon"
+  },
+  "recurrence.monthlyOnDay": {
+    "source": "%1$@ %2$@",
+    "status": "machine",
+    "text": "%1$@ %2$@"
+  },
+  "second": {
+    "source": "second",
+    "status": "machine",
+    "text": "második"
+  },
+  "third": {
+    "source": "third",
+    "status": "machine",
+    "text": "harmadik"
+  },
+  "unknown date": {
+    "source": "unknown date",
+    "status": "machine",
+    "text": "ismeretlen dátum"
+  },
+  "via %@": {
+    "source": "via %@",
+    "status": "machine",
+    "text": "közvetítő: %@"
+  },
+  "weekday": {
+    "source": "weekday",
+    "status": "machine",
+    "text": "munkanap"
+  },
+  "weekend day": {
+    "source": "weekend day",
+    "status": "machine",
+    "text": "hétvégi nap"
+  }
+}

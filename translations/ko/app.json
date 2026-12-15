@@ -1,0 +1,4147 @@
+{
+  "%@ (Active)": {
+    "source": "%@ (Active)",
+    "status": "machine",
+    "text": "%@ (적용됨)"
+  },
+  "%@ and %lld more": {
+    "source": {
+      "one": "%1$@ and %2$lld more",
+      "other": "%1$@ and %2$lld more"
+    },
+    "status": "machine",
+    "text": {
+      "other": "%1$@ 외 %2$lld개"
+    }
+  },
+  "%@ for %lld times": {
+    "source": {
+      "one": "%1$@ for %2$lld time",
+      "other": "%1$@ for %2$lld times"
+    },
+    "status": "machine",
+    "text": {
+      "other": "%1$@, 총 %2$lld회"
+    }
+  },
+  "%@ is in another currency.": {
+    "source": "%@ is in another currency.",
+    "status": "machine",
+    "text": "%@의 통화가 다릅니다."
+  },
+  "%@ is not one of your accounts.": {
+    "source": "%@ is not one of your accounts.",
+    "status": "machine",
+    "text": "%@은(는) 내 계좌가 아닙니다."
+  },
+  "%@ on %@": {
+    "source": "%1$@ on %2$@",
+    "status": "machine",
+    "text": "%1$@ %2$@"
+  },
+  "%@ on day %lld": {
+    "source": "%1$@ on day %2$lld",
+    "status": "machine",
+    "text": "%1$@ %2$lld일"
+  },
+  "%@ until %@": {
+    "source": "%1$@ until %2$@",
+    "status": "machine",
+    "text": "%1$@, %2$@까지"
+  },
+  "%@. The backup file may be corrupted or from an incompatible version.": {
+    "source": "%@. The backup file may be corrupted or from an incompatible version.",
+    "status": "machine",
+    "text": "%@. 백업 파일이 손상되었거나 호환되지 않는 버전일 수 있습니다."
+  },
+  "%lld items": {
+    "source": {
+      "one": "%lld item",
+      "other": "%lld items"
+    },
+    "status": "machine",
+    "text": {
+      "other": "%lld개 항목"
+    }
+  },
+  "%lld of %lld Selected": {
+    "source": "%1$lld of %2$lld Selected",
+    "status": "machine",
+    "text": "%2$lld개 중 %1$lld개 선택됨"
+  },
+  "%lld of %lld entities": {
+    "source": "%1$lld of %2$lld entities",
+    "status": "machine",
+    "text": "%2$lld개 중 %1$lld개 항목"
+  },
+  "%lld selected": {
+    "source": {
+      "one": "%lld selected",
+      "other": "%lld selected"
+    },
+    "status": "machine",
+    "text": {
+      "other": "%lld개 선택됨"
+    }
+  },
+  "A photo could not be read.": {
+    "source": "A photo could not be read.",
+    "status": "machine",
+    "text": "사진 하나를 읽을 수 없습니다."
+  },
+  "A queued change names a table that does not sync: %@.": {
+    "source": "A queued change names a table that does not sync: %@.",
+    "status": "machine",
+    "text": "대기 중인 변경 사항이 동기화되지 않는 테이블을 가리킵니다: %@."
+  },
+  "A receipt or a statement from Files: PDF, CSV, QIF, JPEG, PNG or HEIC.": {
+    "source": "A receipt or a statement from Files: PDF, CSV, QIF, JPEG, PNG or HEIC.",
+    "status": "machine",
+    "text": "파일 앱의 영수증 또는 거래내역서: PDF, CSV, QIF, JPEG, PNG 또는 HEIC."
+  },
+  "A statement can't be imported from several photos. Import it as one PDF or one screenshot.": {
+    "source": "A statement can't be imported from several photos. Import it as one PDF or one screenshot.",
+    "status": "machine",
+    "text": "거래내역서는 여러 장의 사진으로 가져올 수 없습니다. PDF 하나 또는 스크린샷 한 장으로 가져오십시오."
+  },
+  "A subcategory has its parent's type.": {
+    "source": "A subcategory has its parent's type.",
+    "status": "machine",
+    "text": "하위 카테고리는 상위 카테고리와 유형이 같습니다."
+  },
+  "A transaction with the same amount is already entered. Updating it gives it this receipt's account, payee, date and categories; its amount stays.": {
+    "source": "A transaction with the same amount is already entered. Updating it gives it this receipt's account, payee, date and categories; its amount stays.",
+    "status": "machine",
+    "text": "같은 금액의 거래가 이미 입력되어 있습니다. 업데이트하면 이 영수증의 계좌, 거래처, 날짜, 카테고리가 적용되고 금액은 그대로입니다."
+  },
+  "A transfer needs another account.": {
+    "source": "A transfer needs another account.",
+    "status": "machine",
+    "text": "이체에는 다른 계좌가 필요합니다."
+  },
+  "ALL %@ ACCOUNTS": {
+    "source": "ALL %@ ACCOUNTS",
+    "status": "machine",
+    "text": "모든 %@ 계좌"
+  },
+  "ALL %@ TRANSACTIONS": {
+    "source": "ALL %@ TRANSACTIONS",
+    "status": "machine",
+    "text": "모든 %@ 거래"
+  },
+  "Account": {
+    "source": "Account",
+    "status": "machine",
+    "text": "계좌"
+  },
+  "Account Currency": {
+    "source": "Account Currency",
+    "status": "machine",
+    "text": "계좌 통화"
+  },
+  "Account Name": {
+    "source": "Account Name",
+    "status": "machine",
+    "text": "계좌 이름"
+  },
+  "Account Type": {
+    "source": "Account Type",
+    "status": "machine",
+    "text": "계좌 유형"
+  },
+  "Account name is required": {
+    "source": "Account name is required",
+    "status": "machine",
+    "text": "계좌 이름을 입력해야 합니다"
+  },
+  "Account type: %@": {
+    "source": "Account type: %@",
+    "status": "machine",
+    "text": "계좌 유형: %@"
+  },
+  "Accounts": {
+    "source": "Accounts",
+    "status": "machine",
+    "text": "계좌"
+  },
+  "Activate": {
+    "source": "Activate",
+    "status": "machine",
+    "text": "활성화"
+  },
+  "Active": {
+    "source": "Active",
+    "status": "machine",
+    "text": "활성"
+  },
+  "Add Account": {
+    "source": "Add Account",
+    "status": "machine",
+    "text": "계좌 추가"
+  },
+  "Add Attribute": {
+    "source": "Add Attribute",
+    "status": "machine",
+    "text": "속성 추가"
+  },
+  "Add Budget": {
+    "source": "Add Budget",
+    "status": "machine",
+    "text": "예산 추가"
+  },
+  "Add Category": {
+    "source": "Add Category",
+    "status": "machine",
+    "text": "카테고리 추가"
+  },
+  "Add Currency": {
+    "source": "Add Currency",
+    "status": "machine",
+    "text": "통화 추가"
+  },
+  "Add Exchange Rate": {
+    "source": "Add Exchange Rate",
+    "status": "machine",
+    "text": "환율 추가"
+  },
+  "Add Location": {
+    "source": "Add Location",
+    "status": "machine",
+    "text": "장소 추가"
+  },
+  "Add Payee": {
+    "source": "Add Payee",
+    "status": "machine",
+    "text": "거래처 추가"
+  },
+  "Add Project": {
+    "source": "Add Project",
+    "status": "machine",
+    "text": "프로젝트 추가"
+  },
+  "Add Split": {
+    "source": "Add Split",
+    "status": "machine",
+    "text": "분할 추가"
+  },
+  "Add Subcategory": {
+    "source": "Add Subcategory",
+    "status": "machine",
+    "text": "하위 카테고리 추가"
+  },
+  "Add Template": {
+    "source": "Add Template",
+    "status": "machine",
+    "text": "템플릿 추가"
+  },
+  "Add Transaction": {
+    "source": "Add Transaction",
+    "status": "machine",
+    "text": "거래 추가"
+  },
+  "Add as New": {
+    "source": "Add as New",
+    "status": "machine",
+    "text": "새로 추가"
+  },
+  "Add value": {
+    "source": "Add value",
+    "status": "machine",
+    "text": "값 추가"
+  },
+  "Add…": {
+    "source": "Add…",
+    "status": "machine",
+    "text": "추가…"
+  },
+  "Adjust": {
+    "source": "Adjust",
+    "status": "machine",
+    "text": "맞추기"
+  },
+  "Adjust Amount": {
+    "source": "Adjust Amount",
+    "status": "machine",
+    "text": "금액 맞추기"
+  },
+  "Adjust Evenly": {
+    "source": "Adjust Evenly",
+    "status": "machine",
+    "text": "균등하게 배분"
+  },
+  "Adjust Last": {
+    "source": "Adjust Last",
+    "status": "machine",
+    "text": "마지막 항목에 배분"
+  },
+  "After %lld times": {
+    "source": {
+      "one": "After %lld time",
+      "other": "After %lld times"
+    },
+    "status": "machine",
+    "text": {
+      "other": "%lld회 후"
+    }
+  },
+  "After N Times": {
+    "source": "After N Times",
+    "status": "machine",
+    "text": "N회 후"
+  },
+  "After N times": {
+    "source": "After N times",
+    "status": "machine",
+    "text": "N회 후"
+  },
+  "All Categories": {
+    "source": "All Categories",
+    "status": "machine",
+    "text": "모든 카테고리"
+  },
+  "All Entries": {
+    "source": "All Entries",
+    "status": "machine",
+    "text": "모든 기간"
+  },
+  "All Projects": {
+    "source": "All Projects",
+    "status": "machine",
+    "text": "모든 프로젝트"
+  },
+  "Allow": {
+    "source": "Allow",
+    "status": "machine",
+    "text": "허용"
+  },
+  "Already Entered?": {
+    "source": "Already Entered?",
+    "status": "machine",
+    "text": "이미 입력됨?"
+  },
+  "Already entered: %@": {
+    "source": "Already entered: %@",
+    "status": "machine",
+    "text": "이미 기록됨: %@"
+  },
+  "Amount": {
+    "source": "Amount",
+    "status": "machine",
+    "text": "금액"
+  },
+  "An account needs a currency. Add one first.": {
+    "source": "An account needs a currency. Add one first.",
+    "status": "machine",
+    "text": "계좌에는 통화가 필요합니다. 먼저 통화를 추가하십시오."
+  },
+  "Apply": {
+    "source": "Apply",
+    "status": "machine",
+    "text": "적용"
+  },
+  "Archive": {
+    "source": "Archive",
+    "status": "machine",
+    "text": "보관"
+  },
+  "Asset": {
+    "source": "Asset",
+    "status": "machine",
+    "text": "자산"
+  },
+  "Assets": {
+    "source": "Assets",
+    "status": "machine",
+    "text": "자산"
+  },
+  "Attribute Name": {
+    "source": "Attribute Name",
+    "status": "machine",
+    "text": "속성 이름"
+  },
+  "Attribute name is required": {
+    "source": "Attribute name is required",
+    "status": "machine",
+    "text": "속성 이름을 입력해야 합니다"
+  },
+  "Attributes": {
+    "source": "Attributes",
+    "status": "machine",
+    "text": "속성"
+  },
+  "Available credit: %lld%%": {
+    "source": "Available credit: %lld%%",
+    "status": "machine",
+    "text": "사용 가능 한도: %lld%%"
+  },
+  "Backup": {
+    "source": "Backup",
+    "status": "machine",
+    "text": "백업"
+  },
+  "Bank": {
+    "source": "Bank",
+    "status": "machine",
+    "text": "은행"
+  },
+  "Both": {
+    "source": "Both",
+    "status": "machine",
+    "text": "모두"
+  },
+  "Both accounts are required": {
+    "source": "Both accounts are required",
+    "status": "machine",
+    "text": "두 계좌를 모두 선택해야 합니다"
+  },
+  "Breakdown": {
+    "source": "Breakdown",
+    "status": "machine",
+    "text": "통화별 내역"
+  },
+  "Budget By": {
+    "source": "Budget By",
+    "status": "machine",
+    "text": "예산 기준"
+  },
+  "Budget Title": {
+    "source": "Budget Title",
+    "status": "machine",
+    "text": "예산 이름"
+  },
+  "Budget not found": {
+    "source": "Budget not found",
+    "status": "machine",
+    "text": "예산을 찾을 수 없습니다"
+  },
+  "Budget progress: %lld%%": {
+    "source": "Budget progress: %lld%%",
+    "status": "machine",
+    "text": "예산 진행률: %lld%%"
+  },
+  "BudgetFilter.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "전체"
+  },
+  "Budgets": {
+    "source": "Budgets",
+    "status": "machine",
+    "text": "예산"
+  },
+  "By Category": {
+    "source": "By Category",
+    "status": "machine",
+    "text": "카테고리별"
+  },
+  "By Location": {
+    "source": "By Location",
+    "status": "machine",
+    "text": "장소별"
+  },
+  "By Payee": {
+    "source": "By Payee",
+    "status": "machine",
+    "text": "거래처별"
+  },
+  "By Period": {
+    "source": "By Period",
+    "status": "machine",
+    "text": "기간별"
+  },
+  "By Project": {
+    "source": "By Project",
+    "status": "machine",
+    "text": "프로젝트별"
+  },
+  "CSV Export": {
+    "source": "CSV Export",
+    "status": "machine",
+    "text": "CSV 내보내기"
+  },
+  "CSV file": {
+    "source": "CSV file",
+    "status": "machine",
+    "text": "CSV 파일"
+  },
+  "Camera": {
+    "source": "Camera",
+    "status": "machine",
+    "text": "카메라"
+  },
+  "Cancel": {
+    "source": "Cancel",
+    "status": "machine",
+    "text": "취소"
+  },
+  "Cannot Delete": {
+    "source": "Cannot Delete",
+    "status": "machine",
+    "text": "삭제할 수 없음"
+  },
+  "Cannot Use This File": {
+    "source": "Cannot Use This File",
+    "status": "machine",
+    "text": "이 파일을 사용할 수 없음"
+  },
+  "Cannot be imported.": {
+    "source": "Cannot be imported.",
+    "status": "machine",
+    "text": "가져올 수 없습니다."
+  },
+  "Cannot transfer to the same account": {
+    "source": "Cannot transfer to the same account",
+    "status": "machine",
+    "text": "같은 계좌로 이체할 수 없습니다"
+  },
+  "Card Network": {
+    "source": "Card Network",
+    "status": "machine",
+    "text": "카드 브랜드"
+  },
+  "CardIssuer.default": {
+    "source": "None",
+    "status": "machine",
+    "text": "없음"
+  },
+  "Cash": {
+    "source": "Cash",
+    "status": "machine",
+    "text": "현금"
+  },
+  "Categories": {
+    "source": "Categories",
+    "status": "machine",
+    "text": "카테고리"
+  },
+  "Category": {
+    "source": "Category",
+    "status": "machine",
+    "text": "카테고리"
+  },
+  "Category Name": {
+    "source": "Category Name",
+    "status": "machine",
+    "text": "카테고리 이름"
+  },
+  "Category name is required": {
+    "source": "Category name is required",
+    "status": "machine",
+    "text": "카테고리 이름을 입력해야 합니다"
+  },
+  "Change Category of All %lld": {
+    "source": {
+      "one": "Change Category of All %lld",
+      "other": "Change Category of All %lld"
+    },
+    "status": "machine",
+    "text": {
+      "other": "%lld건 모두 카테고리 변경"
+    }
+  },
+  "Changes on this device have waited more than two weeks to sync. Last synced: %@.": {
+    "source": "Changes on this device have waited more than two weeks to sync. Last synced: %@.",
+    "status": "machine",
+    "text": "이 기기의 변경 사항이 2주 넘게 동기화를 기다리고 있습니다. 마지막 동기화: %@."
+  },
+  "Checkbox": {
+    "source": "Checkbox",
+    "status": "machine",
+    "text": "체크박스"
+  },
+  "Choose Document": {
+    "source": "Choose Document",
+    "status": "machine",
+    "text": "문서 선택"
+  },
+  "Choose File": {
+    "source": "Choose File",
+    "status": "machine",
+    "text": "파일 선택"
+  },
+  "Choose a Document": {
+    "source": "Choose a Document",
+    "status": "machine",
+    "text": "문서 선택"
+  },
+  "Choose a File": {
+    "source": "Choose a File",
+    "status": "machine",
+    "text": "파일 선택"
+  },
+  "Choose a document to import.": {
+    "source": "Choose a document to import.",
+    "status": "machine",
+    "text": "가져올 문서를 선택하십시오."
+  },
+  "Choose the account this statement belongs to.": {
+    "source": "Choose the account this statement belongs to.",
+    "status": "machine",
+    "text": "이 거래내역서가 속한 계좌를 선택하십시오."
+  },
+  "Choose…": {
+    "source": "Choose…",
+    "status": "machine",
+    "text": "선택…"
+  },
+  "Cleaning database...": {
+    "source": "Cleaning database...",
+    "status": "machine",
+    "text": "데이터베이스 정리 중..."
+  },
+  "Clear": {
+    "source": "Clear",
+    "status": "machine",
+    "text": "처리됨 표시"
+  },
+  "Clear %lld transactions?": {
+    "source": {
+      "one": "Clear %lld transaction?",
+      "other": "Clear %lld transactions?"
+    },
+    "status": "machine",
+    "text": {
+      "other": "거래 %lld건을 처리됨으로 표시하겠습니까?"
+    }
+  },
+  "Clear failed: %@": {
+    "source": "Clear failed: %@",
+    "status": "machine",
+    "text": "처리됨으로 표시하지 못했습니다: %@"
+  },
+  "Cleared": {
+    "source": "Cleared",
+    "status": "machine",
+    "text": "처리됨"
+  },
+  "Clearing %lld transactions…": {
+    "source": {
+      "one": "Clearing %lld transaction…",
+      "other": "Clearing %lld transactions…"
+    },
+    "status": "machine",
+    "text": {
+      "other": "거래 %lld건을 처리됨으로 표시하는 중…"
+    }
+  },
+  "Close": {
+    "source": "Close",
+    "status": "machine",
+    "text": "닫기"
+  },
+  "Closing Day": {
+    "source": "Closing Day",
+    "status": "machine",
+    "text": "명세서 마감일"
+  },
+  "Closing day must be between 1 and 31": {
+    "source": "Closing day must be between 1 and 31",
+    "status": "machine",
+    "text": "마감일은 1에서 31 사이여야 합니다"
+  },
+  "Collapse": {
+    "source": "Collapse",
+    "status": "machine",
+    "text": "접기"
+  },
+  "Collapse All": {
+    "source": "Collapse All",
+    "status": "machine",
+    "text": "모두 접기"
+  },
+  "Complete": {
+    "source": "Complete",
+    "status": "machine",
+    "text": "완료"
+  },
+  "Completed via %@.": {
+    "source": "Completed via %@.",
+    "status": "machine",
+    "text": "%@ 방식으로 완료되었습니다."
+  },
+  "Continue with Google": {
+    "source": "Continue with Google",
+    "status": "machine",
+    "text": "Google로 계속하기"
+  },
+  "Could not save budget. Please try again.": {
+    "source": "Could not save budget. Please try again.",
+    "status": "machine",
+    "text": "예산을 저장할 수 없습니다. 다시 시도하십시오."
+  },
+  "Couldn't reach the server for market rates. Check the connection and try again.": {
+    "source": "Couldn't reach the server for market rates. Check the connection and try again.",
+    "status": "machine",
+    "text": "시장 환율 서버에 연결할 수 없습니다. 연결을 확인하고 다시 시도하십시오."
+  },
+  "Create & Edit": {
+    "source": "Create & Edit",
+    "status": "machine",
+    "text": "생성 후 편집"
+  },
+  "Create templates from existing transactions using the Save as Template action.": {
+    "source": "Create templates from existing transactions using the Save as Template action.",
+    "status": "machine",
+    "text": "기존 거래에서 '템플릿으로 저장'을 사용하여 템플릿을 만드십시오."
+  },
+  "Credit Card": {
+    "source": "Credit Card",
+    "status": "machine",
+    "text": "신용카드"
+  },
+  "Credit Limit": {
+    "source": "Credit Limit",
+    "status": "machine",
+    "text": "신용 한도"
+  },
+  "Currencies": {
+    "source": "Currencies",
+    "status": "machine",
+    "text": "통화"
+  },
+  "Currency": {
+    "source": "Currency",
+    "status": "machine",
+    "text": "통화"
+  },
+  "Currency Name": {
+    "source": "Currency Name",
+    "status": "machine",
+    "text": "통화 이름"
+  },
+  "Currency name is required": {
+    "source": "Currency name is required",
+    "status": "machine",
+    "text": "통화 이름을 입력해야 합니다"
+  },
+  "Current & Next Month": {
+    "source": "Current & Next Month",
+    "status": "machine",
+    "text": "이번 달 및 다음 달"
+  },
+  "Current & Previous Month": {
+    "source": "Current & Previous Month",
+    "status": "machine",
+    "text": "이번 달 및 지난달"
+  },
+  "Current & Previous Week": {
+    "source": "Current & Previous Week",
+    "status": "machine",
+    "text": "이번 주 및 지난주"
+  },
+  "Current Month": {
+    "source": "Current Month",
+    "status": "machine",
+    "text": "이번 달"
+  },
+  "Current Week": {
+    "source": "Current Week",
+    "status": "machine",
+    "text": "이번 주"
+  },
+  "Current Year": {
+    "source": "Current Year",
+    "status": "machine",
+    "text": "올해"
+  },
+  "Custom": {
+    "source": "Custom",
+    "status": "machine",
+    "text": "사용자 지정"
+  },
+  "Custom Currency…": {
+    "source": "Custom Currency…",
+    "status": "machine",
+    "text": "사용자 지정 통화…"
+  },
+  "Daily": {
+    "source": "Daily",
+    "status": "machine",
+    "text": "매일"
+  },
+  "Database repaired successfully.": {
+    "source": "Database repaired successfully.",
+    "status": "machine",
+    "text": "데이터베이스를 복구했습니다."
+  },
+  "Date": {
+    "source": "Date",
+    "status": "machine",
+    "text": "날짜"
+  },
+  "Date Range": {
+    "source": "Date Range",
+    "status": "machine",
+    "text": "기간"
+  },
+  "Day": {
+    "source": "Day",
+    "status": "machine",
+    "text": "일"
+  },
+  "Day of month": {
+    "source": "Day of month",
+    "status": "machine",
+    "text": "날짜"
+  },
+  "Day of week": {
+    "source": "Day of week",
+    "status": "machine",
+    "text": "요일"
+  },
+  "Deactivate": {
+    "source": "Deactivate",
+    "status": "machine",
+    "text": "비활성화"
+  },
+  "Debit Card": {
+    "source": "Debit Card",
+    "status": "machine",
+    "text": "체크카드"
+  },
+  "Decimal Places: %lld": {
+    "source": "Decimal Places: %lld",
+    "status": "machine",
+    "text": "소수 자릿수: %lld"
+  },
+  "Default": {
+    "source": "Default",
+    "status": "machine",
+    "text": "기본값"
+  },
+  "Default (Home Currency)": {
+    "source": "Default (Home Currency)",
+    "status": "machine",
+    "text": "기본(기준 통화)"
+  },
+  "Default Currency": {
+    "source": "Default Currency",
+    "status": "machine",
+    "text": "기준 통화"
+  },
+  "Default Value": {
+    "source": "Default Value",
+    "status": "machine",
+    "text": "기본값"
+  },
+  "Delete": {
+    "source": "Delete",
+    "status": "machine",
+    "text": "삭제"
+  },
+  "Delete \"%@\"?": {
+    "source": "Delete \"%@\"?",
+    "status": "machine",
+    "text": "'%@'을(를) 삭제하겠습니까?"
+  },
+  "Delete %lld transactions?": {
+    "source": {
+      "one": "Delete %lld transaction?",
+      "other": "Delete %lld transactions?"
+    },
+    "status": "machine",
+    "text": {
+      "other": "거래 %lld건을 삭제하겠습니까?"
+    }
+  },
+  "Delete Account": {
+    "source": "Delete Account",
+    "status": "machine",
+    "text": "계정 삭제"
+  },
+  "Delete Budget": {
+    "source": "Delete Budget",
+    "status": "machine",
+    "text": "예산 삭제"
+  },
+  "Delete Budget?": {
+    "source": "Delete Budget?",
+    "status": "machine",
+    "text": "예산을 삭제하겠습니까?"
+  },
+  "Delete Scheduled Transaction": {
+    "source": "Delete Scheduled Transaction",
+    "status": "machine",
+    "text": "예약 거래 삭제"
+  },
+  "Delete Template": {
+    "source": "Delete Template",
+    "status": "machine",
+    "text": "템플릿 삭제"
+  },
+  "Delete Transaction": {
+    "source": "Delete Transaction",
+    "status": "machine",
+    "text": "거래 삭제"
+  },
+  "Delete attribute?": {
+    "source": "Delete attribute?",
+    "status": "machine",
+    "text": "속성을 삭제하겠습니까?"
+  },
+  "Delete category?": {
+    "source": "Delete category?",
+    "status": "machine",
+    "text": "카테고리를 삭제하겠습니까?"
+  },
+  "Delete currency?": {
+    "source": "Delete currency?",
+    "status": "machine",
+    "text": "통화를 삭제하겠습니까?"
+  },
+  "Delete exchange rate?": {
+    "source": "Delete exchange rate?",
+    "status": "machine",
+    "text": "환율을 삭제하겠습니까?"
+  },
+  "Delete failed: %@": {
+    "source": "Delete failed: %@",
+    "status": "machine",
+    "text": "삭제하지 못했습니다: %@"
+  },
+  "Delete location?": {
+    "source": "Delete location?",
+    "status": "machine",
+    "text": "장소를 삭제하겠습니까?"
+  },
+  "Delete payee?": {
+    "source": "Delete payee?",
+    "status": "machine",
+    "text": "거래처를 삭제하겠습니까?"
+  },
+  "Delete project?": {
+    "source": "Delete project?",
+    "status": "machine",
+    "text": "프로젝트를 삭제하겠습니까?"
+  },
+  "Delete scheduled transaction?": {
+    "source": "Delete scheduled transaction?",
+    "status": "machine",
+    "text": "예약 거래를 삭제하겠습니까?"
+  },
+  "Delete this transaction?": {
+    "source": "Delete this transaction?",
+    "status": "machine",
+    "text": "이 거래를 삭제하겠습니까?"
+  },
+  "Delete this transaction? This cannot be undone.": {
+    "source": "Delete this transaction? This cannot be undone.",
+    "status": "machine",
+    "text": "이 거래를 삭제하겠습니까? 이 작업은 취소할 수 없습니다."
+  },
+  "Delete your account?": {
+    "source": "Delete your account?",
+    "status": "machine",
+    "text": "계정을 삭제하시겠습니까?"
+  },
+  "Deleting %lld transactions…": {
+    "source": {
+      "one": "Deleting %lld transaction…",
+      "other": "Deleting %lld transactions…"
+    },
+    "status": "machine",
+    "text": {
+      "other": "거래 %lld건 삭제 중…"
+    }
+  },
+  "Deleting account…": {
+    "source": "Deleting account…",
+    "status": "machine",
+    "text": "계정 삭제 중…"
+  },
+  "Describe one transaction at a time.": {
+    "source": "Describe one transaction at a time.",
+    "status": "machine",
+    "text": "거래는 한 번에 하나씩 말씀해 주세요."
+  },
+  "Deselect All": {
+    "source": "Deselect All",
+    "status": "machine",
+    "text": "모두 선택 해제"
+  },
+  "Discard": {
+    "source": "Discard",
+    "status": "machine",
+    "text": "폐기"
+  },
+  "Done": {
+    "source": "Done",
+    "status": "machine",
+    "text": "완료"
+  },
+  "Don’t Allow": {
+    "source": "Don’t Allow",
+    "status": "machine",
+    "text": "허용 안 함"
+  },
+  "Downloading… %@ rows (%lld%%)": {
+    "source": "Downloading… %1$@ rows (%2$lld%%)",
+    "status": "machine",
+    "text": "다운로드 중… %1$@행 (%2$lld%%)"
+  },
+  "Duplicate": {
+    "source": "Duplicate",
+    "status": "machine",
+    "text": "복제"
+  },
+  "Edit": {
+    "source": "Edit",
+    "status": "machine",
+    "text": "편집"
+  },
+  "Edit Account": {
+    "source": "Edit Account",
+    "status": "machine",
+    "text": "계좌 편집"
+  },
+  "Edit Attribute": {
+    "source": "Edit Attribute",
+    "status": "machine",
+    "text": "속성 편집"
+  },
+  "Edit Budget": {
+    "source": "Edit Budget",
+    "status": "machine",
+    "text": "예산 편집"
+  },
+  "Edit Category": {
+    "source": "Edit Category",
+    "status": "machine",
+    "text": "카테고리 편집"
+  },
+  "Edit Currency": {
+    "source": "Edit Currency",
+    "status": "machine",
+    "text": "통화 편집"
+  },
+  "Edit Exchange Rate": {
+    "source": "Edit Exchange Rate",
+    "status": "machine",
+    "text": "환율 편집"
+  },
+  "Edit Location": {
+    "source": "Edit Location",
+    "status": "machine",
+    "text": "장소 편집"
+  },
+  "Edit Payee": {
+    "source": "Edit Payee",
+    "status": "machine",
+    "text": "거래처 편집"
+  },
+  "Edit Project": {
+    "source": "Edit Project",
+    "status": "machine",
+    "text": "프로젝트 편집"
+  },
+  "Edit Scheduled": {
+    "source": "Edit Scheduled",
+    "status": "machine",
+    "text": "예약 거래 편집"
+  },
+  "Edit Template": {
+    "source": "Edit Template",
+    "status": "machine",
+    "text": "템플릿 편집"
+  },
+  "Edit Templates": {
+    "source": "Edit Templates",
+    "status": "machine",
+    "text": "템플릿 편집"
+  },
+  "Edit Transaction": {
+    "source": "Edit Transaction",
+    "status": "machine",
+    "text": "거래 편집"
+  },
+  "Edit Transfer": {
+    "source": "Edit Transfer",
+    "status": "machine",
+    "text": "이체 편집"
+  },
+  "Electronic": {
+    "source": "Electronic",
+    "status": "machine",
+    "text": "전자 결제"
+  },
+  "End Date": {
+    "source": "End Date",
+    "status": "machine",
+    "text": "종료일"
+  },
+  "Ends": {
+    "source": "Ends",
+    "status": "machine",
+    "text": "종료"
+  },
+  "Ensure the receipt is fully visible, well-lit, and text is clear.": {
+    "source": "Ensure the receipt is fully visible, well-lit, and text is clear.",
+    "status": "machine",
+    "text": "영수증 전체가 보이고 조명이 밝으며 글자가 선명한지 확인하십시오."
+  },
+  "Enter a debt as a negative balance. When off, this account's transactions are left out of totals and reports.": {
+    "source": "Enter a debt as a negative balance. When off, this account's transactions are left out of totals and reports.",
+    "status": "machine",
+    "text": "빚은 마이너스 잔액으로 입력하세요. 끄면 이 계좌의 거래는 합계와 보고서에서 제외됩니다."
+  },
+  "Entities": {
+    "source": "Entities",
+    "status": "machine",
+    "text": "목록 관리"
+  },
+  "Error": {
+    "source": "Error",
+    "status": "machine",
+    "text": "오류"
+  },
+  "Every %lld days": {
+    "source": {
+      "one": "Every %lld day",
+      "other": "Every %lld days"
+    },
+    "status": "machine",
+    "text": {
+      "other": "%lld일마다"
+    }
+  },
+  "Every %lld months": {
+    "source": {
+      "one": "Every %lld month",
+      "other": "Every %lld months"
+    },
+    "status": "machine",
+    "text": {
+      "other": "%lld개월마다"
+    }
+  },
+  "Every %lld weeks": {
+    "source": {
+      "one": "Every %lld week",
+      "other": "Every %lld weeks"
+    },
+    "status": "machine",
+    "text": {
+      "other": "%lld주마다"
+    }
+  },
+  "Every day": {
+    "source": "Every day",
+    "status": "machine",
+    "text": "매일"
+  },
+  "Every month": {
+    "source": "Every month",
+    "status": "machine",
+    "text": "매월"
+  },
+  "Every week": {
+    "source": "Every week",
+    "status": "machine",
+    "text": "매주"
+  },
+  "Everything in this account is erased from the server and from this device: accounts, transactions, budgets and Smart Import history. Your other devices are signed out. This can't be undone.": {
+    "source": "Everything in this account is erased from the server and from this device: accounts, transactions, budgets and Smart Import history. Your other devices are signed out. This can't be undone.",
+    "status": "machine",
+    "text": "이 계정의 모든 데이터가 서버와 이 기기에서 지워집니다: 계좌, 거래, 예산 및 Smart Import 기록. 다른 기기에서는 로그아웃됩니다. 이 작업은 되돌릴 수 없습니다."
+  },
+  "Exchange Rate Unavailable": {
+    "source": "Exchange Rate Unavailable",
+    "status": "machine",
+    "text": "환율 정보 없음"
+  },
+  "Exchange Rates": {
+    "source": "Exchange Rates",
+    "status": "machine",
+    "text": "환율"
+  },
+  "Exchange rate unavailable": {
+    "source": "Exchange rate unavailable",
+    "status": "machine",
+    "text": "환율 정보 없음"
+  },
+  "Exchange rate unavailable — tap for details": {
+    "source": "Exchange rate unavailable — tap for details",
+    "status": "machine",
+    "text": "환율 정보 없음 — 탭하여 자세히 보기"
+  },
+  "Expand": {
+    "source": "Expand",
+    "status": "machine",
+    "text": "펼치기"
+  },
+  "Expand All": {
+    "source": "Expand All",
+    "status": "machine",
+    "text": "모두 펼치기"
+  },
+  "Expense": {
+    "source": "Expense",
+    "status": "machine",
+    "text": "지출"
+  },
+  "Expenses": {
+    "source": "Expenses",
+    "status": "machine",
+    "text": "지출"
+  },
+  "Export Backup": {
+    "source": "Export Backup",
+    "status": "machine",
+    "text": "백업 내보내기"
+  },
+  "Export CSV": {
+    "source": "Export CSV",
+    "status": "machine",
+    "text": "CSV 내보내기"
+  },
+  "Export Failed": {
+    "source": "Export Failed",
+    "status": "machine",
+    "text": "내보내기 실패"
+  },
+  "Export failed: %@": {
+    "source": "Export failed: %@",
+    "status": "machine",
+    "text": "내보내지 못했습니다: %@"
+  },
+  "Exporting...": {
+    "source": "Exporting...",
+    "status": "machine",
+    "text": "내보내는 중..."
+  },
+  "Failed to archive: %@": {
+    "source": "Failed to archive: %@",
+    "status": "machine",
+    "text": "보관하지 못했습니다: %@"
+  },
+  "Failed to create from template: %@": {
+    "source": "Failed to create from template: %@",
+    "status": "machine",
+    "text": "템플릿에서 생성하지 못했습니다: %@"
+  },
+  "Failed to delete currency: %@": {
+    "source": "Failed to delete currency: %@",
+    "status": "machine",
+    "text": "통화를 삭제하지 못했습니다: %@"
+  },
+  "Failed to delete rate: %@": {
+    "source": "Failed to delete rate: %@",
+    "status": "machine",
+    "text": "환율을 삭제하지 못했습니다: %@"
+  },
+  "Failed to delete: %@": {
+    "source": "Failed to delete: %@",
+    "status": "machine",
+    "text": "삭제하지 못했습니다: %@"
+  },
+  "Failed to duplicate: %@": {
+    "source": "Failed to duplicate: %@",
+    "status": "machine",
+    "text": "복제하지 못했습니다: %@"
+  },
+  "Failed to load accounts: %@": {
+    "source": "Failed to load accounts: %@",
+    "status": "machine",
+    "text": "계좌를 불러오지 못했습니다: %@"
+  },
+  "Failed to load attributes: %@": {
+    "source": "Failed to load attributes: %@",
+    "status": "machine",
+    "text": "속성을 불러오지 못했습니다: %@"
+  },
+  "Failed to load budgets: %@": {
+    "source": "Failed to load budgets: %@",
+    "status": "machine",
+    "text": "예산을 불러오지 못했습니다: %@"
+  },
+  "Failed to load categories: %@": {
+    "source": "Failed to load categories: %@",
+    "status": "machine",
+    "text": "카테고리를 불러오지 못했습니다: %@"
+  },
+  "Failed to load currencies: %@": {
+    "source": "Failed to load currencies: %@",
+    "status": "machine",
+    "text": "통화를 불러오지 못했습니다: %@"
+  },
+  "Failed to load currency: %@": {
+    "source": "Failed to load currency: %@",
+    "status": "machine",
+    "text": "통화를 불러오지 못했습니다: %@"
+  },
+  "Failed to load locations: %@": {
+    "source": "Failed to load locations: %@",
+    "status": "machine",
+    "text": "장소를 불러오지 못했습니다: %@"
+  },
+  "Failed to load payees: %@": {
+    "source": "Failed to load payees: %@",
+    "status": "machine",
+    "text": "거래처를 불러오지 못했습니다: %@"
+  },
+  "Failed to load projects: %@": {
+    "source": "Failed to load projects: %@",
+    "status": "machine",
+    "text": "프로젝트를 불러오지 못했습니다: %@"
+  },
+  "Failed to load rates: %@": {
+    "source": "Failed to load rates: %@",
+    "status": "machine",
+    "text": "환율을 불러오지 못했습니다: %@"
+  },
+  "Failed to load report.": {
+    "source": "Failed to load report.",
+    "status": "machine",
+    "text": "보고서를 불러오지 못했습니다."
+  },
+  "Failed to load templates: %@": {
+    "source": "Failed to load templates: %@",
+    "status": "machine",
+    "text": "템플릿을 불러오지 못했습니다: %@"
+  },
+  "Failed to load transactions: %@": {
+    "source": "Failed to load transactions: %@",
+    "status": "machine",
+    "text": "거래를 불러오지 못했습니다: %@"
+  },
+  "Failed to save as template: %@": {
+    "source": "Failed to save as template: %@",
+    "status": "machine",
+    "text": "템플릿으로 저장하지 못했습니다: %@"
+  },
+  "Failed to save rate: %@": {
+    "source": "Failed to save rate: %@",
+    "status": "machine",
+    "text": "환율을 저장하지 못했습니다: %@"
+  },
+  "Failed to save transfer: %@": {
+    "source": "Failed to save transfer: %@",
+    "status": "machine",
+    "text": "이체를 저장하지 못했습니다: %@"
+  },
+  "Failed to save: %@": {
+    "source": "Failed to save: %@",
+    "status": "machine",
+    "text": "저장하지 못했습니다: %@"
+  },
+  "Failed to set default: %@": {
+    "source": "Failed to set default: %@",
+    "status": "machine",
+    "text": "기준 통화로 설정하지 못했습니다: %@"
+  },
+  "Failed to write CSV file: %@": {
+    "source": "Failed to write CSV file: %@",
+    "status": "machine",
+    "text": "CSV 파일을 쓰지 못했습니다: %@"
+  },
+  "Failed to write export file: %@": {
+    "source": "Failed to write export file: %@",
+    "status": "machine",
+    "text": "내보내기 파일을 쓰지 못했습니다: %@"
+  },
+  "Files": {
+    "source": "Files",
+    "status": "machine",
+    "text": "파일"
+  },
+  "Filter Transactions": {
+    "source": "Filter Transactions",
+    "status": "machine",
+    "text": "거래 필터"
+  },
+  "Filter.account.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "전체"
+  },
+  "Filter.category.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "전체"
+  },
+  "Filter.clearRow": {
+    "source": "Clear",
+    "status": "machine",
+    "text": "지우기"
+  },
+  "Filter.currency.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "전체"
+  },
+  "Filter.location.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "전체"
+  },
+  "Filter.payee.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "전체"
+  },
+  "Filter.period.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "전체"
+  },
+  "Filter.project.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "전체"
+  },
+  "Filter.status.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "전체"
+  },
+  "Financisto Can't Open": {
+    "source": "Financisto Can't Open",
+    "status": "machine",
+    "text": "Financisto를 열 수 없음"
+  },
+  "Financisto can't open this file.": {
+    "source": "Financisto can't open this file.",
+    "status": "machine",
+    "text": "Financisto에서 이 파일을 열 수 없습니다."
+  },
+  "Financisto has no access to the camera. Allow it in Settings, or choose a photo or a file instead.": {
+    "source": "Financisto has no access to the camera. Allow it in Settings, or choose a photo or a file instead.",
+    "status": "machine",
+    "text": "Financisto에 카메라 접근 권한이 없습니다. 설정에서 허용하거나 사진 또는 파일을 대신 선택하십시오."
+  },
+  "Finishing…": {
+    "source": "Finishing…",
+    "status": "machine",
+    "text": "마무리 중…"
+  },
+  "Flash Off": {
+    "source": "Flash Off",
+    "status": "machine",
+    "text": "플래시 끔"
+  },
+  "Flash On": {
+    "source": "Flash On",
+    "status": "machine",
+    "text": "플래시 켬"
+  },
+  "For example: “Milk, 8 pounds, from Revolut”, or “Lunch with Anna yesterday, 24.50 on my credit card, Mason's project”.": {
+    "source": "For example: “Milk, 8 pounds, from Revolut”, or “Lunch with Anna yesterday, 24.50 on my credit card, Mason's project”.",
+    "status": "machine",
+    "text": "예: “우유, 3,000원, 토스뱅크에서” 또는 “어제 Anna와 점심, 신용카드로 24,500원, Mason 프로젝트”."
+  },
+  "Frequency": {
+    "source": "Frequency",
+    "status": "machine",
+    "text": "빈도"
+  },
+  "From": {
+    "source": "From",
+    "status": "machine",
+    "text": "시작"
+  },
+  "From Account": {
+    "source": "From Account",
+    "status": "machine",
+    "text": "출금 계좌"
+  },
+  "From Currency": {
+    "source": "From Currency",
+    "status": "machine",
+    "text": "변환 전 통화"
+  },
+  "From Document…": {
+    "source": "From Document…",
+    "status": "machine",
+    "text": "문서에서…"
+  },
+  "From and To currencies must be different.": {
+    "source": "From and To currencies must be different.",
+    "status": "machine",
+    "text": "변환 전 통화와 변환 후 통화는 달라야 합니다."
+  },
+  "Get Market Rate": {
+    "source": "Get Market Rate",
+    "status": "machine",
+    "text": "시장 환율 가져오기"
+  },
+  "Getting speech recognition ready…": {
+    "source": "Getting speech recognition ready…",
+    "status": "machine",
+    "text": "음성 인식을 준비하는 중…"
+  },
+  "Got It": {
+    "source": "Got It",
+    "status": "machine",
+    "text": "확인"
+  },
+  "Help Improve Financisto": {
+    "source": "Help Improve Financisto",
+    "status": "machine",
+    "text": "Financisto 개선에 참여"
+  },
+  "Hide Tip": {
+    "source": "Hide Tip",
+    "status": "machine",
+    "text": "팁 숨기기"
+  },
+  "Import": {
+    "source": "Import",
+    "status": "machine",
+    "text": "가져오기"
+  },
+  "Import %lld Photos": {
+    "source": {
+      "one": "Import Photo",
+      "other": "Import %lld Photos"
+    },
+    "status": "machine",
+    "text": {
+      "other": "사진 %lld장 가져오기"
+    }
+  },
+  "Import Another Document": {
+    "source": "Import Another Document",
+    "status": "machine",
+    "text": "다른 문서 가져오기"
+  },
+  "Import Backup": {
+    "source": "Import Backup",
+    "status": "machine",
+    "text": "백업 가져오기"
+  },
+  "Import Complete": {
+    "source": "Import Complete",
+    "status": "machine",
+    "text": "가져오기 완료"
+  },
+  "Import Failed": {
+    "source": "Import Failed",
+    "status": "machine",
+    "text": "가져오기 실패"
+  },
+  "Import backup? It replaces the data on this device and on the server.": {
+    "source": "Import backup? It replaces the data on this device and on the server.",
+    "status": "machine",
+    "text": "백업을 가져오겠습니까? 이 기기와 서버의 데이터가 대체됩니다."
+  },
+  "Imported.": {
+    "source": "Imported.",
+    "status": "machine",
+    "text": "가져왔습니다."
+  },
+  "Inactive.attribute": {
+    "source": "Inactive",
+    "status": "machine",
+    "text": "비활성"
+  },
+  "Inactive.category": {
+    "source": "Inactive",
+    "status": "machine",
+    "text": "비활성"
+  },
+  "Inactive.payee": {
+    "source": "Inactive",
+    "status": "machine",
+    "text": "비활성"
+  },
+  "Inactive.project": {
+    "source": "Inactive",
+    "status": "machine",
+    "text": "비활성"
+  },
+  "Include Income and Refunds": {
+    "source": "Include Income and Refunds",
+    "status": "machine",
+    "text": "수입 및 환불 포함"
+  },
+  "Include Subcategories": {
+    "source": "Include Subcategories",
+    "status": "machine",
+    "text": "하위 카테고리 포함"
+  },
+  "Include in Totals": {
+    "source": "Include in Totals",
+    "status": "machine",
+    "text": "합계에 포함"
+  },
+  "Income": {
+    "source": "Income",
+    "status": "machine",
+    "text": "수입"
+  },
+  "Indefinitely": {
+    "source": "Indefinitely",
+    "status": "machine",
+    "text": "무기한"
+  },
+  "Integrity Fix": {
+    "source": "Integrity Fix",
+    "status": "machine",
+    "text": "데이터 복구"
+  },
+  "Integrity Fix Complete": {
+    "source": "Integrity Fix Complete",
+    "status": "machine",
+    "text": "데이터 복구 완료"
+  },
+  "Integrity Fix Failed": {
+    "source": "Integrity Fix Failed",
+    "status": "machine",
+    "text": "데이터 복구 실패"
+  },
+  "Interval": {
+    "source": "Interval",
+    "status": "machine",
+    "text": "간격"
+  },
+  "Invalid response": {
+    "source": "Invalid response",
+    "status": "machine",
+    "text": "유효하지 않은 응답"
+  },
+  "Items by Category": {
+    "source": "Items by Category",
+    "status": "machine",
+    "text": "카테고리별 항목"
+  },
+  "Last 4 Digits": {
+    "source": "Last 4 Digits",
+    "status": "machine",
+    "text": "마지막 4자리"
+  },
+  "Left": {
+    "source": "Left",
+    "status": "machine",
+    "text": "왼쪽"
+  },
+  "Left with space": {
+    "source": "Left with space",
+    "status": "machine",
+    "text": "왼쪽(공백 포함)"
+  },
+  "Liabilities": {
+    "source": "Liabilities",
+    "status": "machine",
+    "text": "부채"
+  },
+  "Liability": {
+    "source": "Liability",
+    "status": "machine",
+    "text": "부채"
+  },
+  "List": {
+    "source": "List",
+    "status": "machine",
+    "text": "목록"
+  },
+  "Listening… Tap to stop.": {
+    "source": "Listening… Tap to stop.",
+    "status": "machine",
+    "text": "듣는 중… 탭하여 중지합니다."
+  },
+  "Loading all selected transactions…": {
+    "source": "Loading all selected transactions…",
+    "status": "machine",
+    "text": "선택한 거래를 모두 불러오는 중…"
+  },
+  "Location": {
+    "source": "Location",
+    "status": "machine",
+    "text": "장소"
+  },
+  "Location Name": {
+    "source": "Location Name",
+    "status": "machine",
+    "text": "장소 이름"
+  },
+  "Location name is required": {
+    "source": "Location name is required",
+    "status": "machine",
+    "text": "장소 이름을 입력해야 합니다"
+  },
+  "Locations": {
+    "source": "Locations",
+    "status": "machine",
+    "text": "장소"
+  },
+  "Log Out": {
+    "source": "Log Out",
+    "status": "machine",
+    "text": "로그아웃"
+  },
+  "Log Out Anyway": {
+    "source": "Log Out Anyway",
+    "status": "machine",
+    "text": "그래도 로그아웃"
+  },
+  "Log out? This erases the data on this device. Your data stays on the server.": {
+    "source": "Log out? This erases the data on this device. Your data stays on the server.",
+    "status": "machine",
+    "text": "로그아웃하겠습니까? 이 기기의 데이터가 지워집니다. 데이터는 서버에 그대로 남습니다."
+  },
+  "Logging in…": {
+    "source": "Logging in…",
+    "status": "machine",
+    "text": "로그인 중…"
+  },
+  "Logging out…": {
+    "source": "Logging out…",
+    "status": "machine",
+    "text": "로그아웃 중…"
+  },
+  "Market rates don't go back that far: add a rate in Settings → Exchange Rates.": {
+    "source": "Market rates don't go back that far: add a rate in Settings → Exchange Rates.",
+    "status": "machine",
+    "text": "시장 환율은 그 날짜까지 거슬러 올라가지 않습니다. 설정 → 환율에서 환율을 추가하십시오."
+  },
+  "Market rates will arrive with the next connection to the server.": {
+    "source": "Market rates will arrive with the next connection to the server.",
+    "status": "machine",
+    "text": "다음에 서버에 연결되면 시장 환율을 받습니다."
+  },
+  "Matching with your transactions…": {
+    "source": "Matching with your transactions…",
+    "status": "machine",
+    "text": "기존 거래와 비교하는 중…"
+  },
+  "Microphone access is off. Allow it in Settings, or type instead.": {
+    "source": "Microphone access is off. Allow it in Settings, or type instead.",
+    "status": "machine",
+    "text": "마이크 접근이 꺼져 있습니다. 설정에서 허용하거나 직접 입력하십시오."
+  },
+  "Mode": {
+    "source": "Mode",
+    "status": "machine",
+    "text": "유형"
+  },
+  "Month": {
+    "source": "Month",
+    "status": "machine",
+    "text": "월"
+  },
+  "Monthly": {
+    "source": "Monthly",
+    "status": "machine",
+    "text": "매월"
+  },
+  "Monthly Pattern": {
+    "source": "Monthly Pattern",
+    "status": "machine",
+    "text": "매월 반복 방식"
+  },
+  "Move To…": {
+    "source": "Move To…",
+    "status": "machine",
+    "text": "이동…"
+  },
+  "Multiplier: %lld": {
+    "source": "Multiplier: %lld",
+    "status": "machine",
+    "text": "배수: %lld"
+  },
+  "N/A": {
+    "source": "N/A",
+    "status": "machine",
+    "text": "N/A"
+  },
+  "Name": {
+    "source": "Name",
+    "status": "machine",
+    "text": "이름"
+  },
+  "Net Worth": {
+    "source": "Net Worth",
+    "status": "machine",
+    "text": "순자산"
+  },
+  "Net Worth: %@, Assets: %@, Liabilities: %@": {
+    "source": "Net Worth: %1$@, Assets: %2$@, Liabilities: %3$@",
+    "status": "machine",
+    "text": "순자산: %1$@, 자산: %2$@, 부채: %3$@"
+  },
+  "New Account": {
+    "source": "New Account",
+    "status": "machine",
+    "text": "새 계좌"
+  },
+  "New Attribute": {
+    "source": "New Attribute",
+    "status": "machine",
+    "text": "새 속성"
+  },
+  "New Budget": {
+    "source": "New Budget",
+    "status": "machine",
+    "text": "새 예산"
+  },
+  "New Category": {
+    "source": "New Category",
+    "status": "machine",
+    "text": "새 카테고리"
+  },
+  "New Currency": {
+    "source": "New Currency",
+    "status": "machine",
+    "text": "새 통화"
+  },
+  "New Exchange Rate": {
+    "source": "New Exchange Rate",
+    "status": "machine",
+    "text": "새 환율"
+  },
+  "New Location": {
+    "source": "New Location",
+    "status": "machine",
+    "text": "새 장소"
+  },
+  "New Payee": {
+    "source": "New Payee",
+    "status": "machine",
+    "text": "새 거래처"
+  },
+  "New Project": {
+    "source": "New Project",
+    "status": "machine",
+    "text": "새 프로젝트"
+  },
+  "New Scheduled": {
+    "source": "New Scheduled",
+    "status": "machine",
+    "text": "새 예약 거래"
+  },
+  "New Template": {
+    "source": "New Template",
+    "status": "machine",
+    "text": "새 템플릿"
+  },
+  "New Transaction": {
+    "source": "New Transaction",
+    "status": "machine",
+    "text": "새 거래"
+  },
+  "New Transfer": {
+    "source": "New Transfer",
+    "status": "machine",
+    "text": "새 이체"
+  },
+  "New payee": {
+    "source": "New payee",
+    "status": "machine",
+    "text": "새 거래처"
+  },
+  "Newest First": {
+    "source": "Newest First",
+    "status": "machine",
+    "text": "최신순"
+  },
+  "Next 3 Months": {
+    "source": "Next 3 Months",
+    "status": "machine",
+    "text": "향후 3개월"
+  },
+  "Next Month": {
+    "source": "Next Month",
+    "status": "machine",
+    "text": "다음 달"
+  },
+  "Next Week": {
+    "source": "Next Week",
+    "status": "machine",
+    "text": "다음 주"
+  },
+  "No": {
+    "source": "No",
+    "status": "machine",
+    "text": "아니요"
+  },
+  "No Accounts": {
+    "source": "No Accounts",
+    "status": "machine",
+    "text": "계좌 없음"
+  },
+  "No Attributes": {
+    "source": "No Attributes",
+    "status": "machine",
+    "text": "속성 없음"
+  },
+  "No Budgets": {
+    "source": "No Budgets",
+    "status": "machine",
+    "text": "예산 없음"
+  },
+  "No Camera": {
+    "source": "No Camera",
+    "status": "machine",
+    "text": "카메라 없음"
+  },
+  "No Camera Access": {
+    "source": "No Camera Access",
+    "status": "machine",
+    "text": "카메라 접근 권한 없음"
+  },
+  "No Categories": {
+    "source": "No Categories",
+    "status": "machine",
+    "text": "카테고리 없음"
+  },
+  "No Category": {
+    "source": "No Category",
+    "status": "machine",
+    "text": "카테고리 없음"
+  },
+  "No Currencies": {
+    "source": "No Currencies",
+    "status": "machine",
+    "text": "통화 없음"
+  },
+  "No Data": {
+    "source": "No Data",
+    "status": "machine",
+    "text": "데이터 없음"
+  },
+  "No Exchange Rates": {
+    "source": "No Exchange Rates",
+    "status": "machine",
+    "text": "환율 없음"
+  },
+  "No Location": {
+    "source": "No Location",
+    "status": "machine",
+    "text": "장소 없음"
+  },
+  "No Locations": {
+    "source": "No Locations",
+    "status": "machine",
+    "text": "장소 없음"
+  },
+  "No Matching Transactions": {
+    "source": "No Matching Transactions",
+    "status": "machine",
+    "text": "일치하는 거래 없음"
+  },
+  "No Parent (root category)": {
+    "source": "No Parent (root category)",
+    "status": "machine",
+    "text": "상위 카테고리 없음(최상위 카테고리)"
+  },
+  "No Payee": {
+    "source": "No Payee",
+    "status": "machine",
+    "text": "거래처 없음"
+  },
+  "No Payees": {
+    "source": "No Payees",
+    "status": "machine",
+    "text": "거래처 없음"
+  },
+  "No Project": {
+    "source": "No Project",
+    "status": "machine",
+    "text": "프로젝트 없음"
+  },
+  "No Projects": {
+    "source": "No Projects",
+    "status": "machine",
+    "text": "프로젝트 없음"
+  },
+  "No Recurrence": {
+    "source": "No Recurrence",
+    "status": "machine",
+    "text": "반복 안 함"
+  },
+  "No Scheduled Transactions": {
+    "source": "No Scheduled Transactions",
+    "status": "machine",
+    "text": "예약 거래 없음"
+  },
+  "No Templates": {
+    "source": "No Templates",
+    "status": "machine",
+    "text": "템플릿 없음"
+  },
+  "No Transactions": {
+    "source": "No Transactions",
+    "status": "machine",
+    "text": "거래 없음"
+  },
+  "No accounts to display.": {
+    "source": "No accounts to display.",
+    "status": "machine",
+    "text": "표시할 계좌가 없습니다."
+  },
+  "No active payees found.": {
+    "source": "No active payees found.",
+    "status": "machine",
+    "text": "활성 거래처가 없습니다."
+  },
+  "No active projects found.": {
+    "source": "No active projects found.",
+    "status": "machine",
+    "text": "활성 프로젝트가 없습니다."
+  },
+  "No amount was read.": {
+    "source": "No amount was read.",
+    "status": "machine",
+    "text": "금액을 읽지 못했습니다."
+  },
+  "No attributes defined": {
+    "source": "No attributes defined",
+    "status": "machine",
+    "text": "정의된 속성 없음"
+  },
+  "No budgets for this period.": {
+    "source": "No budgets for this period.",
+    "status": "machine",
+    "text": "이 기간에 해당하는 예산이 없습니다."
+  },
+  "No camera is available. Choose a photo or a file instead.": {
+    "source": "No camera is available. Choose a photo or a file instead.",
+    "status": "machine",
+    "text": "사용할 수 있는 카메라가 없습니다. 사진 또는 파일을 대신 선택하십시오."
+  },
+  "No categories found.": {
+    "source": "No categories found.",
+    "status": "machine",
+    "text": "카테고리가 없습니다."
+  },
+  "No connection to the server.": {
+    "source": "No connection to the server.",
+    "status": "machine",
+    "text": "서버에 연결되어 있지 않습니다."
+  },
+  "No date was read.": {
+    "source": "No date was read.",
+    "status": "machine",
+    "text": "날짜를 읽지 못했습니다."
+  },
+  "No exchange rate on %@ to convert %@ to %@.": {
+    "source": "No exchange rate on %1$@ to convert %2$@ to %3$@.",
+    "status": "machine",
+    "text": "%1$@ 기준으로 %2$@을(를) %3$@(으)로 환산할 환율이 없습니다."
+  },
+  "No locations found.": {
+    "source": "No locations found.",
+    "status": "machine",
+    "text": "장소가 없습니다."
+  },
+  "No payee": {
+    "source": "No payee",
+    "status": "machine",
+    "text": "거래처 없음"
+  },
+  "No payees found.": {
+    "source": "No payees found.",
+    "status": "machine",
+    "text": "거래처가 없습니다."
+  },
+  "No recurrence": {
+    "source": "No recurrence",
+    "status": "machine",
+    "text": "반복 안 함"
+  },
+  "No transactions for this period.": {
+    "source": "No transactions for this period.",
+    "status": "machine",
+    "text": "이 기간에 해당하는 거래가 없습니다."
+  },
+  "No transactions found for the selected filters.": {
+    "source": "No transactions found for the selected filters.",
+    "status": "machine",
+    "text": "선택한 필터에 해당하는 거래가 없습니다."
+  },
+  "None": {
+    "source": "None",
+    "status": "machine",
+    "text": "없음"
+  },
+  "Not Synced": {
+    "source": "Not Synced",
+    "status": "machine",
+    "text": "동기화되지 않음"
+  },
+  "Not a Transfer": {
+    "source": "Not a Transfer",
+    "status": "machine",
+    "text": "이체 아님"
+  },
+  "Not selected": {
+    "source": "Not selected",
+    "status": "machine",
+    "text": "선택 안 됨"
+  },
+  "Not synced yet": {
+    "source": "Not synced yet",
+    "status": "machine",
+    "text": "아직 동기화되지 않음"
+  },
+  "Not synced: no connection": {
+    "source": "Not synced: no connection",
+    "status": "machine",
+    "text": "동기화되지 않음: 연결 없음"
+  },
+  "Not synced: the server didn't accept a change": {
+    "source": "Not synced: the server didn't accept a change",
+    "status": "machine",
+    "text": "동기화되지 않음: 서버가 변경 사항을 받아들이지 않음"
+  },
+  "Not synced: will try again": {
+    "source": "Not synced: will try again",
+    "status": "machine",
+    "text": "동기화되지 않음: 다시 시도 예정"
+  },
+  "Note": {
+    "source": "Note",
+    "status": "machine",
+    "text": "메모"
+  },
+  "Nothing was imported.": {
+    "source": "Nothing was imported.",
+    "status": "machine",
+    "text": "가져온 항목이 없습니다."
+  },
+  "Number": {
+    "source": "Number",
+    "status": "machine",
+    "text": "숫자"
+  },
+  "OK": {
+    "source": "OK",
+    "status": "machine",
+    "text": "확인"
+  },
+  "Oldest First": {
+    "source": "Oldest First",
+    "status": "machine",
+    "text": "오래된 순"
+  },
+  "On Date": {
+    "source": "On Date",
+    "status": "machine",
+    "text": "지정한 날짜에"
+  },
+  "On day %lld": {
+    "source": "On day %lld",
+    "status": "machine",
+    "text": "%lld일"
+  },
+  "On the statement": {
+    "source": "On the statement",
+    "status": "machine",
+    "text": "거래내역서상"
+  },
+  "Open Settings": {
+    "source": "Open Settings",
+    "status": "machine",
+    "text": "설정 열기"
+  },
+  "Opening Balance": {
+    "source": "Opening Balance",
+    "status": "machine",
+    "text": "초기 잔액"
+  },
+  "Opening amount (%@)": {
+    "source": "Opening amount (%@)",
+    "status": "machine",
+    "text": "초기 금액(%@)"
+  },
+  "Operation": {
+    "source": "Operation",
+    "status": "machine",
+    "text": "내역"
+  },
+  "Ordinal": {
+    "source": "Ordinal",
+    "status": "machine",
+    "text": "순서"
+  },
+  "Other": {
+    "source": "Other",
+    "status": "machine",
+    "text": "기타"
+  },
+  "PDF document": {
+    "source": "PDF document",
+    "status": "machine",
+    "text": "PDF 문서"
+  },
+  "Paid with": {
+    "source": "Paid with",
+    "status": "machine",
+    "text": "결제 수단"
+  },
+  "Parent": {
+    "source": "Parent",
+    "status": "machine",
+    "text": "상위 카테고리"
+  },
+  "Parsing backup...": {
+    "source": "Parsing backup...",
+    "status": "machine",
+    "text": "백업 분석 중..."
+  },
+  "Partly selected": {
+    "source": "Partly selected",
+    "status": "machine",
+    "text": "일부 선택됨"
+  },
+  "Payee": {
+    "source": "Payee",
+    "status": "machine",
+    "text": "거래처"
+  },
+  "Payee Name": {
+    "source": "Payee Name",
+    "status": "machine",
+    "text": "거래처 이름"
+  },
+  "Payee name is required": {
+    "source": "Payee name is required",
+    "status": "machine",
+    "text": "거래처 이름을 입력해야 합니다"
+  },
+  "Payees": {
+    "source": "Payees",
+    "status": "machine",
+    "text": "거래처"
+  },
+  "Payment Day": {
+    "source": "Payment Day",
+    "status": "machine",
+    "text": "결제일"
+  },
+  "Payment Type": {
+    "source": "Payment Type",
+    "status": "machine",
+    "text": "결제 서비스"
+  },
+  "Payment day must be between 1 and 31": {
+    "source": "Payment day must be between 1 and 31",
+    "status": "machine",
+    "text": "결제일은 1에서 31 사이여야 합니다"
+  },
+  "Pending": {
+    "source": "Pending",
+    "status": "machine",
+    "text": "대기 중"
+  },
+  "Pending changes": {
+    "source": "Pending changes",
+    "status": "machine",
+    "text": "동기화 대기 중인 변경 사항"
+  },
+  "Period": {
+    "source": "Period",
+    "status": "machine",
+    "text": "기간"
+  },
+  "Photo": {
+    "source": "Photo",
+    "status": "machine",
+    "text": "사진"
+  },
+  "Photos": {
+    "source": "Photos",
+    "status": "machine",
+    "text": "사진"
+  },
+  "Please select a currency.": {
+    "source": "Please select a currency.",
+    "status": "machine",
+    "text": "통화를 선택하십시오."
+  },
+  "Previous Month": {
+    "source": "Previous Month",
+    "status": "machine",
+    "text": "지난달"
+  },
+  "Previous Week": {
+    "source": "Previous Week",
+    "status": "machine",
+    "text": "지난주"
+  },
+  "Previous Year": {
+    "source": "Previous Year",
+    "status": "machine",
+    "text": "작년"
+  },
+  "Privacy Policy": {
+    "source": "Privacy Policy",
+    "status": "machine",
+    "text": "개인정보 처리방침"
+  },
+  "Probably already entered": {
+    "source": "Probably already entered",
+    "status": "machine",
+    "text": "이미 기록되었을 수 있음"
+  },
+  "Project": {
+    "source": "Project",
+    "status": "machine",
+    "text": "프로젝트"
+  },
+  "Project Name": {
+    "source": "Project Name",
+    "status": "machine",
+    "text": "프로젝트 이름"
+  },
+  "Project name is required": {
+    "source": "Project name is required",
+    "status": "machine",
+    "text": "프로젝트 이름을 입력해야 합니다"
+  },
+  "Projects": {
+    "source": "Projects",
+    "status": "machine",
+    "text": "프로젝트"
+  },
+  "QIF file": {
+    "source": "QIF file",
+    "status": "machine",
+    "text": "QIF 파일"
+  },
+  "Rate": {
+    "source": "Rate",
+    "status": "machine",
+    "text": "환율"
+  },
+  "Rate must be a positive number.": {
+    "source": "Rate must be a positive number.",
+    "status": "machine",
+    "text": "환율은 양수여야 합니다."
+  },
+  "Reading documents is unavailable right now. Try again in a few minutes.": {
+    "source": "Reading documents is unavailable right now. Try again in a few minutes.",
+    "status": "machine",
+    "text": "지금은 문서를 읽을 수 없습니다. 몇 분 후에 다시 시도하십시오."
+  },
+  "Reading the document…": {
+    "source": "Reading the document…",
+    "status": "machine",
+    "text": "문서를 읽는 중…"
+  },
+  "Ready to review.": {
+    "source": "Ready to review.",
+    "status": "machine",
+    "text": "검토할 준비가 되었습니다."
+  },
+  "Rebuilding balances...": {
+    "source": "Rebuilding balances...",
+    "status": "machine",
+    "text": "잔액 재계산 중..."
+  },
+  "Receipt": {
+    "source": "Receipt",
+    "status": "machine",
+    "text": "영수증"
+  },
+  "Receipt in %lld Photos": {
+    "source": {
+      "one": "Receipt in %lld Photo",
+      "other": "Receipt in %lld Photos"
+    },
+    "status": "machine",
+    "text": {
+      "other": "영수증 사진 %lld장"
+    }
+  },
+  "Reconcile": {
+    "source": "Reconcile",
+    "status": "machine",
+    "text": "대조"
+  },
+  "Reconcile %lld transactions?": {
+    "source": {
+      "one": "Reconcile %lld transaction?",
+      "other": "Reconcile %lld transactions?"
+    },
+    "status": "machine",
+    "text": {
+      "other": "거래 %lld건을 대조됨으로 표시하겠습니까?"
+    }
+  },
+  "Reconcile failed: %@": {
+    "source": "Reconcile failed: %@",
+    "status": "machine",
+    "text": "대조됨으로 표시하지 못했습니다: %@"
+  },
+  "Reconciled": {
+    "source": "Reconciled",
+    "status": "machine",
+    "text": "대조됨"
+  },
+  "Reconciling %lld transactions…": {
+    "source": {
+      "one": "Reconciling %lld transaction…",
+      "other": "Reconciling %lld transactions…"
+    },
+    "status": "machine",
+    "text": {
+      "other": "거래 %lld건을 대조됨으로 표시하는 중…"
+    }
+  },
+  "Reconstructing categories...": {
+    "source": "Reconstructing categories...",
+    "status": "machine",
+    "text": "카테고리 재구성 중..."
+  },
+  "Recurrence": {
+    "source": "Recurrence",
+    "status": "machine",
+    "text": "반복"
+  },
+  "Reference Currency": {
+    "source": "Reference Currency",
+    "status": "machine",
+    "text": "환산 기준 통화"
+  },
+  "Refreshing…": {
+    "source": "Refreshing…",
+    "status": "machine",
+    "text": "새로 고치는 중…"
+  },
+  "Remember Last Account": {
+    "source": "Remember Last Account",
+    "status": "machine",
+    "text": "마지막 사용 계좌 기억"
+  },
+  "Remove Photo %lld": {
+    "source": "Remove Photo %lld",
+    "status": "machine",
+    "text": "사진 %lld 제거"
+  },
+  "Repeat %lld times": {
+    "source": {
+      "one": "Repeat %lld time",
+      "other": "Repeat %lld times"
+    },
+    "status": "machine",
+    "text": {
+      "other": "%lld회 반복"
+    }
+  },
+  "Repeat On": {
+    "source": "Repeat On",
+    "status": "machine",
+    "text": "반복 요일"
+  },
+  "Report Filter": {
+    "source": "Report Filter",
+    "status": "machine",
+    "text": "보고서 필터"
+  },
+  "Report Preferences": {
+    "source": "Report Preferences",
+    "status": "machine",
+    "text": "보고서 설정"
+  },
+  "Reports": {
+    "source": "Reports",
+    "status": "machine",
+    "text": "보고서"
+  },
+  "Reset": {
+    "source": "Reset",
+    "status": "machine",
+    "text": "재설정"
+  },
+  "Restore": {
+    "source": "Restore",
+    "status": "machine",
+    "text": "복원"
+  },
+  "Restored": {
+    "source": "Restored",
+    "status": "machine",
+    "text": "복원됨"
+  },
+  "Restoring %@… %lld rows processed": {
+    "source": {
+      "one": "Restoring %1$@… %2$lld row processed",
+      "other": "Restoring %1$@… %2$lld rows processed"
+    },
+    "status": "machine",
+    "text": {
+      "other": "%1$@ 복원 중… %2$lld행 처리됨"
+    }
+  },
+  "Restoring system entities...": {
+    "source": "Restoring system entities...",
+    "status": "machine",
+    "text": "시스템 데이터 복원 중..."
+  },
+  "Review and Save": {
+    "source": "Review and Save",
+    "status": "machine",
+    "text": "검토 후 저장"
+  },
+  "Right": {
+    "source": "Right",
+    "status": "machine",
+    "text": "오른쪽"
+  },
+  "Right with space": {
+    "source": "Right with space",
+    "status": "machine",
+    "text": "오른쪽(공백 포함)"
+  },
+  "Run": {
+    "source": "Run",
+    "status": "machine",
+    "text": "실행"
+  },
+  "Run Integrity Fix?": {
+    "source": "Run Integrity Fix?",
+    "status": "machine",
+    "text": "데이터 복구를 실행하겠습니까?"
+  },
+  "Running restore scripts...": {
+    "source": "Running restore scripts...",
+    "status": "machine",
+    "text": "복원 스크립트 실행 중..."
+  },
+  "Save": {
+    "source": "Save",
+    "status": "machine",
+    "text": "저장"
+  },
+  "Save %lld Transactions": {
+    "source": {
+      "one": "Save 1 Transaction",
+      "other": "Save %lld Transactions"
+    },
+    "status": "machine",
+    "text": {
+      "other": "거래 %lld건 저장"
+    }
+  },
+  "Save & New": {
+    "source": "Save & New",
+    "status": "machine",
+    "text": "저장 후 새로 만들기"
+  },
+  "Save as Template": {
+    "source": "Save as Template",
+    "status": "machine",
+    "text": "템플릿으로 저장"
+  },
+  "Saved.": {
+    "source": "Saved.",
+    "status": "machine",
+    "text": "저장했습니다."
+  },
+  "Saving Mode": {
+    "source": "Saving Mode",
+    "status": "machine",
+    "text": "저축 목표 모드"
+  },
+  "Saving to device… %@ of %@ rows": {
+    "source": "Saving to device… %1$@ of %2$@ rows",
+    "status": "machine",
+    "text": "기기에 저장 중… %2$@행 중 %1$@행"
+  },
+  "Say It": {
+    "source": "Say It",
+    "status": "machine",
+    "text": "말로 입력"
+  },
+  "Say It…": {
+    "source": "Say It…",
+    "status": "machine",
+    "text": "말로 입력…"
+  },
+  "Scheduled Transactions": {
+    "source": "Scheduled Transactions",
+    "status": "machine",
+    "text": "예약 거래"
+  },
+  "Search Categories": {
+    "source": "Search Categories",
+    "status": "machine",
+    "text": "카테고리 검색"
+  },
+  "Search notes": {
+    "source": "Search notes",
+    "status": "machine",
+    "text": "메모 검색"
+  },
+  "Search payees": {
+    "source": "Search payees",
+    "status": "machine",
+    "text": "거래처 검색"
+  },
+  "Search templates": {
+    "source": "Search templates",
+    "status": "machine",
+    "text": "템플릿 검색"
+  },
+  "Select Account": {
+    "source": "Select Account",
+    "status": "machine",
+    "text": "계좌 선택"
+  },
+  "Select All": {
+    "source": "Select All",
+    "status": "machine",
+    "text": "모두 선택"
+  },
+  "Select Categories": {
+    "source": "Select Categories",
+    "status": "machine",
+    "text": "카테고리 선택"
+  },
+  "Select Category": {
+    "source": "Select Category",
+    "status": "machine",
+    "text": "카테고리 선택"
+  },
+  "Select Currency": {
+    "source": "Select Currency",
+    "status": "machine",
+    "text": "통화 선택"
+  },
+  "Select Locations": {
+    "source": "Select Locations",
+    "status": "machine",
+    "text": "장소 선택"
+  },
+  "Select Parent": {
+    "source": "Select Parent",
+    "status": "machine",
+    "text": "상위 카테고리 선택"
+  },
+  "Select Payee": {
+    "source": "Select Payee",
+    "status": "machine",
+    "text": "거래처 선택"
+  },
+  "Select Payees": {
+    "source": "Select Payees",
+    "status": "machine",
+    "text": "거래처 선택"
+  },
+  "Select Projects": {
+    "source": "Select Projects",
+    "status": "machine",
+    "text": "프로젝트 선택"
+  },
+  "Select Template": {
+    "source": "Select Template",
+    "status": "machine",
+    "text": "템플릿 선택"
+  },
+  "Select Transactions": {
+    "source": "Select Transactions",
+    "status": "machine",
+    "text": "거래 선택"
+  },
+  "Selected": {
+    "source": "Selected",
+    "status": "machine",
+    "text": "선택됨"
+  },
+  "Selected account has no currency.": {
+    "source": "Selected account has no currency.",
+    "status": "machine",
+    "text": "선택한 계좌에 통화가 없습니다."
+  },
+  "Server retrying %@… %lld rows processed": {
+    "source": {
+      "one": "Server retrying %1$@… %2$lld row processed",
+      "other": "Server retrying %1$@… %2$lld rows processed"
+    },
+    "status": "machine",
+    "text": {
+      "other": "서버에서 %1$@ 재시도 중… %2$lld행 처리됨"
+    }
+  },
+  "Server retrying restore…": {
+    "source": "Server retrying restore…",
+    "status": "machine",
+    "text": "서버에서 복원 재시도 중…"
+  },
+  "Set Recurrence": {
+    "source": "Set Recurrence",
+    "status": "machine",
+    "text": "반복 설정"
+  },
+  "Set as Default": {
+    "source": "Set as Default",
+    "status": "machine",
+    "text": "기준 통화로 설정"
+  },
+  "Set home currency": {
+    "source": "Set home currency",
+    "status": "machine",
+    "text": "기준 통화 설정"
+  },
+  "Setting up…": {
+    "source": "Setting up…",
+    "status": "machine",
+    "text": "설정 중…"
+  },
+  "Settings": {
+    "source": "Settings",
+    "status": "machine",
+    "text": "설정"
+  },
+  "Setup couldn't be finished.": {
+    "source": "Setup couldn't be finished.",
+    "status": "machine",
+    "text": "설정을 완료할 수 없습니다."
+  },
+  "Share Analytics": {
+    "source": "Share Analytics",
+    "status": "machine",
+    "text": "분석 데이터 공유"
+  },
+  "Share usage data and crash reports to help improve Financisto": {
+    "source": "Share usage data and crash reports to help improve Financisto",
+    "status": "machine",
+    "text": "Financisto 개선을 위해 사용 데이터 및 충돌 보고서 공유"
+  },
+  "Short Code": {
+    "source": "Short Code",
+    "status": "machine",
+    "text": "통화 코드"
+  },
+  "Show Category in Transfers": {
+    "source": "Show Category in Transfers",
+    "status": "machine",
+    "text": "이체에 카테고리 표시"
+  },
+  "Show Location": {
+    "source": "Show Location",
+    "status": "machine",
+    "text": "장소 표시"
+  },
+  "Show Payee": {
+    "source": "Show Payee",
+    "status": "machine",
+    "text": "거래처 표시"
+  },
+  "Show Tip": {
+    "source": "Show Tip",
+    "status": "machine",
+    "text": "팁 보기"
+  },
+  "Sign in again to import documents.": {
+    "source": "Sign in again to import documents.",
+    "status": "machine",
+    "text": "문서를 가져오려면 다시 로그인하십시오."
+  },
+  "Sign in before syncing.": {
+    "source": "Sign in before syncing.",
+    "status": "machine",
+    "text": "동기화하기 전에 로그인하십시오."
+  },
+  "Sign-in failed (%lld): %@": {
+    "source": "Sign-in failed (%1$lld): %2$@",
+    "status": "machine",
+    "text": "로그인 실패(%1$lld): %2$@"
+  },
+  "Signing out failed.": {
+    "source": "Signing out failed.",
+    "status": "machine",
+    "text": "로그아웃하지 못했습니다."
+  },
+  "Some changes on this device haven't reached the server. Log out anyway and lose them?": {
+    "source": "Some changes on this device haven't reached the server. Log out anyway and lose them?",
+    "status": "machine",
+    "text": "이 기기의 일부 변경 사항이 서버에 전송되지 않았습니다. 그래도 로그아웃하고 변경 사항을 잃겠습니까?"
+  },
+  "Sort": {
+    "source": "Sort",
+    "status": "machine",
+    "text": "정렬"
+  },
+  "Sort Alphabetically": {
+    "source": "Sort Alphabetically",
+    "status": "machine",
+    "text": "가나다순 정렬"
+  },
+  "Sort Order": {
+    "source": "Sort Order",
+    "status": "machine",
+    "text": "정렬 순서"
+  },
+  "Sort Subcategories A–Z": {
+    "source": "Sort Subcategories A–Z",
+    "status": "machine",
+    "text": "하위 카테고리 가나다순 정렬"
+  },
+  "Source": {
+    "source": "Source",
+    "status": "machine",
+    "text": "출처"
+  },
+  "Speak": {
+    "source": "Speak",
+    "status": "machine",
+    "text": "말하기"
+  },
+  "Speech recognition isn't available for this language on this iPhone. Type instead.": {
+    "source": "Speech recognition isn't available for this language on this iPhone. Type instead.",
+    "status": "machine",
+    "text": "이 iPhone에서는 이 언어의 음성 인식을 사용할 수 없습니다. 직접 입력하십시오."
+  },
+  "Speech recognition stopped. Tap to try again, or type.": {
+    "source": "Speech recognition stopped. Tap to try again, or type.",
+    "status": "machine",
+    "text": "음성 인식이 중지되었습니다. 탭하여 다시 시도하거나 직접 입력하십시오."
+  },
+  "Split": {
+    "source": "Split",
+    "status": "machine",
+    "text": "분할"
+  },
+  "Splits must equal the transaction amount": {
+    "source": "Splits must equal the transaction amount",
+    "status": "machine",
+    "text": "분할 금액의 합계는 거래 금액과 같아야 합니다"
+  },
+  "Spoken Language": {
+    "source": "Spoken Language",
+    "status": "machine",
+    "text": "말하는 언어"
+  },
+  "Start Date": {
+    "source": "Start Date",
+    "status": "machine",
+    "text": "시작일"
+  },
+  "Statement": {
+    "source": "Statement",
+    "status": "machine",
+    "text": "거래내역서"
+  },
+  "Status": {
+    "source": "Status",
+    "status": "machine",
+    "text": "상태"
+  },
+  "Stop Listening": {
+    "source": "Stop Listening",
+    "status": "machine",
+    "text": "듣기 중지"
+  },
+  "Stopped.": {
+    "source": "Stopped.",
+    "status": "machine",
+    "text": "중단되었습니다."
+  },
+  "Stops on date": {
+    "source": "Stops on date",
+    "status": "machine",
+    "text": "지정한 날짜에 종료"
+  },
+  "Summary": {
+    "source": "Summary",
+    "status": "machine",
+    "text": "요약"
+  },
+  "Support": {
+    "source": "Support",
+    "status": "machine",
+    "text": "지원"
+  },
+  "Symbol": {
+    "source": "Symbol",
+    "status": "machine",
+    "text": "기호"
+  },
+  "Symbol Format": {
+    "source": "Symbol Format",
+    "status": "machine",
+    "text": "기호 형식"
+  },
+  "Sync Complete": {
+    "source": "Sync Complete",
+    "status": "machine",
+    "text": "동기화 완료"
+  },
+  "Sync Failed": {
+    "source": "Sync Failed",
+    "status": "machine",
+    "text": "동기화 실패"
+  },
+  "Sync Now": {
+    "source": "Sync Now",
+    "status": "machine",
+    "text": "지금 동기화"
+  },
+  "Sync failed, so the document cannot be matched to your accounts. %@": {
+    "source": "Sync failed, so the document cannot be matched to your accounts. %@",
+    "status": "machine",
+    "text": "동기화에 실패하여 문서를 계좌와 연결할 수 없습니다. %@"
+  },
+  "Sync failed, so the transaction cannot be matched to your accounts. %@": {
+    "source": "Sync failed, so the transaction cannot be matched to your accounts. %@",
+    "status": "machine",
+    "text": "동기화에 실패하여 거래를 계좌와 연결할 수 없습니다. %@"
+  },
+  "Synced %@": {
+    "source": "Synced %@",
+    "status": "machine",
+    "text": "%@ 동기화됨"
+  },
+  "Synced just now": {
+    "source": "Synced just now",
+    "status": "machine",
+    "text": "방금 동기화됨"
+  },
+  "Syncing your data…": {
+    "source": "Syncing your data…",
+    "status": "machine",
+    "text": "데이터 동기화 중…"
+  },
+  "Syncing…": {
+    "source": "Syncing…",
+    "status": "machine",
+    "text": "동기화 중…"
+  },
+  "TOTAL IN HOME CURRENCY": {
+    "source": "TOTAL IN HOME CURRENCY",
+    "status": "machine",
+    "text": "기준 통화 합계"
+  },
+  "Take Next Photo": {
+    "source": "Take Next Photo",
+    "status": "machine",
+    "text": "다음 사진 촬영"
+  },
+  "Take Photo": {
+    "source": "Take Photo",
+    "status": "machine",
+    "text": "사진 촬영"
+  },
+  "Tap + to add your first attribute.": {
+    "source": "Tap + to add your first attribute.",
+    "status": "machine",
+    "text": "+를 탭하여 첫 번째 속성을 추가하십시오."
+  },
+  "Tap + to add your first category.": {
+    "source": "Tap + to add your first category.",
+    "status": "machine",
+    "text": "+를 탭하여 첫 번째 카테고리를 추가하십시오."
+  },
+  "Tap + to add your first currency.": {
+    "source": "Tap + to add your first currency.",
+    "status": "machine",
+    "text": "+를 탭하여 첫 번째 통화를 추가하십시오."
+  },
+  "Tap + to add your first location.": {
+    "source": "Tap + to add your first location.",
+    "status": "machine",
+    "text": "+를 탭하여 첫 번째 장소를 추가하십시오."
+  },
+  "Tap + to add your first payee.": {
+    "source": "Tap + to add your first payee.",
+    "status": "machine",
+    "text": "+를 탭하여 첫 번째 거래처를 추가하십시오."
+  },
+  "Tap + to add your first project.": {
+    "source": "Tap + to add your first project.",
+    "status": "machine",
+    "text": "+를 탭하여 첫 번째 프로젝트를 추가하십시오."
+  },
+  "Tap + to create a new template, or save an existing transaction as a template from the Transactions tab.": {
+    "source": "Tap + to create a new template, or save an existing transaction as a template from the Transactions tab.",
+    "status": "machine",
+    "text": "+를 탭하여 새 템플릿을 만들거나, 거래 탭에서 기존 거래를 템플릿으로 저장하십시오."
+  },
+  "Tap + to create a recurring transaction template.": {
+    "source": "Tap + to create a recurring transaction template.",
+    "status": "machine",
+    "text": "+를 탭하여 반복 거래 템플릿을 만드십시오."
+  },
+  "Tap + to create your first budget.": {
+    "source": "Tap + to create your first budget.",
+    "status": "machine",
+    "text": "+를 탭하여 첫 번째 예산을 만드십시오."
+  },
+  "Tap + to record your first transaction.": {
+    "source": "Tap + to record your first transaction.",
+    "status": "machine",
+    "text": "+를 탭하여 첫 번째 거래를 기록하십시오."
+  },
+  "Tap to speak, or tap the text to type.": {
+    "source": "Tap to speak, or tap the text to type.",
+    "status": "machine",
+    "text": "탭하여 말하거나, 텍스트를 탭하여 입력하십시오."
+  },
+  "Template Name": {
+    "source": "Template Name",
+    "status": "machine",
+    "text": "템플릿 이름"
+  },
+  "Template Saved": {
+    "source": "Template Saved",
+    "status": "machine",
+    "text": "템플릿 저장됨"
+  },
+  "Templates": {
+    "source": "Templates",
+    "status": "machine",
+    "text": "템플릿"
+  },
+  "Terms of Use": {
+    "source": "Terms of Use",
+    "status": "machine",
+    "text": "이용 약관"
+  },
+  "Text": {
+    "source": "Text",
+    "status": "machine",
+    "text": "텍스트"
+  },
+  "The account was not deleted. Check the connection and try again.": {
+    "source": "The account was not deleted. Check the connection and try again.",
+    "status": "machine",
+    "text": "계정이 삭제되지 않았습니다. 연결을 확인하고 다시 시도하십시오."
+  },
+  "The connection was interrupted. Try again.": {
+    "source": "The connection was interrupted. Try again.",
+    "status": "machine",
+    "text": "연결이 끊어졌습니다. 다시 시도하십시오."
+  },
+  "The database couldn't be updated for this version of the app. To keep your data safe, the app stays closed and nothing is synced.": {
+    "source": "The database couldn't be updated for this version of the app. To keep your data safe, the app stays closed and nothing is synced.",
+    "status": "machine",
+    "text": "이 버전의 앱에 맞게 데이터베이스를 업데이트할 수 없습니다. 데이터를 안전하게 보호하기 위해 앱은 닫힌 상태로 유지되며 아무것도 동기화되지 않습니다."
+  },
+  "The document could not be read.": {
+    "source": "The document could not be read.",
+    "status": "machine",
+    "text": "문서를 읽을 수 없습니다."
+  },
+  "The import failed. Try again.": {
+    "source": "The import failed. Try again.",
+    "status": "machine",
+    "text": "가져오지 못했습니다. 다시 시도하십시오."
+  },
+  "The operations do not match the statement's balances; some may be missing or misread.": {
+    "source": "The operations do not match the statement's balances; some may be missing or misread.",
+    "status": "machine",
+    "text": "내역이 거래내역서의 잔액과 일치하지 않습니다. 일부 내역이 누락되었거나 잘못 읽혔을 수 있습니다."
+  },
+  "The operations match the statement's balances.": {
+    "source": "The operations match the statement's balances.",
+    "status": "machine",
+    "text": "내역이 거래내역서의 잔액과 일치합니다."
+  },
+  "The photo could not be taken. Try again.": {
+    "source": "The photo could not be taken. Try again.",
+    "status": "machine",
+    "text": "사진을 촬영할 수 없습니다. 다시 시도하십시오."
+  },
+  "The photos don't look like one receipt. Import each receipt on its own.": {
+    "source": "The photos don't look like one receipt. Import each receipt on its own.",
+    "status": "machine",
+    "text": "사진이 하나의 영수증으로 보이지 않습니다. 영수증을 하나씩 따로 가져오십시오."
+  },
+  "The secure sign-in window could not be opened.": {
+    "source": "The secure sign-in window could not be opened.",
+    "status": "machine",
+    "text": "보안 로그인 창을 열 수 없습니다."
+  },
+  "The server address in Settings → Sync is not valid.": {
+    "source": "The server address in Settings → Sync is not valid.",
+    "status": "machine",
+    "text": "설정 → 동기화의 서버 주소가 유효하지 않습니다."
+  },
+  "The server could not import this device's data: %@": {
+    "source": "The server could not import this device's data: %@",
+    "status": "machine",
+    "text": "서버에서 이 기기의 데이터를 가져올 수 없습니다: %@"
+  },
+  "The server did not accept the sign-in. Sign in again.": {
+    "source": "The server did not accept the sign-in. Sign in again.",
+    "status": "machine",
+    "text": "서버에서 로그인을 수락하지 않았습니다. 다시 로그인하십시오."
+  },
+  "The server did not finish importing this device's data in time.": {
+    "source": "The server did not finish importing this device's data in time.",
+    "status": "machine",
+    "text": "서버에서 이 기기의 데이터를 제시간에 가져오지 못했습니다."
+  },
+  "The server didn't accept a change made on this device. Last synced: %@.": {
+    "source": "The server didn't accept a change made on this device. Last synced: %@.",
+    "status": "machine",
+    "text": "서버가 이 기기에서 한 변경 사항을 받아들이지 않았습니다. 마지막 동기화: %@."
+  },
+  "The server failed (HTTP %lld). Try again later.": {
+    "source": "The server failed (HTTP %lld). Try again later.",
+    "status": "machine",
+    "text": "서버 오류가 발생했습니다(HTTP %lld). 나중에 다시 시도하십시오."
+  },
+  "The server rejected the request (HTTP %lld).": {
+    "source": "The server rejected the request (HTTP %lld).",
+    "status": "machine",
+    "text": "서버에서 요청을 거부했습니다(HTTP %lld)."
+  },
+  "The server rejected the request (HTTP %lld): %@": {
+    "source": "The server rejected the request (HTTP %1$lld): %2$@",
+    "status": "machine",
+    "text": "서버에서 요청을 거부했습니다(HTTP %1$lld): %2$@"
+  },
+  "The server sent a response the app could not read.": {
+    "source": "The server sent a response the app could not read.",
+    "status": "machine",
+    "text": "서버에서 앱이 읽을 수 없는 응답을 보냈습니다."
+  },
+  "The session could not be saved securely (Keychain error %d).": {
+    "source": "The session could not be saved securely (Keychain error %d).",
+    "status": "machine",
+    "text": "세션을 안전하게 저장할 수 없습니다(키체인 오류 %d)."
+  },
+  "The sign-in response did not match this request. Please try again.": {
+    "source": "The sign-in response did not match this request. Please try again.",
+    "status": "machine",
+    "text": "로그인 응답이 이 요청과 일치하지 않습니다. 다시 시도하십시오."
+  },
+  "The sign-in response was not valid. Please try again.": {
+    "source": "The sign-in response was not valid. Please try again.",
+    "status": "machine",
+    "text": "로그인 응답이 유효하지 않습니다. 다시 시도하십시오."
+  },
+  "The sign-in response was not valid: %@.": {
+    "source": "The sign-in response was not valid: %@.",
+    "status": "machine",
+    "text": "로그인 응답이 유효하지 않습니다: %@."
+  },
+  "The statement closes on the closing day; the payment is due on the payment day.": {
+    "source": "The statement closes on the closing day; the payment is due on the payment day.",
+    "status": "machine",
+    "text": "명세서는 마감일에 마감되고, 결제일에 대금을 결제합니다."
+  },
+  "The sync server could not be reached.": {
+    "source": "The sync server could not be reached.",
+    "status": "machine",
+    "text": "동기화 서버에 연결할 수 없습니다."
+  },
+  "The sync tables are missing: the database migration has not run.": {
+    "source": "The sync tables are missing: the database migration has not run.",
+    "status": "machine",
+    "text": "동기화 테이블이 없습니다. 데이터베이스 마이그레이션이 실행되지 않았습니다."
+  },
+  "The transaction is saved on this device and synced as usual.": {
+    "source": "The transaction is saved on this device and synced as usual.",
+    "status": "machine",
+    "text": "거래가 이 기기에 저장되며 평소처럼 동기화됩니다."
+  },
+  "The transactions are saved on this device and synced as usual.": {
+    "source": "The transactions are saved on this device and synced as usual.",
+    "status": "machine",
+    "text": "거래가 이 기기에 저장되며 평소처럼 동기화됩니다."
+  },
+  "The upload did not finish. Try again.": {
+    "source": "The upload did not finish. Try again.",
+    "status": "machine",
+    "text": "업로드가 완료되지 않았습니다. 다시 시도하십시오."
+  },
+  "The upload failed. Try again.": {
+    "source": "The upload failed. Try again.",
+    "status": "machine",
+    "text": "업로드하지 못했습니다. 다시 시도하십시오."
+  },
+  "There are no market rates for this currency: add a rate in Settings → Exchange Rates.": {
+    "source": "There are no market rates for this currency: add a rate in Settings → Exchange Rates.",
+    "status": "machine",
+    "text": "이 통화에는 시장 환율이 없습니다. 설정 → 환율에서 환율을 추가하십시오."
+  },
+  "There are no market rates for this pair.": {
+    "source": "There are no market rates for this pair.",
+    "status": "machine",
+    "text": "이 통화 쌍에는 시장 환율이 없습니다."
+  },
+  "There is no market rate for this date.": {
+    "source": "There is no market rate for this date.",
+    "status": "machine",
+    "text": "이 날짜에는 시장 환율이 없습니다."
+  },
+  "These photos don't look like parts of one receipt or one statement. Try again with clearer photos.": {
+    "source": "These photos don't look like parts of one receipt or one statement. Try again with clearer photos.",
+    "status": "machine",
+    "text": "사진이 하나의 영수증이나 거래내역서의 일부로 보이지 않습니다. 더 선명한 사진으로 다시 시도하십시오."
+  },
+  "These screenshots are from different accounts. Import each account on its own.": {
+    "source": "These screenshots are from different accounts. Import each account on its own.",
+    "status": "machine",
+    "text": "스크린샷이 서로 다른 계좌의 것입니다. 계좌를 하나씩 따로 가져오십시오."
+  },
+  "These words don't describe a transaction. Say what you paid or received, how much, and from which account.": {
+    "source": "These words don't describe a transaction. Say what you paid or received, how much, and from which account.",
+    "status": "machine",
+    "text": "이 내용은 거래를 설명하지 않습니다. 무엇을 지불하거나 받았는지, 금액과 계좌를 말씀해 주세요."
+  },
+  "This CSV file is larger than 10 MB.": {
+    "source": "This CSV file is larger than 10 MB.",
+    "status": "machine",
+    "text": "이 CSV 파일은 10MB보다 큽니다."
+  },
+  "This Entry": {
+    "source": "This Entry",
+    "status": "machine",
+    "text": "이 기간만"
+  },
+  "This PDF is larger than 50 MB.": {
+    "source": "This PDF is larger than 50 MB.",
+    "status": "machine",
+    "text": "이 PDF는 50MB보다 큽니다."
+  },
+  "This QIF file is larger than 10 MB.": {
+    "source": "This QIF file is larger than 10 MB.",
+    "status": "machine",
+    "text": "이 QIF 파일은 10MB보다 큽니다."
+  },
+  "This account has been deleted.": {
+    "source": "This account has been deleted.",
+    "status": "machine",
+    "text": "이 계정은 삭제되었습니다."
+  },
+  "This attribute is used by categories or transactions. Remove it from those first.": {
+    "source": "This attribute is used by categories or transactions. Remove it from those first.",
+    "status": "machine",
+    "text": "이 속성은 카테고리 또는 거래에서 사용 중입니다. 먼저 해당 항목에서 제거하십시오."
+  },
+  "This cannot be undone.": {
+    "source": "This cannot be undone.",
+    "status": "machine",
+    "text": "이 작업은 취소할 수 없습니다."
+  },
+  "This cannot be undone. Running balances will be recalculated.": {
+    "source": "This cannot be undone. Running balances will be recalculated.",
+    "status": "machine",
+    "text": "이 작업은 취소할 수 없습니다. 누적 잔액이 다시 계산됩니다."
+  },
+  "This category has subcategories. Delete them first.": {
+    "source": "This category has subcategories. Delete them first.",
+    "status": "machine",
+    "text": "이 카테고리에 하위 카테고리가 있습니다. 먼저 하위 카테고리를 삭제하십시오."
+  },
+  "This category is used by transactions.": {
+    "source": "This category is used by transactions.",
+    "status": "machine",
+    "text": "이 카테고리는 거래에서 사용 중입니다."
+  },
+  "This currency is used by %lld accounts. Remove the currency from those accounts first.": {
+    "source": {
+      "one": "This currency is used by %lld account. Remove the currency from that account first.",
+      "other": "This currency is used by %lld accounts. Remove the currency from those accounts first."
+    },
+    "status": "machine",
+    "text": {
+      "other": "이 통화는 계좌 %lld개에서 사용 중입니다. 먼저 해당 계좌에서 이 통화를 제거하십시오."
+    }
+  },
+  "This document can't be imported yet.": {
+    "source": "This document can't be imported yet.",
+    "status": "machine",
+    "text": "이 문서는 아직 가져올 수 없습니다."
+  },
+  "This document is too long to import at once: at most 20 pages, or about 150 statement lines.": {
+    "source": "This document is too long to import at once: at most 20 pages, or about 150 statement lines.",
+    "status": "machine",
+    "text": "문서가 너무 길어 한 번에 가져올 수 없습니다. 최대 20페이지 또는 내역 약 150건까지 가능합니다."
+  },
+  "This doesn't look like a receipt or a statement.": {
+    "source": "This doesn't look like a receipt or a statement.",
+    "status": "machine",
+    "text": "영수증이나 거래내역서가 아닌 것 같습니다."
+  },
+  "This file could not be read.": {
+    "source": "This file could not be read.",
+    "status": "machine",
+    "text": "이 파일을 읽을 수 없습니다."
+  },
+  "This file has several accounts. Import each account on its own.": {
+    "source": "This file has several accounts. Import each account on its own.",
+    "status": "machine",
+    "text": "이 파일에는 여러 계좌가 들어 있습니다. 계좌를 하나씩 따로 가져오십시오."
+  },
+  "This image could not be read.": {
+    "source": "This image could not be read.",
+    "status": "machine",
+    "text": "이 이미지를 읽을 수 없습니다."
+  },
+  "This kind of file cannot be imported.": {
+    "source": "This kind of file cannot be imported.",
+    "status": "machine",
+    "text": "이 유형의 파일은 가져올 수 없습니다."
+  },
+  "This payee is used by transactions. Remove it from those transactions first.": {
+    "source": "This payee is used by transactions. Remove it from those transactions first.",
+    "status": "machine",
+    "text": "이 거래처는 거래에서 사용 중입니다. 먼저 해당 거래에서 제거하십시오."
+  },
+  "This project is used by transactions. Remove it from those transactions first.": {
+    "source": "This project is used by transactions. Remove it from those transactions first.",
+    "status": "machine",
+    "text": "이 프로젝트는 거래에서 사용 중입니다. 먼저 해당 거래에서 제거하십시오."
+  },
+  "This statement has too many operations to import at once: %lld. The limit is %lld.": {
+    "source": "This statement has too many operations to import at once: %1$lld. The limit is %2$lld.",
+    "status": "machine",
+    "text": "이 거래내역서는 내역이 %lld건으로 너무 많아 한 번에 가져올 수 없습니다. 최대 %lld건까지 가져올 수 있습니다."
+  },
+  "This will mark the selected transactions as cleared.": {
+    "source": "This will mark the selected transactions as cleared.",
+    "status": "machine",
+    "text": "선택한 거래가 처리됨으로 표시됩니다."
+  },
+  "This will mark the selected transactions as reconciled.": {
+    "source": "This will mark the selected transactions as reconciled.",
+    "status": "machine",
+    "text": "선택한 거래가 대조됨으로 표시됩니다."
+  },
+  "This will permanently delete this scheduled transaction template.": {
+    "source": "This will permanently delete this scheduled transaction template.",
+    "status": "machine",
+    "text": "이 예약 거래 템플릿이 영구적으로 삭제됩니다."
+  },
+  "This will permanently delete this template.": {
+    "source": "This will permanently delete this template.",
+    "status": "machine",
+    "text": "이 템플릿이 영구적으로 삭제됩니다."
+  },
+  "This will repair account balances and system entities.": {
+    "source": "This will repair account balances and system entities.",
+    "status": "machine",
+    "text": "계좌 잔액과 시스템 데이터를 복구합니다."
+  },
+  "To": {
+    "source": "To",
+    "status": "machine",
+    "text": "종료"
+  },
+  "To Account": {
+    "source": "To Account",
+    "status": "machine",
+    "text": "입금 계좌"
+  },
+  "To Currency": {
+    "source": "To Currency",
+    "status": "machine",
+    "text": "변환 후 통화"
+  },
+  "Today": {
+    "source": "Today",
+    "status": "machine",
+    "text": "오늘"
+  },
+  "Tomorrow": {
+    "source": "Tomorrow",
+    "status": "machine",
+    "text": "내일"
+  },
+  "Total": {
+    "source": "Total",
+    "status": "machine",
+    "text": "합계"
+  },
+  "Totals use market rates automatically. Tap + to use your own rates for a pair.": {
+    "source": "Totals use market rates automatically. Tap + to use your own rates for a pair.",
+    "status": "machine",
+    "text": "합계에는 시장 환율이 자동으로 사용됩니다. 통화 쌍에 직접 정한 환율을 사용하려면 +를 탭하십시오."
+  },
+  "Transaction": {
+    "source": "Transaction",
+    "status": "machine",
+    "text": "거래"
+  },
+  "Transaction Form": {
+    "source": "Transaction Form",
+    "status": "machine",
+    "text": "거래 입력 화면"
+  },
+  "Transaction Total": {
+    "source": "Transaction Total",
+    "status": "machine",
+    "text": "거래 합계"
+  },
+  "Transaction Total: %@": {
+    "source": "Transaction Total: %@",
+    "status": "machine",
+    "text": "거래 합계: %@"
+  },
+  "Transaction Total: Set home currency": {
+    "source": "Transaction Total: Set home currency",
+    "status": "machine",
+    "text": "거래 합계: 기준 통화 설정"
+  },
+  "Transaction saved as a reusable template.": {
+    "source": "Transaction saved as a reusable template.",
+    "status": "machine",
+    "text": "거래를 재사용 가능한 템플릿으로 저장했습니다."
+  },
+  "Transactions": {
+    "source": "Transactions",
+    "status": "machine",
+    "text": "거래"
+  },
+  "Transfer": {
+    "source": "Transfer",
+    "status": "machine",
+    "text": "이체"
+  },
+  "Transfer from %@": {
+    "source": "Transfer from %@",
+    "status": "machine",
+    "text": "%@에서 이체"
+  },
+  "Transfer to %@": {
+    "source": "Transfer to %@",
+    "status": "machine",
+    "text": "%@(으)로 이체"
+  },
+  "Try Again": {
+    "source": "Try Again",
+    "status": "machine",
+    "text": "다시 시도"
+  },
+  "Try Another Document": {
+    "source": "Try Another Document",
+    "status": "machine",
+    "text": "다른 문서 시도"
+  },
+  "Try adjusting your filters.": {
+    "source": "Try adjusting your filters.",
+    "status": "machine",
+    "text": "필터를 조정해 보십시오."
+  },
+  "Type": {
+    "source": "Type",
+    "status": "machine",
+    "text": "유형"
+  },
+  "Type cannot be changed while attribute is in use.": {
+    "source": "Type cannot be changed while attribute is in use.",
+    "status": "machine",
+    "text": "속성이 사용 중인 동안에는 유형을 변경할 수 없습니다."
+  },
+  "Unable to save category. Try again.": {
+    "source": "Unable to save category. Try again.",
+    "status": "machine",
+    "text": "카테고리를 저장할 수 없습니다. 다시 시도하십시오."
+  },
+  "Unchecked operations are not saved. Operations that look like transactions you already have start unchecked.": {
+    "source": "Unchecked operations are not saved. Operations that look like transactions you already have start unchecked.",
+    "status": "machine",
+    "text": "선택하지 않은 내역은 저장되지 않습니다. 기존 거래와 비슷해 보이는 내역은 처음부터 선택 해제되어 있습니다."
+  },
+  "Understanding your words…": {
+    "source": "Understanding your words…",
+    "status": "machine",
+    "text": "말씀하신 내용을 이해하는 중…"
+  },
+  "Unknown": {
+    "source": "Unknown",
+    "status": "machine",
+    "text": "알 수 없음"
+  },
+  "Unknown error": {
+    "source": "Unknown error",
+    "status": "machine",
+    "text": "알 수 없는 오류"
+  },
+  "Unreconciled": {
+    "source": "Unreconciled",
+    "status": "machine",
+    "text": "대조 안 됨"
+  },
+  "Unsplit": {
+    "source": "Unsplit",
+    "status": "machine",
+    "text": "미배분"
+  },
+  "Update This Transaction": {
+    "source": "Update This Transaction",
+    "status": "machine",
+    "text": "이 거래 업데이트"
+  },
+  "Uploading…": {
+    "source": "Uploading…",
+    "status": "machine",
+    "text": "업로드 중…"
+  },
+  "Values": {
+    "source": "Values",
+    "status": "machine",
+    "text": "값"
+  },
+  "Waiting for server restore…": {
+    "source": "Waiting for server restore…",
+    "status": "machine",
+    "text": "서버 복원 대기 중…"
+  },
+  "Waiting to be read…": {
+    "source": "Waiting to be read…",
+    "status": "machine",
+    "text": "읽기 대기 중…"
+  },
+  "Week": {
+    "source": "Week",
+    "status": "machine",
+    "text": "주"
+  },
+  "Weekly": {
+    "source": "Weekly",
+    "status": "machine",
+    "text": "매주"
+  },
+  "When off, this account's transactions are left out of totals and reports.": {
+    "source": "When off, this account's transactions are left out of totals and reports.",
+    "status": "machine",
+    "text": "끄면 이 계좌의 거래는 합계와 보고서에서 제외됩니다."
+  },
+  "Working…": {
+    "source": "Working…",
+    "status": "machine",
+    "text": "처리 중…"
+  },
+  "Year": {
+    "source": "Year",
+    "status": "machine",
+    "text": "연"
+  },
+  "Yes": {
+    "source": "Yes",
+    "status": "machine",
+    "text": "예"
+  },
+  "Yesterday": {
+    "source": "Yesterday",
+    "status": "machine",
+    "text": "어제"
+  },
+  "You manage the pairs below: totals use only your rates for them, never market rates. Delete a pair's rates to use market rates again.": {
+    "source": "You manage the pairs below: totals use only your rates for them, never market rates. Delete a pair's rates to use market rates again.",
+    "status": "machine",
+    "text": "아래 통화 쌍은 직접 관리합니다. 합계에는 이 통화 쌍에 대해 입력한 환율만 사용되며 시장 환율은 사용되지 않습니다. 시장 환율을 다시 사용하려면 해당 통화 쌍의 환율을 삭제하십시오."
+  },
+  "You manage this pair's rates: add one on or before that date in Settings → Exchange Rates.": {
+    "source": "You manage this pair's rates: add one on or before that date in Settings → Exchange Rates.",
+    "status": "machine",
+    "text": "이 통화 쌍의 환율은 직접 관리합니다. 설정 → 환율에서 해당 날짜 또는 그 이전의 환율을 추가하십시오."
+  },
+  "You've reached this month's limit for importing documents. Try again next month.": {
+    "source": "You've reached this month's limit for importing documents. Try again next month.",
+    "status": "machine",
+    "text": "이번 달 문서 가져오기 한도에 도달했습니다. 다음 달에 다시 시도하십시오."
+  },
+  "You've reached today's limit for Say It. Try again tomorrow.": {
+    "source": "You've reached today's limit for Say It. Try again tomorrow.",
+    "status": "machine",
+    "text": "오늘 말로 입력 사용 한도에 도달했습니다. 내일 다시 시도하십시오."
+  },
+  "You've reached today's limit for importing documents. Try again tomorrow.": {
+    "source": "You've reached today's limit for importing documents. Try again tomorrow.",
+    "status": "machine",
+    "text": "오늘 문서 가져오기 한도에 도달했습니다. 내일 다시 시도하십시오."
+  },
+  "Your data has been imported successfully.": {
+    "source": "Your data has been imported successfully.",
+    "status": "machine",
+    "text": "데이터를 가져왔습니다."
+  },
+  "[Custom: %@]": {
+    "source": "[Custom: %@]",
+    "status": "machine",
+    "text": "[사용자 지정: %@]"
+  },
+  "category.alcohol": {
+    "source": "Alcohol & Tobacco",
+    "status": "machine",
+    "text": "주류 및 담배"
+  },
+  "category.alcohol.alcohol": {
+    "source": "Alcohol",
+    "status": "machine",
+    "text": "주류"
+  },
+  "category.alcohol.tobacco": {
+    "source": "Tobacco",
+    "status": "machine",
+    "text": "담배"
+  },
+  "category.education": {
+    "source": "Education",
+    "status": "machine",
+    "text": "교육"
+  },
+  "category.education.supplies": {
+    "source": "Books & Supplies",
+    "status": "machine",
+    "text": "도서 및 학용품"
+  },
+  "category.education.tuition": {
+    "source": "Tuition & Courses",
+    "status": "machine",
+    "text": "학비 및 수강료"
+  },
+  "category.entertainment": {
+    "source": "Entertainment",
+    "status": "machine",
+    "text": "여가"
+  },
+  "category.entertainment.events": {
+    "source": "Events & Tickets",
+    "status": "machine",
+    "text": "공연 및 티켓"
+  },
+  "category.entertainment.hobbies": {
+    "source": "Hobbies",
+    "status": "machine",
+    "text": "취미"
+  },
+  "category.entertainment.subscriptions": {
+    "source": "Subscriptions",
+    "status": "machine",
+    "text": "구독"
+  },
+  "category.family": {
+    "source": "Family & Pets",
+    "status": "machine",
+    "text": "가족 및 반려동물"
+  },
+  "category.family.childcare": {
+    "source": "Childcare",
+    "status": "machine",
+    "text": "보육"
+  },
+  "category.family.kids": {
+    "source": "Kids' Activities",
+    "status": "machine",
+    "text": "자녀 활동"
+  },
+  "category.family.pets": {
+    "source": "Pets",
+    "status": "machine",
+    "text": "반려동물"
+  },
+  "category.finance": {
+    "source": "Finance",
+    "status": "machine",
+    "text": "금융"
+  },
+  "category.finance.fees": {
+    "source": "Bank Fees & Interest",
+    "status": "machine",
+    "text": "은행 수수료 및 이자"
+  },
+  "category.finance.fines": {
+    "source": "Fines",
+    "status": "machine",
+    "text": "벌금"
+  },
+  "category.finance.insurance": {
+    "source": "Insurance",
+    "status": "machine",
+    "text": "보험"
+  },
+  "category.finance.taxes": {
+    "source": "Taxes",
+    "status": "machine",
+    "text": "세금"
+  },
+  "category.food": {
+    "source": "Food",
+    "status": "machine",
+    "text": "식비"
+  },
+  "category.food.groceries": {
+    "source": "Groceries",
+    "status": "machine",
+    "text": "장보기"
+  },
+  "category.food.restaurants": {
+    "source": "Restaurants & Cafés",
+    "status": "machine",
+    "text": "식당 및 카페"
+  },
+  "category.food.takeaway": {
+    "source": "Takeaway & Delivery",
+    "status": "machine",
+    "text": "포장 및 배달"
+  },
+  "category.gifts": {
+    "source": "Gifts & Donations",
+    "status": "machine",
+    "text": "선물 및 기부"
+  },
+  "category.gifts.charity": {
+    "source": "Charity",
+    "status": "machine",
+    "text": "기부"
+  },
+  "category.gifts.gifts": {
+    "source": "Gifts",
+    "status": "machine",
+    "text": "선물"
+  },
+  "category.health": {
+    "source": "Health & Personal Care",
+    "status": "machine",
+    "text": "건강 및 개인 관리"
+  },
+  "category.health.beauty": {
+    "source": "Hair & Beauty",
+    "status": "machine",
+    "text": "헤어 및 뷰티"
+  },
+  "category.health.fitness": {
+    "source": "Sport & Fitness",
+    "status": "machine",
+    "text": "스포츠 및 피트니스"
+  },
+  "category.health.medical": {
+    "source": "Medical",
+    "status": "machine",
+    "text": "의료"
+  },
+  "category.health.pharmacy": {
+    "source": "Pharmacy",
+    "status": "machine",
+    "text": "약국"
+  },
+  "category.housing": {
+    "source": "Housing",
+    "status": "machine",
+    "text": "주거"
+  },
+  "category.housing.household": {
+    "source": "Repairs & Household",
+    "status": "machine",
+    "text": "수리 및 생활용품"
+  },
+  "category.housing.internet": {
+    "source": "Internet & Phone",
+    "status": "machine",
+    "text": "인터넷 및 통신"
+  },
+  "category.housing.mortgage": {
+    "source": "Mortgage",
+    "status": "machine",
+    "text": "주택담보대출"
+  },
+  "category.housing.rent": {
+    "source": "Rent",
+    "status": "machine",
+    "text": "월세"
+  },
+  "category.housing.utilities": {
+    "source": "Utilities",
+    "status": "machine",
+    "text": "공과금"
+  },
+  "category.income": {
+    "source": "Income",
+    "status": "machine",
+    "text": "수입"
+  },
+  "category.income.bonus": {
+    "source": "Bonus",
+    "status": "machine",
+    "text": "보너스"
+  },
+  "category.income.freelance": {
+    "source": "Freelance & Business",
+    "status": "machine",
+    "text": "프리랜서 및 사업"
+  },
+  "category.income.gifts": {
+    "source": "Gifts Received",
+    "status": "machine",
+    "text": "받은 선물"
+  },
+  "category.income.investments": {
+    "source": "Interest & Dividends",
+    "status": "machine",
+    "text": "이자 및 배당"
+  },
+  "category.income.refunds": {
+    "source": "Refunds",
+    "status": "machine",
+    "text": "환불"
+  },
+  "category.income.rental": {
+    "source": "Rental Income",
+    "status": "machine",
+    "text": "임대 수입"
+  },
+  "category.income.salary": {
+    "source": "Salary",
+    "status": "machine",
+    "text": "급여"
+  },
+  "category.shopping": {
+    "source": "Shopping",
+    "status": "machine",
+    "text": "쇼핑"
+  },
+  "category.shopping.clothing": {
+    "source": "Clothing & Shoes",
+    "status": "machine",
+    "text": "의류 및 신발"
+  },
+  "category.shopping.electronics": {
+    "source": "Electronics",
+    "status": "machine",
+    "text": "전자제품"
+  },
+  "category.transport": {
+    "source": "Transport",
+    "status": "machine",
+    "text": "교통"
+  },
+  "category.transport.car": {
+    "source": "Car Service & Repairs",
+    "status": "machine",
+    "text": "차량 정비 및 수리"
+  },
+  "category.transport.fuel": {
+    "source": "Fuel",
+    "status": "machine",
+    "text": "주유 및 충전"
+  },
+  "category.transport.parking": {
+    "source": "Parking & Tolls",
+    "status": "machine",
+    "text": "주차 및 통행료"
+  },
+  "category.transport.public": {
+    "source": "Public Transport & Taxi",
+    "status": "machine",
+    "text": "대중교통 및 택시"
+  },
+  "category.travel": {
+    "source": "Travel",
+    "status": "machine",
+    "text": "여행"
+  },
+  "category.travel.bookings": {
+    "source": "Tickets & Bookings",
+    "status": "machine",
+    "text": "항공·열차 및 숙소"
+  },
+  "category.travel.holiday": {
+    "source": "Holiday Spending",
+    "status": "machine",
+    "text": "휴가 경비"
+  },
+  "day": {
+    "source": "day",
+    "status": "machine",
+    "text": "날"
+  },
+  "first": {
+    "source": "first",
+    "status": "machine",
+    "text": "첫 번째"
+  },
+  "fourth": {
+    "source": "fourth",
+    "status": "machine",
+    "text": "네 번째"
+  },
+  "home currency": {
+    "source": "home currency",
+    "status": "machine",
+    "text": "기준 통화"
+  },
+  "last": {
+    "source": "last",
+    "status": "machine",
+    "text": "마지막"
+  },
+  "never": {
+    "source": "never",
+    "status": "machine",
+    "text": "없음"
+  },
+  "on the first Friday": {
+    "source": "on the first Friday",
+    "status": "machine",
+    "text": "첫 번째 금요일"
+  },
+  "on the first Monday": {
+    "source": "on the first Monday",
+    "status": "machine",
+    "text": "첫 번째 월요일"
+  },
+  "on the first Saturday": {
+    "source": "on the first Saturday",
+    "status": "machine",
+    "text": "첫 번째 토요일"
+  },
+  "on the first Sunday": {
+    "source": "on the first Sunday",
+    "status": "machine",
+    "text": "첫 번째 일요일"
+  },
+  "on the first Thursday": {
+    "source": "on the first Thursday",
+    "status": "machine",
+    "text": "첫 번째 목요일"
+  },
+  "on the first Tuesday": {
+    "source": "on the first Tuesday",
+    "status": "machine",
+    "text": "첫 번째 화요일"
+  },
+  "on the first Wednesday": {
+    "source": "on the first Wednesday",
+    "status": "machine",
+    "text": "첫 번째 수요일"
+  },
+  "on the first day": {
+    "source": "on the first day",
+    "status": "machine",
+    "text": "첫 번째 날"
+  },
+  "on the first weekday": {
+    "source": "on the first weekday",
+    "status": "machine",
+    "text": "첫 번째 평일"
+  },
+  "on the first weekend day": {
+    "source": "on the first weekend day",
+    "status": "machine",
+    "text": "첫 번째 토요일 또는 일요일"
+  },
+  "on the fourth Friday": {
+    "source": "on the fourth Friday",
+    "status": "machine",
+    "text": "네 번째 금요일"
+  },
+  "on the fourth Monday": {
+    "source": "on the fourth Monday",
+    "status": "machine",
+    "text": "네 번째 월요일"
+  },
+  "on the fourth Saturday": {
+    "source": "on the fourth Saturday",
+    "status": "machine",
+    "text": "네 번째 토요일"
+  },
+  "on the fourth Sunday": {
+    "source": "on the fourth Sunday",
+    "status": "machine",
+    "text": "네 번째 일요일"
+  },
+  "on the fourth Thursday": {
+    "source": "on the fourth Thursday",
+    "status": "machine",
+    "text": "네 번째 목요일"
+  },
+  "on the fourth Tuesday": {
+    "source": "on the fourth Tuesday",
+    "status": "machine",
+    "text": "네 번째 화요일"
+  },
+  "on the fourth Wednesday": {
+    "source": "on the fourth Wednesday",
+    "status": "machine",
+    "text": "네 번째 수요일"
+  },
+  "on the fourth day": {
+    "source": "on the fourth day",
+    "status": "machine",
+    "text": "네 번째 날"
+  },
+  "on the fourth weekday": {
+    "source": "on the fourth weekday",
+    "status": "machine",
+    "text": "네 번째 평일"
+  },
+  "on the fourth weekend day": {
+    "source": "on the fourth weekend day",
+    "status": "machine",
+    "text": "네 번째 토요일 또는 일요일"
+  },
+  "on the last Friday": {
+    "source": "on the last Friday",
+    "status": "machine",
+    "text": "마지막 금요일"
+  },
+  "on the last Monday": {
+    "source": "on the last Monday",
+    "status": "machine",
+    "text": "마지막 월요일"
+  },
+  "on the last Saturday": {
+    "source": "on the last Saturday",
+    "status": "machine",
+    "text": "마지막 토요일"
+  },
+  "on the last Sunday": {
+    "source": "on the last Sunday",
+    "status": "machine",
+    "text": "마지막 일요일"
+  },
+  "on the last Thursday": {
+    "source": "on the last Thursday",
+    "status": "machine",
+    "text": "마지막 목요일"
+  },
+  "on the last Tuesday": {
+    "source": "on the last Tuesday",
+    "status": "machine",
+    "text": "마지막 화요일"
+  },
+  "on the last Wednesday": {
+    "source": "on the last Wednesday",
+    "status": "machine",
+    "text": "마지막 수요일"
+  },
+  "on the last day": {
+    "source": "on the last day",
+    "status": "machine",
+    "text": "마지막 날"
+  },
+  "on the last weekday": {
+    "source": "on the last weekday",
+    "status": "machine",
+    "text": "마지막 평일"
+  },
+  "on the last weekend day": {
+    "source": "on the last weekend day",
+    "status": "machine",
+    "text": "마지막 토요일 또는 일요일"
+  },
+  "on the second Friday": {
+    "source": "on the second Friday",
+    "status": "machine",
+    "text": "두 번째 금요일"
+  },
+  "on the second Monday": {
+    "source": "on the second Monday",
+    "status": "machine",
+    "text": "두 번째 월요일"
+  },
+  "on the second Saturday": {
+    "source": "on the second Saturday",
+    "status": "machine",
+    "text": "두 번째 토요일"
+  },
+  "on the second Sunday": {
+    "source": "on the second Sunday",
+    "status": "machine",
+    "text": "두 번째 일요일"
+  },
+  "on the second Thursday": {
+    "source": "on the second Thursday",
+    "status": "machine",
+    "text": "두 번째 목요일"
+  },
+  "on the second Tuesday": {
+    "source": "on the second Tuesday",
+    "status": "machine",
+    "text": "두 번째 화요일"
+  },
+  "on the second Wednesday": {
+    "source": "on the second Wednesday",
+    "status": "machine",
+    "text": "두 번째 수요일"
+  },
+  "on the second day": {
+    "source": "on the second day",
+    "status": "machine",
+    "text": "두 번째 날"
+  },
+  "on the second weekday": {
+    "source": "on the second weekday",
+    "status": "machine",
+    "text": "두 번째 평일"
+  },
+  "on the second weekend day": {
+    "source": "on the second weekend day",
+    "status": "machine",
+    "text": "두 번째 토요일 또는 일요일"
+  },
+  "on the third Friday": {
+    "source": "on the third Friday",
+    "status": "machine",
+    "text": "세 번째 금요일"
+  },
+  "on the third Monday": {
+    "source": "on the third Monday",
+    "status": "machine",
+    "text": "세 번째 월요일"
+  },
+  "on the third Saturday": {
+    "source": "on the third Saturday",
+    "status": "machine",
+    "text": "세 번째 토요일"
+  },
+  "on the third Sunday": {
+    "source": "on the third Sunday",
+    "status": "machine",
+    "text": "세 번째 일요일"
+  },
+  "on the third Thursday": {
+    "source": "on the third Thursday",
+    "status": "machine",
+    "text": "세 번째 목요일"
+  },
+  "on the third Tuesday": {
+    "source": "on the third Tuesday",
+    "status": "machine",
+    "text": "세 번째 화요일"
+  },
+  "on the third Wednesday": {
+    "source": "on the third Wednesday",
+    "status": "machine",
+    "text": "세 번째 수요일"
+  },
+  "on the third day": {
+    "source": "on the third day",
+    "status": "machine",
+    "text": "세 번째 날"
+  },
+  "on the third weekday": {
+    "source": "on the third weekday",
+    "status": "machine",
+    "text": "세 번째 평일"
+  },
+  "on the third weekend day": {
+    "source": "on the third weekend day",
+    "status": "machine",
+    "text": "세 번째 토요일 또는 일요일"
+  },
+  "recurrence.monthlyOnDay": {
+    "source": "%1$@ %2$@",
+    "status": "machine",
+    "text": "%1$@ %2$@"
+  },
+  "second": {
+    "source": "second",
+    "status": "machine",
+    "text": "두 번째"
+  },
+  "third": {
+    "source": "third",
+    "status": "machine",
+    "text": "세 번째"
+  },
+  "unknown date": {
+    "source": "unknown date",
+    "status": "machine",
+    "text": "날짜 알 수 없음"
+  },
+  "via %@": {
+    "source": "via %@",
+    "status": "machine",
+    "text": "%@ 경유"
+  },
+  "weekday": {
+    "source": "weekday",
+    "status": "machine",
+    "text": "평일"
+  },
+  "weekend day": {
+    "source": "weekend day",
+    "status": "machine",
+    "text": "토요일 또는 일요일"
+  }
+}
