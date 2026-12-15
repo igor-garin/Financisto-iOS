@@ -1,6 +1,6 @@
 # Financisto for iPhone and iPad
 
-<img src="images/hero.png" width="100%" alt="Four Financisto screens slide out of a brown leather wallet: accounts, transactions, budgets and a report by category. The wallet reads: Every account, every currency, in one place.">
+<img src="images/hero.png" width="100%" alt="Every account, every currency, in one place. Two iPhones rise from a dark leather cardholder in warm light, showing the Accounts screen with net worth and the Budgets screen.">
 
 Financisto shows you what you have, where it goes, and how much is left to spend. Write down a coffee in seconds, snap a receipt, or say what you bought. You can even [ask Claude, ChatGPT or Gemini](#connect-claude-chatgpt-or-gemini-with-the-mcp-connector) about your spending. A little attention each day makes it easier to spend with care and save for what matters to you.
 
