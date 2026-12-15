@@ -2,7 +2,7 @@
 
 <img src="images/hero.png" width="100%" alt="Four Financisto screens slide out of a brown leather wallet: accounts, transactions, budgets and a report by category. The wallet reads: Every account, every currency, in one place.">
 
-Financisto shows you what you have, where it goes, and how much is left to spend. Write down a coffee in seconds, snap a receipt, or say what you bought. A little attention each day makes it easier to spend with care and save for what matters to you.
+Financisto shows you what you have, where it goes, and how much is left to spend. Write down a coffee in seconds, snap a receipt, or say what you bought. You can even [ask Claude, ChatGPT or Gemini](#connect-claude-chatgpt-or-gemini-with-the-mcp-connector) about your spending. A little attention each day makes it easier to spend with care and save for what matters to you.
 
 It is a rework of [**Financisto for Android**](https://github.com/dsolonenko/financisto), the open-source finance app by Denis Solonenko, and it opens your Android backups.
 
@@ -24,17 +24,44 @@ It reads bank statements too, as a PDF, a photo, or a CSV or QIF file. You check
 
 Say it in your own words while you are still at the counter. Financisto fills in the transaction, and you check it and save.
 
-## Ask your AI assistant about your money
+## Connect Claude, ChatGPT or Gemini with the MCP connector
 
-Connect Financisto to Claude, ChatGPT, Gemini, Claude Code or another assistant that supports MCP, the common way to link AI apps with other services. Then ask:
+Financisto has its own MCP connector, so the AI assistant you already use can work with your accounts, transactions, budgets and reports. MCP is the common way to link AI apps with other services. You don't need to export files or copy numbers into a chat.
+
+Ask about your spending:
 
 > "How much did I spend on eating out this month, compared with last month?"
 
 > "Am I on track with my grocery budget?"
 
+Or have the assistant do the typing:
+
 > "Add yesterday's taxi, 18 euros, from my euro account."
 
-You decide whether an assistant can only read your records or also change them.
+> "Here is a spreadsheet of my old expenses. Add them to Financisto."
+
+### How to connect
+
+1. In your assistant's settings, add a custom connector (some apps call it an MCP server) with this address:
+
+   ```
+   https://mcp.financisto.app/mcp
+   ```
+
+2. Sign in with the Apple or Google account you use in Financisto.
+3. Choose what the assistant may do, then ask your first question.
+
+In Claude Code, run this command, then type `/mcp` to sign in:
+
+```
+claude mcp add --transport http financisto https://mcp.financisto.app/mcp
+```
+
+It works with Claude, Claude Code, ChatGPT and the Gemini app for Mac. Other assistants that support MCP may work too.
+
+### You stay in control
+
+An assistant can only read your records unless you also allow it to add, edit, import and delete them. What it reads is shared with the company behind that assistant, so connect only the ones you trust.
 
 ## On all your devices, with nothing to set up
 
