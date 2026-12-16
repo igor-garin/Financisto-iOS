@@ -1,0 +1,5653 @@
+{
+  "%@ (Active)": {
+    "comment": "VoiceOver label of the filter button while a filter is on. %@ is the button's name, such as Filter",
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "Filter"
+    ],
+    "text": "%@ (Active)"
+  },
+  "%@ and %lld more": {
+    "comment": "A filter or budget row naming its selection: the first chosen name, and how many others are chosen",
+    "placeholders": [
+      "%1$@",
+      "%2$lld"
+    ],
+    "screens": [
+      "Pickers"
+    ],
+    "text": {
+      "one": "%1$@ and %2$lld more",
+      "other": "%1$@ and %2$lld more"
+    }
+  },
+  "%@ for %lld times": {
+    "comment": "Recurrence: 'Every day' for '3' times: the schedule ends after this many occurrences in total, not per day",
+    "placeholders": [
+      "%1$@",
+      "%2$lld"
+    ],
+    "screens": [
+      "AppCore"
+    ],
+    "text": {
+      "one": "%1$@ for %2$lld time",
+      "other": "%1$@ for %2$lld times"
+    }
+  },
+  "%@ is in another currency.": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "Import"
+    ],
+    "text": "%@ is in another currency."
+  },
+  "%@ is not one of your accounts.": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "Import"
+    ],
+    "text": "%@ is not one of your accounts."
+  },
+  "%@ on %@": {
+    "comment": "Recurrence: 'Every week' on 'Mon, Wed'. %2$@ is a comma-separated list of short weekday names from the system, even for one day",
+    "placeholders": [
+      "%1$@",
+      "%2$@"
+    ],
+    "screens": [
+      "AppCore"
+    ],
+    "text": "%1$@ on %2$@"
+  },
+  "%@ on day %lld": {
+    "comment": "Recurrence: 'Every month' on day '15' of the month",
+    "placeholders": [
+      "%1$@",
+      "%2$lld"
+    ],
+    "screens": [
+      "AppCore"
+    ],
+    "text": "%1$@ on day %2$lld"
+  },
+  "%@ until %@": {
+    "comment": "Recurrence: 'Every day' until a date",
+    "placeholders": [
+      "%1$@",
+      "%2$@"
+    ],
+    "screens": [
+      "AppCore"
+    ],
+    "text": "%1$@ until %2$@"
+  },
+  "%@. The backup file may be corrupted or from an incompatible version.": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "Settings"
+    ],
+    "text": "%@. The backup file may be corrupted or from an incompatible version."
+  },
+  "%lld items": {
+    "placeholders": [
+      "%lld"
+    ],
+    "screens": [
+      "Import"
+    ],
+    "text": {
+      "one": "%lld item",
+      "other": "%lld items"
+    }
+  },
+  "%lld of %lld Selected": {
+    "placeholders": [
+      "%1$lld",
+      "%2$lld"
+    ],
+    "screens": [
+      "Import"
+    ],
+    "text": "%1$lld of %2$lld Selected"
+  },
+  "%lld of %lld entities": {
+    "placeholders": [
+      "%1$lld",
+      "%2$lld"
+    ],
+    "screens": [
+      "AppDB"
+    ],
+    "text": "%1$lld of %2$lld entities"
+  },
+  "%lld selected": {
+    "placeholders": [
+      "%lld"
+    ],
+    "screens": [
+      "Blotter"
+    ],
+    "text": {
+      "one": "%lld selected",
+      "other": "%lld selected"
+    }
+  },
+  "A photo could not be read.": {
+    "screens": [
+      "Import"
+    ],
+    "text": "A photo could not be read."
+  },
+  "A queued change names a table that does not sync: %@.": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "AppSync"
+    ],
+    "text": "A queued change names a table that does not sync: %@."
+  },
+  "A receipt or a statement from Files: PDF, CSV, QIF, JPEG, PNG or HEIC.": {
+    "screens": [
+      "Import"
+    ],
+    "text": "A receipt or a statement from Files: PDF, CSV, QIF, JPEG, PNG or HEIC."
+  },
+  "A statement can't be imported from several photos. Import it as one PDF or one screenshot.": {
+    "comment": "Smart Import: several photos were uploaded and one is a bank statement",
+    "screens": [
+      "AppImport"
+    ],
+    "text": "A statement can't be imported from several photos. Import it as one PDF or one screenshot."
+  },
+  "A subcategory has its parent's type.": {
+    "screens": [
+      "CategoryList"
+    ],
+    "text": "A subcategory has its parent's type."
+  },
+  "A transaction with the same amount is already entered. Updating it gives it this receipt's account, payee, date and categories; its amount stays.": {
+    "screens": [
+      "Import"
+    ],
+    "text": "A transaction with the same amount is already entered. Updating it gives it this receipt's account, payee, date and categories; its amount stays."
+  },
+  "A transfer needs another account.": {
+    "screens": [
+      "Import"
+    ],
+    "text": "A transfer needs another account."
+  },
+  "ALL %@ ACCOUNTS": {
+    "comment": "Totals row: all accounts in one currency. %@ is the currency's name in capitals, such as EURO",
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "AccountList"
+    ],
+    "text": "ALL %@ ACCOUNTS"
+  },
+  "ALL %@ TRANSACTIONS": {
+    "comment": "Totals row: all listed transactions in one currency. %@ is the currency's name in capitals, such as EURO",
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "AccountList"
+    ],
+    "text": "ALL %@ TRANSACTIONS"
+  },
+  "Account": {
+    "comment": "A money account (bank, cash, card), not a user login.",
+    "screens": [
+      "BudgetList",
+      "Filter",
+      "Form",
+      "Import",
+      "TemplateList"
+    ],
+    "text": "Account"
+  },
+  "Account Currency": {
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "Account Currency"
+  },
+  "Account Name": {
+    "screens": [
+      "AccountEdit"
+    ],
+    "text": "Account Name"
+  },
+  "Account Type": {
+    "screens": [
+      "AccountEdit"
+    ],
+    "text": "Account Type"
+  },
+  "Account name is required": {
+    "screens": [
+      "AccountEdit"
+    ],
+    "text": "Account name is required"
+  },
+  "Account type: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "AccountList"
+    ],
+    "text": "Account type: %@"
+  },
+  "Accounts": {
+    "screens": [
+      "AccountList",
+      "App"
+    ],
+    "text": "Accounts"
+  },
+  "Activate": {
+    "screens": [
+      "AttributeList",
+      "CategoryList",
+      "PayeeList",
+      "ProjectList"
+    ],
+    "text": "Activate"
+  },
+  "Active": {
+    "comment": "This item is active (adjective), not hidden from lists.",
+    "screens": [
+      "CategoryList"
+    ],
+    "text": "Active"
+  },
+  "Add Account": {
+    "screens": [
+      "AccountList"
+    ],
+    "text": "Add Account"
+  },
+  "Add Attribute": {
+    "screens": [
+      "AttributeList"
+    ],
+    "text": "Add Attribute"
+  },
+  "Add Budget": {
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "Add Budget"
+  },
+  "Add Category": {
+    "screens": [
+      "CategoryList"
+    ],
+    "text": "Add Category"
+  },
+  "Add Currency": {
+    "screens": [
+      "AccountList",
+      "CurrencyList"
+    ],
+    "text": "Add Currency"
+  },
+  "Add Exchange Rate": {
+    "screens": [
+      "ExchangeRateList"
+    ],
+    "text": "Add Exchange Rate"
+  },
+  "Add Location": {
+    "screens": [
+      "LocationList"
+    ],
+    "text": "Add Location"
+  },
+  "Add Payee": {
+    "screens": [
+      "PayeeList"
+    ],
+    "text": "Add Payee"
+  },
+  "Add Project": {
+    "screens": [
+      "ProjectList"
+    ],
+    "text": "Add Project"
+  },
+  "Add Split": {
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "Add Split"
+  },
+  "Add Subcategory": {
+    "screens": [
+      "CategoryList"
+    ],
+    "text": "Add Subcategory"
+  },
+  "Add Template": {
+    "screens": [
+      "ScheduledList",
+      "TemplateList"
+    ],
+    "text": "Add Template"
+  },
+  "Add Transaction": {
+    "screens": [
+      "Blotter"
+    ],
+    "text": "Add Transaction"
+  },
+  "Add as New": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Add as New"
+  },
+  "Add value": {
+    "screens": [
+      "AttributeList"
+    ],
+    "text": "Add value"
+  },
+  "Add…": {
+    "comment": "Account form: last item of the currency list, adds a currency",
+    "screens": [
+      "AccountEdit"
+    ],
+    "text": "Add…"
+  },
+  "Adjust": {
+    "comment": "Splits menu: ways to make the splits add up to the transaction amount",
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "Adjust"
+  },
+  "Adjust Amount": {
+    "comment": "Splits: set the transaction amount to the sum of the splits",
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "Adjust Amount"
+  },
+  "Adjust Evenly": {
+    "comment": "Splits: spread the unassigned remainder evenly across the splits",
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "Adjust Evenly"
+  },
+  "Adjust Last": {
+    "comment": "Splits: add the unassigned remainder to the last split",
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "Adjust Last"
+  },
+  "After %lld times": {
+    "placeholders": [
+      "%lld"
+    ],
+    "screens": [
+      "Pickers"
+    ],
+    "text": {
+      "one": "After %lld time",
+      "other": "After %lld times"
+    }
+  },
+  "After N Times": {
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "After N Times"
+  },
+  "After N times": {
+    "screens": [
+      "Pickers"
+    ],
+    "text": "After N times"
+  },
+  "All Categories": {
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "All Categories"
+  },
+  "All Entries": {
+    "comment": "Every period of a recurring budget, as opposed to only this one",
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "All Entries"
+  },
+  "All Projects": {
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "All Projects"
+  },
+  "Allow": {
+    "comment": "First-run question: share usage data",
+    "screens": [
+      "Telemetry"
+    ],
+    "text": "Allow"
+  },
+  "Already Entered?": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Already Entered?"
+  },
+  "Already entered: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "Import"
+    ],
+    "text": "Already entered: %@"
+  },
+  "Amount": {
+    "screens": [
+      "Import",
+      "Reports"
+    ],
+    "text": "Amount"
+  },
+  "An account needs a currency. Add one first.": {
+    "comment": "Empty Accounts tab when no currency exists yet",
+    "screens": [
+      "AccountList"
+    ],
+    "text": "An account needs a currency. Add one first."
+  },
+  "Apply": {
+    "screens": [
+      "Filter"
+    ],
+    "text": "Apply"
+  },
+  "Archive": {
+    "screens": [
+      "AccountList"
+    ],
+    "text": "Archive"
+  },
+  "Asset": {
+    "screens": [
+      "Models"
+    ],
+    "text": "Asset"
+  },
+  "Assets": {
+    "screens": [
+      "AccountList"
+    ],
+    "text": "Assets"
+  },
+  "Attribute Name": {
+    "screens": [
+      "AttributeList"
+    ],
+    "text": "Attribute Name"
+  },
+  "Attribute name is required": {
+    "screens": [
+      "AttributeList"
+    ],
+    "text": "Attribute name is required"
+  },
+  "Attributes": {
+    "screens": [
+      "AttributeList",
+      "CategoryList",
+      "Settings"
+    ],
+    "text": "Attributes"
+  },
+  "Available credit: %lld%%": {
+    "placeholders": [
+      "%lld"
+    ],
+    "screens": [
+      "AccountList"
+    ],
+    "text": "Available credit: %lld%%"
+  },
+  "Backup": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Backup"
+  },
+  "Bank": {
+    "screens": [
+      "AccountEdit",
+      "Models"
+    ],
+    "text": "Bank"
+  },
+  "Both": {
+    "comment": "Report mode: both income and expenses.",
+    "screens": [
+      "Reports"
+    ],
+    "text": "Both"
+  },
+  "Both accounts are required": {
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "Both accounts are required"
+  },
+  "Breakdown": {
+    "comment": "Title of the sheet that shows the totals for each currency",
+    "screens": [
+      "AccountList"
+    ],
+    "text": "Breakdown"
+  },
+  "Budget By": {
+    "comment": "Whether a budget is tracked by account or by currency.",
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "Budget By"
+  },
+  "Budget Title": {
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "Budget Title"
+  },
+  "Budget not found": {
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "Budget not found"
+  },
+  "Budget progress: %lld%%": {
+    "comment": "Accessibility label of a budget's bar: what is left of an expense budget, or saved toward a saving one",
+    "placeholders": [
+      "%lld"
+    ],
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "Budget progress: %lld%%"
+  },
+  "BudgetFilter.all": {
+    "comment": "Budget list filter: budgets of every period",
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "All"
+  },
+  "Budgets": {
+    "screens": [
+      "App",
+      "BudgetList"
+    ],
+    "text": "Budgets"
+  },
+  "By Category": {
+    "screens": [
+      "Models"
+    ],
+    "text": "By Category"
+  },
+  "By Location": {
+    "screens": [
+      "Models"
+    ],
+    "text": "By Location"
+  },
+  "By Payee": {
+    "screens": [
+      "Models"
+    ],
+    "text": "By Payee"
+  },
+  "By Period": {
+    "screens": [
+      "Models"
+    ],
+    "text": "By Period"
+  },
+  "By Project": {
+    "screens": [
+      "Models"
+    ],
+    "text": "By Project"
+  },
+  "CSV Export": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "CSV Export"
+  },
+  "CSV file": {
+    "screens": [
+      "Import"
+    ],
+    "text": "CSV file"
+  },
+  "Camera": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Camera"
+  },
+  "Cancel": {
+    "screens": [
+      "AccountEdit",
+      "AppKit",
+      "AttributeList",
+      "BudgetList",
+      "CategoryList",
+      "CurrencyList",
+      "ExchangeRateList",
+      "Import",
+      "LocationList",
+      "PayeeList",
+      "Pickers",
+      "ProjectList",
+      "Settings",
+      "TemplateList",
+      "TransactionEdit"
+    ],
+    "text": "Cancel"
+  },
+  "Cannot Delete": {
+    "screens": [
+      "AttributeList",
+      "CategoryList",
+      "CurrencyList",
+      "PayeeList",
+      "ProjectList"
+    ],
+    "text": "Cannot Delete"
+  },
+  "Cannot Use This File": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Cannot Use This File"
+  },
+  "Cannot be imported.": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Cannot be imported."
+  },
+  "Cannot transfer to the same account": {
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "Cannot transfer to the same account"
+  },
+  "Card Network": {
+    "comment": "Card account: the card's brand, such as Visa or Mastercard",
+    "screens": [
+      "AccountEdit"
+    ],
+    "text": "Card Network"
+  },
+  "CardIssuer.default": {
+    "comment": "Card network picker: no particular card brand chosen",
+    "screens": [
+      "Models"
+    ],
+    "text": "None"
+  },
+  "Cash": {
+    "screens": [
+      "Models"
+    ],
+    "text": "Cash"
+  },
+  "Categories": {
+    "screens": [
+      "BudgetList",
+      "CategoryList",
+      "Settings"
+    ],
+    "text": "Categories"
+  },
+  "Category": {
+    "comment": "A transaction category.",
+    "screens": [
+      "Filter",
+      "Form",
+      "Import",
+      "TransactionEdit"
+    ],
+    "text": "Category"
+  },
+  "Category Name": {
+    "screens": [
+      "CategoryList"
+    ],
+    "text": "Category Name"
+  },
+  "Category name is required": {
+    "screens": [
+      "CategoryList"
+    ],
+    "text": "Category name is required"
+  },
+  "Change Category of All %lld": {
+    "placeholders": [
+      "%lld"
+    ],
+    "screens": [
+      "Import"
+    ],
+    "text": {
+      "one": "Change Category of All %lld",
+      "other": "Change Category of All %lld"
+    }
+  },
+  "Changes on this device have waited more than two weeks to sync. Last synced: %@.": {
+    "comment": "Sync alert: changes waiting over 14 days; the argument is a date and time, or 'never'",
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "Sync"
+    ],
+    "text": "Changes on this device have waited more than two weeks to sync. Last synced: %@."
+  },
+  "Checkbox": {
+    "screens": [
+      "AttributeList",
+      "CategoryList"
+    ],
+    "text": "Checkbox"
+  },
+  "Choose Document": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Choose Document"
+  },
+  "Choose File": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Choose File"
+  },
+  "Choose a Document": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Choose a Document"
+  },
+  "Choose a File": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Choose a File"
+  },
+  "Choose a document to import.": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Choose a document to import."
+  },
+  "Choose the account this statement belongs to.": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Choose the account this statement belongs to."
+  },
+  "Choose…": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Choose…"
+  },
+  "Cleaning database...": {
+    "screens": [
+      "AppDB"
+    ],
+    "text": "Cleaning database..."
+  },
+  "Clear": {
+    "comment": "Action: mark the selected transactions as cleared.",
+    "screens": [
+      "Blotter"
+    ],
+    "text": "Clear"
+  },
+  "Clear %lld transactions?": {
+    "placeholders": [
+      "%lld"
+    ],
+    "screens": [
+      "Blotter"
+    ],
+    "text": {
+      "one": "Clear %lld transaction?",
+      "other": "Clear %lld transactions?"
+    }
+  },
+  "Clear failed: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "Blotter"
+    ],
+    "text": "Clear failed: %@"
+  },
+  "Cleared": {
+    "comment": "Transaction status: the bank has processed it.",
+    "screens": [
+      "Models"
+    ],
+    "text": "Cleared"
+  },
+  "Clearing %lld transactions…": {
+    "placeholders": [
+      "%lld"
+    ],
+    "screens": [
+      "Blotter"
+    ],
+    "text": {
+      "one": "Clearing %lld transaction…",
+      "other": "Clearing %lld transactions…"
+    }
+  },
+  "Close": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Close"
+  },
+  "Closing Day": {
+    "comment": "Credit card account: the day of the month the statement closes",
+    "screens": [
+      "AccountEdit"
+    ],
+    "text": "Closing Day"
+  },
+  "Closing day must be between 1 and 31": {
+    "screens": [
+      "AccountEdit"
+    ],
+    "text": "Closing day must be between 1 and 31"
+  },
+  "Collapse": {
+    "comment": "VoiceOver label of the chevron that hides a category's subcategories in the Categories list",
+    "screens": [
+      "CategoryList"
+    ],
+    "text": "Collapse"
+  },
+  "Collapse All": {
+    "screens": [
+      "CategoryList"
+    ],
+    "text": "Collapse All"
+  },
+  "Complete": {
+    "screens": [
+      "AppDB"
+    ],
+    "text": "Complete"
+  },
+  "Completed via %@.": {
+    "comment": "Sync finished. %@ is the internal name of the sync method used, left in English",
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "Settings"
+    ],
+    "text": "Completed via %@."
+  },
+  "Continue with Google": {
+    "comment": "Sign-in button; Google's branding requires this wording",
+    "screens": [
+      "Auth"
+    ],
+    "text": "Continue with Google"
+  },
+  "Could not save budget. Please try again.": {
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "Could not save budget. Please try again."
+  },
+  "Couldn't reach the server for market rates. Check the connection and try again.": {
+    "screens": [
+      "ExchangeRateList"
+    ],
+    "text": "Couldn't reach the server for market rates. Check the connection and try again."
+  },
+  "Create & Edit": {
+    "comment": "Template menu: create a transaction from this template and open it for editing",
+    "screens": [
+      "TemplateList"
+    ],
+    "text": "Create & Edit"
+  },
+  "Create templates from existing transactions using the Save as Template action.": {
+    "screens": [
+      "TemplateList"
+    ],
+    "text": "Create templates from existing transactions using the Save as Template action."
+  },
+  "Credit Card": {
+    "screens": [
+      "Models"
+    ],
+    "text": "Credit Card"
+  },
+  "Credit Limit": {
+    "comment": "Credit card account: the most the card can owe",
+    "screens": [
+      "AccountEdit"
+    ],
+    "text": "Credit Limit"
+  },
+  "Currencies": {
+    "screens": [
+      "CurrencyList",
+      "Settings"
+    ],
+    "text": "Currencies"
+  },
+  "Currency": {
+    "screens": [
+      "AccountEdit",
+      "BudgetList",
+      "Filter",
+      "Reports",
+      "TransactionEdit"
+    ],
+    "text": "Currency"
+  },
+  "Currency Name": {
+    "screens": [
+      "CurrencyList"
+    ],
+    "text": "Currency Name"
+  },
+  "Currency name is required": {
+    "screens": [
+      "CurrencyList"
+    ],
+    "text": "Currency name is required"
+  },
+  "Current & Next Month": {
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Current & Next Month"
+  },
+  "Current & Previous Month": {
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Current & Previous Month"
+  },
+  "Current & Previous Week": {
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Current & Previous Week"
+  },
+  "Current Month": {
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Current Month"
+  },
+  "Current Week": {
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Current Week"
+  },
+  "Current Year": {
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Current Year"
+  },
+  "Custom": {
+    "comment": "Period filter: a date range the user picks.",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Custom"
+  },
+  "Custom Currency…": {
+    "screens": [
+      "CurrencyList"
+    ],
+    "text": "Custom Currency…"
+  },
+  "Daily": {
+    "screens": [
+      "Pickers"
+    ],
+    "text": "Daily"
+  },
+  "Database repaired successfully.": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Database repaired successfully."
+  },
+  "Date": {
+    "comment": "The date of a transaction.",
+    "screens": [
+      "ExchangeRateList",
+      "Form",
+      "Import",
+      "TemplateList"
+    ],
+    "text": "Date"
+  },
+  "Date Range": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Date Range"
+  },
+  "Day": {
+    "screens": [
+      "Pickers"
+    ],
+    "text": "Day"
+  },
+  "Day of month": {
+    "screens": [
+      "Pickers"
+    ],
+    "text": "Day of month"
+  },
+  "Day of week": {
+    "screens": [
+      "Pickers"
+    ],
+    "text": "Day of week"
+  },
+  "Deactivate": {
+    "screens": [
+      "AttributeList",
+      "CategoryList",
+      "PayeeList",
+      "ProjectList"
+    ],
+    "text": "Deactivate"
+  },
+  "Debit Card": {
+    "screens": [
+      "Models"
+    ],
+    "text": "Debit Card"
+  },
+  "Decimal Places: %lld": {
+    "placeholders": [
+      "%lld"
+    ],
+    "screens": [
+      "CurrencyList"
+    ],
+    "text": "Decimal Places: %lld"
+  },
+  "Default": {
+    "comment": "The default value of an attribute.",
+    "screens": [
+      "AttributeList"
+    ],
+    "text": "Default"
+  },
+  "Default (Home Currency)": {
+    "screens": [
+      "Reports"
+    ],
+    "text": "Default (Home Currency)"
+  },
+  "Default Currency": {
+    "screens": [
+      "CurrencyList"
+    ],
+    "text": "Default Currency"
+  },
+  "Default Value": {
+    "screens": [
+      "AttributeList"
+    ],
+    "text": "Default Value"
+  },
+  "Delete": {
+    "screens": [
+      "App",
+      "AttributeList",
+      "Blotter",
+      "BudgetList",
+      "CategoryList",
+      "CurrencyList",
+      "ExchangeRateList",
+      "Form",
+      "LocationList",
+      "PayeeList",
+      "ProjectList",
+      "ScheduledList",
+      "TemplateList"
+    ],
+    "text": "Delete"
+  },
+  "Delete \"%@\"?": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "Delete \"%@\"?"
+  },
+  "Delete %lld transactions?": {
+    "placeholders": [
+      "%lld"
+    ],
+    "screens": [
+      "Blotter"
+    ],
+    "text": {
+      "one": "Delete %lld transaction?",
+      "other": "Delete %lld transactions?"
+    }
+  },
+  "Delete Account": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Delete Account"
+  },
+  "Delete Budget": {
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "Delete Budget"
+  },
+  "Delete Budget?": {
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "Delete Budget?"
+  },
+  "Delete Scheduled Transaction": {
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "Delete Scheduled Transaction"
+  },
+  "Delete Template": {
+    "screens": [
+      "TemplateList",
+      "TransactionEdit"
+    ],
+    "text": "Delete Template"
+  },
+  "Delete Transaction": {
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "Delete Transaction"
+  },
+  "Delete attribute?": {
+    "screens": [
+      "AttributeList"
+    ],
+    "text": "Delete attribute?"
+  },
+  "Delete category?": {
+    "screens": [
+      "CategoryList"
+    ],
+    "text": "Delete category?"
+  },
+  "Delete currency?": {
+    "screens": [
+      "CurrencyList"
+    ],
+    "text": "Delete currency?"
+  },
+  "Delete exchange rate?": {
+    "screens": [
+      "ExchangeRateList"
+    ],
+    "text": "Delete exchange rate?"
+  },
+  "Delete failed: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "Blotter"
+    ],
+    "text": "Delete failed: %@"
+  },
+  "Delete location?": {
+    "screens": [
+      "LocationList"
+    ],
+    "text": "Delete location?"
+  },
+  "Delete payee?": {
+    "screens": [
+      "PayeeList"
+    ],
+    "text": "Delete payee?"
+  },
+  "Delete project?": {
+    "screens": [
+      "ProjectList"
+    ],
+    "text": "Delete project?"
+  },
+  "Delete scheduled transaction?": {
+    "screens": [
+      "ScheduledList"
+    ],
+    "text": "Delete scheduled transaction?"
+  },
+  "Delete this transaction?": {
+    "screens": [
+      "Blotter"
+    ],
+    "text": "Delete this transaction?"
+  },
+  "Delete this transaction? This cannot be undone.": {
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "Delete this transaction? This cannot be undone."
+  },
+  "Delete your account?": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Delete your account?"
+  },
+  "Deleting %lld transactions…": {
+    "placeholders": [
+      "%lld"
+    ],
+    "screens": [
+      "Blotter"
+    ],
+    "text": {
+      "one": "Deleting %lld transaction…",
+      "other": "Deleting %lld transactions…"
+    }
+  },
+  "Deleting account…": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Deleting account…"
+  },
+  "Describe one transaction at a time.": {
+    "comment": "Say It: the user's words describe more than one transaction",
+    "screens": [
+      "AppImport"
+    ],
+    "text": "Describe one transaction at a time."
+  },
+  "Deselect All": {
+    "screens": [
+      "Blotter"
+    ],
+    "text": "Deselect All"
+  },
+  "Discard": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Discard"
+  },
+  "Done": {
+    "screens": [
+      "AccountList",
+      "Blotter",
+      "Form",
+      "Import",
+      "Pickers",
+      "Reports",
+      "TransactionEdit"
+    ],
+    "text": "Done"
+  },
+  "Don’t Allow": {
+    "comment": "First-run question: don't share usage data",
+    "screens": [
+      "Telemetry"
+    ],
+    "text": "Don’t Allow"
+  },
+  "Downloading… %@ rows (%lld%%)": {
+    "placeholders": [
+      "%1$@",
+      "%2$lld"
+    ],
+    "screens": [
+      "AppSync"
+    ],
+    "text": "Downloading… %1$@ rows (%2$lld%%)"
+  },
+  "Duplicate": {
+    "screens": [
+      "Blotter"
+    ],
+    "text": "Duplicate"
+  },
+  "Edit": {
+    "screens": [
+      "AccountList",
+      "AttributeList",
+      "BudgetList",
+      "CategoryList",
+      "CurrencyList",
+      "ExchangeRateList",
+      "LocationList",
+      "PayeeList",
+      "ProjectList",
+      "ScheduledList",
+      "TemplateList"
+    ],
+    "text": "Edit"
+  },
+  "Edit Account": {
+    "screens": [
+      "AccountEdit"
+    ],
+    "text": "Edit Account"
+  },
+  "Edit Attribute": {
+    "screens": [
+      "AttributeList"
+    ],
+    "text": "Edit Attribute"
+  },
+  "Edit Budget": {
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "Edit Budget"
+  },
+  "Edit Category": {
+    "screens": [
+      "CategoryList"
+    ],
+    "text": "Edit Category"
+  },
+  "Edit Currency": {
+    "screens": [
+      "CurrencyList"
+    ],
+    "text": "Edit Currency"
+  },
+  "Edit Exchange Rate": {
+    "screens": [
+      "ExchangeRateList"
+    ],
+    "text": "Edit Exchange Rate"
+  },
+  "Edit Location": {
+    "screens": [
+      "LocationList"
+    ],
+    "text": "Edit Location"
+  },
+  "Edit Payee": {
+    "screens": [
+      "PayeeList"
+    ],
+    "text": "Edit Payee"
+  },
+  "Edit Project": {
+    "screens": [
+      "ProjectList"
+    ],
+    "text": "Edit Project"
+  },
+  "Edit Scheduled": {
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "Edit Scheduled"
+  },
+  "Edit Template": {
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "Edit Template"
+  },
+  "Edit Templates": {
+    "screens": [
+      "TemplateList"
+    ],
+    "text": "Edit Templates"
+  },
+  "Edit Transaction": {
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "Edit Transaction"
+  },
+  "Edit Transfer": {
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "Edit Transfer"
+  },
+  "Electronic": {
+    "comment": "Account type: electronic money, such as an e-wallet or online payment service",
+    "screens": [
+      "Models"
+    ],
+    "text": "Electronic"
+  },
+  "End Date": {
+    "screens": [
+      "BudgetList",
+      "Pickers"
+    ],
+    "text": "End Date"
+  },
+  "Ends": {
+    "screens": [
+      "BudgetList",
+      "Pickers"
+    ],
+    "text": "Ends"
+  },
+  "Ensure the receipt is fully visible, well-lit, and text is clear.": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Ensure the receipt is fully visible, well-lit, and text is clear."
+  },
+  "Enter a debt as a negative balance. When off, this account's transactions are left out of totals and reports.": {
+    "comment": "Account form footer, for a credit card or a liability: the sign of a debt, and what Include in Totals does",
+    "screens": [
+      "AccountEdit"
+    ],
+    "text": "Enter a debt as a negative balance. When off, this account's transactions are left out of totals and reports."
+  },
+  "Entities": {
+    "comment": "Settings section of the lists the user manages: categories, payees, projects, locations, currencies, exchange rates, attributes",
+    "screens": [
+      "Settings"
+    ],
+    "text": "Entities"
+  },
+  "Error": {
+    "screens": [
+      "BudgetList",
+      "TemplateList"
+    ],
+    "text": "Error"
+  },
+  "Every %lld days": {
+    "placeholders": [
+      "%lld"
+    ],
+    "screens": [
+      "AppCore"
+    ],
+    "text": {
+      "one": "Every %lld day",
+      "other": "Every %lld days"
+    }
+  },
+  "Every %lld months": {
+    "placeholders": [
+      "%lld"
+    ],
+    "screens": [
+      "AppCore"
+    ],
+    "text": {
+      "one": "Every %lld month",
+      "other": "Every %lld months"
+    }
+  },
+  "Every %lld weeks": {
+    "placeholders": [
+      "%lld"
+    ],
+    "screens": [
+      "AppCore"
+    ],
+    "text": {
+      "one": "Every %lld week",
+      "other": "Every %lld weeks"
+    }
+  },
+  "Every day": {
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Every day"
+  },
+  "Every month": {
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Every month"
+  },
+  "Every week": {
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Every week"
+  },
+  "Everything in this account is erased from the server and from this device: accounts, transactions, budgets and Smart Import history. Your other devices are signed out. This can't be undone.": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Everything in this account is erased from the server and from this device: accounts, transactions, budgets and Smart Import history. Your other devices are signed out. This can't be undone."
+  },
+  "Exchange Rate Unavailable": {
+    "screens": [
+      "AccountList",
+      "Blotter",
+      "Reports"
+    ],
+    "text": "Exchange Rate Unavailable"
+  },
+  "Exchange Rates": {
+    "screens": [
+      "CurrencyList",
+      "ExchangeRateList",
+      "Settings"
+    ],
+    "text": "Exchange Rates"
+  },
+  "Exchange rate unavailable": {
+    "screens": [
+      "Reports"
+    ],
+    "text": "Exchange rate unavailable"
+  },
+  "Exchange rate unavailable — tap for details": {
+    "screens": [
+      "AccountList",
+      "Blotter",
+      "Reports"
+    ],
+    "text": "Exchange rate unavailable — tap for details"
+  },
+  "Expand": {
+    "comment": "VoiceOver label of the chevron that shows a category's subcategories in the Categories list",
+    "screens": [
+      "CategoryList"
+    ],
+    "text": "Expand"
+  },
+  "Expand All": {
+    "screens": [
+      "CategoryList"
+    ],
+    "text": "Expand All"
+  },
+  "Expense": {
+    "screens": [
+      "CategoryList",
+      "Form"
+    ],
+    "text": "Expense"
+  },
+  "Expenses": {
+    "screens": [
+      "Reports"
+    ],
+    "text": "Expenses"
+  },
+  "Export Backup": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Export Backup"
+  },
+  "Export CSV": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Export CSV"
+  },
+  "Export Failed": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Export Failed"
+  },
+  "Export failed: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "Settings"
+    ],
+    "text": "Export failed: %@"
+  },
+  "Exporting...": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Exporting..."
+  },
+  "Failed to archive: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "AccountEdit"
+    ],
+    "text": "Failed to archive: %@"
+  },
+  "Failed to create from template: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "TemplateList"
+    ],
+    "text": "Failed to create from template: %@"
+  },
+  "Failed to delete currency: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "CurrencyList"
+    ],
+    "text": "Failed to delete currency: %@"
+  },
+  "Failed to delete rate: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "ExchangeRateList"
+    ],
+    "text": "Failed to delete rate: %@"
+  },
+  "Failed to delete: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "ScheduledList",
+      "TemplateList",
+      "TransactionEdit"
+    ],
+    "text": "Failed to delete: %@"
+  },
+  "Failed to duplicate: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "Blotter"
+    ],
+    "text": "Failed to duplicate: %@"
+  },
+  "Failed to load accounts: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "AccountList"
+    ],
+    "text": "Failed to load accounts: %@"
+  },
+  "Failed to load attributes: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "AttributeList"
+    ],
+    "text": "Failed to load attributes: %@"
+  },
+  "Failed to load budgets: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "Failed to load budgets: %@"
+  },
+  "Failed to load categories: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "CategoryList"
+    ],
+    "text": "Failed to load categories: %@"
+  },
+  "Failed to load currencies: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "CurrencyList",
+      "ExchangeRateList"
+    ],
+    "text": "Failed to load currencies: %@"
+  },
+  "Failed to load currency: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "CurrencyList"
+    ],
+    "text": "Failed to load currency: %@"
+  },
+  "Failed to load locations: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "LocationList"
+    ],
+    "text": "Failed to load locations: %@"
+  },
+  "Failed to load payees: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "PayeeList"
+    ],
+    "text": "Failed to load payees: %@"
+  },
+  "Failed to load projects: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "ProjectList"
+    ],
+    "text": "Failed to load projects: %@"
+  },
+  "Failed to load rates: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "ExchangeRateList"
+    ],
+    "text": "Failed to load rates: %@"
+  },
+  "Failed to load report.": {
+    "screens": [
+      "Reports"
+    ],
+    "text": "Failed to load report."
+  },
+  "Failed to load templates: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "ScheduledList",
+      "TemplateList"
+    ],
+    "text": "Failed to load templates: %@"
+  },
+  "Failed to load transactions: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "Blotter"
+    ],
+    "text": "Failed to load transactions: %@"
+  },
+  "Failed to save as template: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "Blotter"
+    ],
+    "text": "Failed to save as template: %@"
+  },
+  "Failed to save rate: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "ExchangeRateList"
+    ],
+    "text": "Failed to save rate: %@"
+  },
+  "Failed to save transfer: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "Failed to save transfer: %@"
+  },
+  "Failed to save: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "AccountEdit",
+      "AttributeList",
+      "CurrencyList",
+      "Import",
+      "LocationList",
+      "PayeeList",
+      "ProjectList",
+      "TransactionEdit"
+    ],
+    "text": "Failed to save: %@"
+  },
+  "Failed to set default: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "CurrencyList"
+    ],
+    "text": "Failed to set default: %@"
+  },
+  "Failed to write CSV file: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "Settings"
+    ],
+    "text": "Failed to write CSV file: %@"
+  },
+  "Failed to write export file: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "Settings"
+    ],
+    "text": "Failed to write export file: %@"
+  },
+  "Files": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Files"
+  },
+  "Filter Transactions": {
+    "screens": [
+      "Blotter"
+    ],
+    "text": "Filter Transactions"
+  },
+  "Filter.account.all": {
+    "comment": "Transaction filter, beside Account: transactions of every account",
+    "screens": [
+      "Filter"
+    ],
+    "text": "All"
+  },
+  "Filter.category.all": {
+    "comment": "Transaction filter, beside Category: transactions of every category",
+    "screens": [
+      "Filter"
+    ],
+    "text": "All"
+  },
+  "Filter.clearRow": {
+    "comment": "Transaction filter: swipe action that returns one row to All",
+    "screens": [
+      "Filter"
+    ],
+    "text": "Clear"
+  },
+  "Filter.currency.all": {
+    "comment": "Transaction filter, beside Currency: transactions in every currency",
+    "screens": [
+      "Filter"
+    ],
+    "text": "All"
+  },
+  "Filter.location.all": {
+    "comment": "Transaction filter, beside Location: transactions of every location",
+    "screens": [
+      "Filter"
+    ],
+    "text": "All"
+  },
+  "Filter.payee.all": {
+    "comment": "Transaction filter, beside Payee: transactions of every payee",
+    "screens": [
+      "Filter"
+    ],
+    "text": "All"
+  },
+  "Filter.period.all": {
+    "comment": "Transaction filter: transactions of any period",
+    "screens": [
+      "Filter"
+    ],
+    "text": "All"
+  },
+  "Filter.project.all": {
+    "comment": "Transaction filter, beside Project: transactions of every project",
+    "screens": [
+      "Filter"
+    ],
+    "text": "All"
+  },
+  "Filter.status.all": {
+    "comment": "Transaction filter: transactions of any status",
+    "screens": [
+      "Filter"
+    ],
+    "text": "All"
+  },
+  "Financisto Can't Open": {
+    "screens": [
+      "App"
+    ],
+    "text": "Financisto Can't Open"
+  },
+  "Financisto can't open this file.": {
+    "screens": [
+      "App"
+    ],
+    "text": "Financisto can't open this file."
+  },
+  "Financisto has no access to the camera. Allow it in Settings, or choose a photo or a file instead.": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Financisto has no access to the camera. Allow it in Settings, or choose a photo or a file instead."
+  },
+  "Finishing…": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Finishing…"
+  },
+  "Flash Off": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Flash Off"
+  },
+  "Flash On": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Flash On"
+  },
+  "For example: “Milk, 8 pounds, from Revolut”, or “Lunch with Anna yesterday, 24.50 on my credit card, Mason's project”.": {
+    "comment": "Say It: the hint shown before the user says or types anything",
+    "screens": [
+      "Import"
+    ],
+    "text": "For example: “Milk, 8 pounds, from Revolut”, or “Lunch with Anna yesterday, 24.50 on my credit card, Mason's project”."
+  },
+  "Frequency": {
+    "screens": [
+      "Pickers"
+    ],
+    "text": "Frequency"
+  },
+  "From": {
+    "comment": "Start of a date range.",
+    "screens": [
+      "Filter",
+      "Settings"
+    ],
+    "text": "From"
+  },
+  "From Account": {
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "From Account"
+  },
+  "From Currency": {
+    "screens": [
+      "ExchangeRateList"
+    ],
+    "text": "From Currency"
+  },
+  "From Document…": {
+    "screens": [
+      "Blotter"
+    ],
+    "text": "From Document…"
+  },
+  "From and To currencies must be different.": {
+    "screens": [
+      "ExchangeRateList"
+    ],
+    "text": "From and To currencies must be different."
+  },
+  "Get Market Rate": {
+    "screens": [
+      "ExchangeRateList"
+    ],
+    "text": "Get Market Rate"
+  },
+  "Getting speech recognition ready…": {
+    "comment": "Say It: the iPhone is preparing or downloading its speech model",
+    "screens": [
+      "Import"
+    ],
+    "text": "Getting speech recognition ready…"
+  },
+  "Got It": {
+    "screens": [
+      "AttributeList",
+      "CategoryList",
+      "CurrencyList",
+      "PayeeList",
+      "ProjectList"
+    ],
+    "text": "Got It"
+  },
+  "Help Improve Financisto": {
+    "comment": "First-run question: title",
+    "screens": [
+      "Telemetry"
+    ],
+    "text": "Help Improve Financisto"
+  },
+  "Hide Tip": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Hide Tip"
+  },
+  "Import": {
+    "screens": [
+      "Import",
+      "Settings"
+    ],
+    "text": "Import"
+  },
+  "Import %lld Photos": {
+    "placeholders": [
+      "%lld"
+    ],
+    "screens": [
+      "Import"
+    ],
+    "text": {
+      "one": "Import Photo",
+      "other": "Import %lld Photos"
+    }
+  },
+  "Import Another Document": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Import Another Document"
+  },
+  "Import Backup": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Import Backup"
+  },
+  "Import Complete": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Import Complete"
+  },
+  "Import Failed": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Import Failed"
+  },
+  "Import backup? It replaces the data on this device and on the server.": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Import backup? It replaces the data on this device and on the server."
+  },
+  "Imported.": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Imported."
+  },
+  "Inactive.attribute": {
+    "comment": "Badge on a attribute row in its list: this attribute is hidden from pickers. Agrees with the word for attribute",
+    "screens": [
+      "AttributeList"
+    ],
+    "text": "Inactive"
+  },
+  "Inactive.category": {
+    "comment": "Badge on a category row in its list: this category is hidden from pickers. Agrees with the word for category",
+    "screens": [
+      "CategoryList"
+    ],
+    "text": "Inactive"
+  },
+  "Inactive.payee": {
+    "comment": "Badge on a payee row in its list: this payee is hidden from pickers. Agrees with the word for payee",
+    "screens": [
+      "PayeeList"
+    ],
+    "text": "Inactive"
+  },
+  "Inactive.project": {
+    "comment": "Badge on a project row in its list: this project is hidden from pickers. Agrees with the word for project",
+    "screens": [
+      "ProjectList"
+    ],
+    "text": "Inactive"
+  },
+  "Include Income and Refunds": {
+    "comment": "Budget switch: when on, money coming in within the budget's categories (income, refunds) offsets spending; when off, only spending counts",
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "Include Income and Refunds"
+  },
+  "Include Subcategories": {
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "Include Subcategories"
+  },
+  "Include in Totals": {
+    "comment": "Account form: whether the account's transactions count in totals and reports",
+    "screens": [
+      "AccountEdit"
+    ],
+    "text": "Include in Totals"
+  },
+  "Income": {
+    "screens": [
+      "CategoryList",
+      "Form",
+      "Reports"
+    ],
+    "text": "Income"
+  },
+  "Indefinitely": {
+    "screens": [
+      "Pickers"
+    ],
+    "text": "Indefinitely"
+  },
+  "Integrity Fix": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Integrity Fix"
+  },
+  "Integrity Fix Complete": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Integrity Fix Complete"
+  },
+  "Integrity Fix Failed": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Integrity Fix Failed"
+  },
+  "Interval": {
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "Interval"
+  },
+  "Invalid response": {
+    "screens": [
+      "Auth"
+    ],
+    "text": "Invalid response"
+  },
+  "Items by Category": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Items by Category"
+  },
+  "Last 4 Digits": {
+    "comment": "Card account: the last four digits of the card number, all the app keeps of it",
+    "screens": [
+      "AccountEdit"
+    ],
+    "text": "Last 4 Digits"
+  },
+  "Left": {
+    "screens": [
+      "CurrencyList"
+    ],
+    "text": "Left"
+  },
+  "Left with space": {
+    "screens": [
+      "CurrencyList"
+    ],
+    "text": "Left with space"
+  },
+  "Liabilities": {
+    "screens": [
+      "AccountList"
+    ],
+    "text": "Liabilities"
+  },
+  "Liability": {
+    "screens": [
+      "Models"
+    ],
+    "text": "Liability"
+  },
+  "List": {
+    "screens": [
+      "AttributeList",
+      "CategoryList"
+    ],
+    "text": "List"
+  },
+  "Listening… Tap to stop.": {
+    "comment": "Say It: under the microphone while it listens",
+    "screens": [
+      "Import"
+    ],
+    "text": "Listening… Tap to stop."
+  },
+  "Loading all selected transactions…": {
+    "screens": [
+      "Blotter"
+    ],
+    "text": "Loading all selected transactions…"
+  },
+  "Location": {
+    "comment": "A place attached to a transaction.",
+    "screens": [
+      "Filter",
+      "Form"
+    ],
+    "text": "Location"
+  },
+  "Location Name": {
+    "screens": [
+      "LocationList"
+    ],
+    "text": "Location Name"
+  },
+  "Location name is required": {
+    "screens": [
+      "LocationList"
+    ],
+    "text": "Location name is required"
+  },
+  "Locations": {
+    "screens": [
+      "LocationList",
+      "Settings"
+    ],
+    "text": "Locations"
+  },
+  "Log Out": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Log Out"
+  },
+  "Log Out Anyway": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Log Out Anyway"
+  },
+  "Log out? This erases the data on this device. Your data stays on the server.": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Log out? This erases the data on this device. Your data stays on the server."
+  },
+  "Logging in…": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Logging in…"
+  },
+  "Logging out…": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Logging out…"
+  },
+  "Market rates don't go back that far: add a rate in Settings → Exchange Rates.": {
+    "screens": [
+      "App"
+    ],
+    "text": "Market rates don't go back that far: add a rate in Settings → Exchange Rates."
+  },
+  "Market rates will arrive with the next connection to the server.": {
+    "screens": [
+      "App"
+    ],
+    "text": "Market rates will arrive with the next connection to the server."
+  },
+  "Matching with your transactions…": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Matching with your transactions…"
+  },
+  "Microphone access is off. Allow it in Settings, or type instead.": {
+    "comment": "Say It: the user did not allow the microphone",
+    "screens": [
+      "Import"
+    ],
+    "text": "Microphone access is off. Allow it in Settings, or type instead."
+  },
+  "Mode": {
+    "comment": "Split editor: whether this split line is a category amount or a transfer to another account",
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "Mode"
+  },
+  "Month": {
+    "comment": "Budget list filter: this month",
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "Month"
+  },
+  "Monthly": {
+    "screens": [
+      "BudgetList",
+      "Pickers"
+    ],
+    "text": "Monthly"
+  },
+  "Monthly Pattern": {
+    "screens": [
+      "Pickers"
+    ],
+    "text": "Monthly Pattern"
+  },
+  "Move To…": {
+    "screens": [
+      "CategoryList"
+    ],
+    "text": "Move To…"
+  },
+  "Multiplier: %lld": {
+    "placeholders": [
+      "%lld"
+    ],
+    "screens": [
+      "TemplateList"
+    ],
+    "text": "Multiplier: %lld"
+  },
+  "N/A": {
+    "screens": [
+      "Reports"
+    ],
+    "text": "N/A"
+  },
+  "Name": {
+    "screens": [
+      "TemplateList"
+    ],
+    "text": "Name"
+  },
+  "Net Worth": {
+    "screens": [
+      "AccountList"
+    ],
+    "text": "Net Worth"
+  },
+  "Net Worth: %@, Assets: %@, Liabilities: %@": {
+    "placeholders": [
+      "%1$@",
+      "%2$@",
+      "%3$@"
+    ],
+    "screens": [
+      "AccountList"
+    ],
+    "text": "Net Worth: %1$@, Assets: %2$@, Liabilities: %3$@"
+  },
+  "New Account": {
+    "screens": [
+      "AccountEdit"
+    ],
+    "text": "New Account"
+  },
+  "New Attribute": {
+    "screens": [
+      "AttributeList"
+    ],
+    "text": "New Attribute"
+  },
+  "New Budget": {
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "New Budget"
+  },
+  "New Category": {
+    "screens": [
+      "CategoryList"
+    ],
+    "text": "New Category"
+  },
+  "New Currency": {
+    "screens": [
+      "CurrencyList"
+    ],
+    "text": "New Currency"
+  },
+  "New Exchange Rate": {
+    "screens": [
+      "ExchangeRateList"
+    ],
+    "text": "New Exchange Rate"
+  },
+  "New Location": {
+    "screens": [
+      "LocationList"
+    ],
+    "text": "New Location"
+  },
+  "New Payee": {
+    "screens": [
+      "PayeeList"
+    ],
+    "text": "New Payee"
+  },
+  "New Project": {
+    "screens": [
+      "ProjectList"
+    ],
+    "text": "New Project"
+  },
+  "New Scheduled": {
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "New Scheduled"
+  },
+  "New Template": {
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "New Template"
+  },
+  "New Transaction": {
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "New Transaction"
+  },
+  "New Transfer": {
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "New Transfer"
+  },
+  "New payee": {
+    "comment": "Transaction form: the payee was named in Say It and is created when the transaction is saved",
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "New payee"
+  },
+  "Newest First": {
+    "screens": [
+      "Filter"
+    ],
+    "text": "Newest First"
+  },
+  "Next 3 Months": {
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Next 3 Months"
+  },
+  "Next Month": {
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Next Month"
+  },
+  "Next Week": {
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Next Week"
+  },
+  "No": {
+    "screens": [
+      "Models",
+      "Settings"
+    ],
+    "text": "No"
+  },
+  "No Accounts": {
+    "screens": [
+      "AccountList"
+    ],
+    "text": "No Accounts"
+  },
+  "No Attributes": {
+    "screens": [
+      "AttributeList"
+    ],
+    "text": "No Attributes"
+  },
+  "No Budgets": {
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "No Budgets"
+  },
+  "No Camera": {
+    "screens": [
+      "Import"
+    ],
+    "text": "No Camera"
+  },
+  "No Camera Access": {
+    "screens": [
+      "Import"
+    ],
+    "text": "No Camera Access"
+  },
+  "No Categories": {
+    "screens": [
+      "CategoryList"
+    ],
+    "text": "No Categories"
+  },
+  "No Category": {
+    "screens": [
+      "Filter",
+      "Import",
+      "Pickers",
+      "TransactionEdit"
+    ],
+    "text": "No Category"
+  },
+  "No Currencies": {
+    "screens": [
+      "CurrencyList"
+    ],
+    "text": "No Currencies"
+  },
+  "No Data": {
+    "screens": [
+      "Reports"
+    ],
+    "text": "No Data"
+  },
+  "No Exchange Rates": {
+    "screens": [
+      "ExchangeRateList"
+    ],
+    "text": "No Exchange Rates"
+  },
+  "No Location": {
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "No Location"
+  },
+  "No Locations": {
+    "screens": [
+      "LocationList"
+    ],
+    "text": "No Locations"
+  },
+  "No Matching Transactions": {
+    "screens": [
+      "Blotter"
+    ],
+    "text": "No Matching Transactions"
+  },
+  "No Parent (root category)": {
+    "screens": [
+      "CategoryList"
+    ],
+    "text": "No Parent (root category)"
+  },
+  "No Payee": {
+    "screens": [
+      "Import",
+      "TransactionEdit"
+    ],
+    "text": "No Payee"
+  },
+  "No Payees": {
+    "screens": [
+      "PayeeList"
+    ],
+    "text": "No Payees"
+  },
+  "No Project": {
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "No Project"
+  },
+  "No Projects": {
+    "screens": [
+      "ProjectList"
+    ],
+    "text": "No Projects"
+  },
+  "No Recurrence": {
+    "screens": [
+      "BudgetList",
+      "Pickers"
+    ],
+    "text": "No Recurrence"
+  },
+  "No Scheduled Transactions": {
+    "screens": [
+      "ScheduledList"
+    ],
+    "text": "No Scheduled Transactions"
+  },
+  "No Templates": {
+    "screens": [
+      "TemplateList"
+    ],
+    "text": "No Templates"
+  },
+  "No Transactions": {
+    "screens": [
+      "Blotter"
+    ],
+    "text": "No Transactions"
+  },
+  "No accounts to display.": {
+    "screens": [
+      "AccountList"
+    ],
+    "text": "No accounts to display."
+  },
+  "No active payees found.": {
+    "screens": [
+      "Pickers"
+    ],
+    "text": "No active payees found."
+  },
+  "No active projects found.": {
+    "screens": [
+      "Pickers"
+    ],
+    "text": "No active projects found."
+  },
+  "No amount was read.": {
+    "screens": [
+      "Import"
+    ],
+    "text": "No amount was read."
+  },
+  "No attributes defined": {
+    "screens": [
+      "CategoryList"
+    ],
+    "text": "No attributes defined"
+  },
+  "No budgets for this period.": {
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "No budgets for this period."
+  },
+  "No camera is available. Choose a photo or a file instead.": {
+    "screens": [
+      "Import"
+    ],
+    "text": "No camera is available. Choose a photo or a file instead."
+  },
+  "No categories found.": {
+    "screens": [
+      "Pickers"
+    ],
+    "text": "No categories found."
+  },
+  "No connection to the server.": {
+    "screens": [
+      "AppImport"
+    ],
+    "text": "No connection to the server."
+  },
+  "No date was read.": {
+    "screens": [
+      "Import"
+    ],
+    "text": "No date was read."
+  },
+  "No exchange rate on %@ to convert %@ to %@.": {
+    "placeholders": [
+      "%1$@",
+      "%2$@",
+      "%3$@"
+    ],
+    "screens": [
+      "App"
+    ],
+    "text": "No exchange rate on %1$@ to convert %2$@ to %3$@."
+  },
+  "No locations found.": {
+    "screens": [
+      "Pickers"
+    ],
+    "text": "No locations found."
+  },
+  "No payee": {
+    "screens": [
+      "Models",
+      "TransactionEdit"
+    ],
+    "text": "No payee"
+  },
+  "No payees found.": {
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "No payees found."
+  },
+  "No recurrence": {
+    "screens": [
+      "AppCore",
+      "Pickers",
+      "ScheduledList",
+      "TransactionEdit"
+    ],
+    "text": "No recurrence"
+  },
+  "No transactions for this period.": {
+    "screens": [
+      "AccountList"
+    ],
+    "text": "No transactions for this period."
+  },
+  "No transactions found for the selected filters.": {
+    "screens": [
+      "Reports"
+    ],
+    "text": "No transactions found for the selected filters."
+  },
+  "None": {
+    "comment": "No value chosen: no default account, currency or value.",
+    "screens": [
+      "AttributeList",
+      "Import"
+    ],
+    "text": "None"
+  },
+  "Not Synced": {
+    "comment": "Sync needs attention: the toolbar icon's label and its alert's title",
+    "screens": [
+      "Sync"
+    ],
+    "text": "Not Synced"
+  },
+  "Not a Transfer": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Not a Transfer"
+  },
+  "Not selected": {
+    "comment": "VoiceOver: this statement line is unticked and won't be saved",
+    "screens": [
+      "Import",
+      "Pickers"
+    ],
+    "text": "Not selected"
+  },
+  "Not synced yet": {
+    "comment": "Settings, under the email: no automatic sync has run",
+    "screens": [
+      "Sync"
+    ],
+    "text": "Not synced yet"
+  },
+  "Not synced: no connection": {
+    "comment": "Settings, under the email: the last automatic sync found no network",
+    "screens": [
+      "Sync"
+    ],
+    "text": "Not synced: no connection"
+  },
+  "Not synced: the server didn't accept a change": {
+    "comment": "Settings, under the email: a change was refused by the server",
+    "screens": [
+      "Sync"
+    ],
+    "text": "Not synced: the server didn't accept a change"
+  },
+  "Not synced: will try again": {
+    "comment": "Settings, under the email: the last automatic sync failed and will be retried",
+    "screens": [
+      "Sync"
+    ],
+    "text": "Not synced: will try again"
+  },
+  "Note": {
+    "screens": [
+      "App"
+    ],
+    "text": "Note"
+  },
+  "Nothing was imported.": {
+    "comment": "Smart Import: the import is finished and the user saved nothing",
+    "screens": [
+      "AppImport"
+    ],
+    "text": "Nothing was imported."
+  },
+  "Number": {
+    "screens": [
+      "AttributeList",
+      "CategoryList"
+    ],
+    "text": "Number"
+  },
+  "OK": {
+    "screens": [
+      "AccountList",
+      "App",
+      "AppKit",
+      "Blotter",
+      "BudgetList",
+      "Import",
+      "Reports",
+      "Settings",
+      "Sync",
+      "TemplateList"
+    ],
+    "text": "OK"
+  },
+  "Oldest First": {
+    "screens": [
+      "Filter"
+    ],
+    "text": "Oldest First"
+  },
+  "On Date": {
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "On Date"
+  },
+  "On day %lld": {
+    "placeholders": [
+      "%lld"
+    ],
+    "screens": [
+      "Pickers"
+    ],
+    "text": "On day %lld"
+  },
+  "On the statement": {
+    "screens": [
+      "Import"
+    ],
+    "text": "On the statement"
+  },
+  "Open Settings": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Open Settings"
+  },
+  "Opening Balance": {
+    "screens": [
+      "AccountEdit"
+    ],
+    "text": "Opening Balance"
+  },
+  "Opening amount (%@)": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "AccountEdit"
+    ],
+    "text": "Opening amount (%@)"
+  },
+  "Operation": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Operation"
+  },
+  "Ordinal": {
+    "comment": "Recurrence picker: which occurrence in the month, from first to last",
+    "screens": [
+      "Pickers"
+    ],
+    "text": "Ordinal"
+  },
+  "Other": {
+    "comment": "Account type: any other kind of account.",
+    "screens": [
+      "Models"
+    ],
+    "text": "Other"
+  },
+  "PDF document": {
+    "screens": [
+      "Import"
+    ],
+    "text": "PDF document"
+  },
+  "Paid with": {
+    "comment": "Receipt: the account or card the purchase was paid from",
+    "screens": [
+      "Import"
+    ],
+    "text": "Paid with"
+  },
+  "Parent": {
+    "screens": [
+      "CategoryList"
+    ],
+    "text": "Parent"
+  },
+  "Parsing backup...": {
+    "screens": [
+      "AppDB"
+    ],
+    "text": "Parsing backup..."
+  },
+  "Partly selected": {
+    "screens": [
+      "Pickers"
+    ],
+    "text": "Partly selected"
+  },
+  "Payee": {
+    "comment": "Who a payment goes to or comes from.",
+    "screens": [
+      "Filter",
+      "Form",
+      "Import",
+      "TransactionEdit"
+    ],
+    "text": "Payee"
+  },
+  "Payee Name": {
+    "screens": [
+      "PayeeList"
+    ],
+    "text": "Payee Name"
+  },
+  "Payee name is required": {
+    "screens": [
+      "PayeeList"
+    ],
+    "text": "Payee name is required"
+  },
+  "Payees": {
+    "screens": [
+      "PayeeList",
+      "Settings"
+    ],
+    "text": "Payees"
+  },
+  "Payment Day": {
+    "comment": "Credit card account: the day of the month the payment is due",
+    "screens": [
+      "AccountEdit"
+    ],
+    "text": "Payment Day"
+  },
+  "Payment Type": {
+    "comment": "Electronic account: which payment service it is, such as PayPal or Alipay",
+    "screens": [
+      "AccountEdit"
+    ],
+    "text": "Payment Type"
+  },
+  "Payment day must be between 1 and 31": {
+    "screens": [
+      "AccountEdit"
+    ],
+    "text": "Payment day must be between 1 and 31"
+  },
+  "Pending": {
+    "screens": [
+      "Models"
+    ],
+    "text": "Pending"
+  },
+  "Pending changes": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Pending changes"
+  },
+  "Period": {
+    "screens": [
+      "BudgetList",
+      "Filter"
+    ],
+    "text": "Period"
+  },
+  "Photo": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Photo"
+  },
+  "Photos": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Photos"
+  },
+  "Please select a currency.": {
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "Please select a currency."
+  },
+  "Previous Month": {
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Previous Month"
+  },
+  "Previous Week": {
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Previous Week"
+  },
+  "Previous Year": {
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Previous Year"
+  },
+  "Privacy Policy": {
+    "comment": "Link to the Privacy Policy",
+    "screens": [
+      "App"
+    ],
+    "text": "Privacy Policy"
+  },
+  "Probably already entered": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Probably already entered"
+  },
+  "Project": {
+    "comment": "A user-defined project that groups transactions.",
+    "screens": [
+      "Filter",
+      "Form"
+    ],
+    "text": "Project"
+  },
+  "Project Name": {
+    "screens": [
+      "ProjectList"
+    ],
+    "text": "Project Name"
+  },
+  "Project name is required": {
+    "screens": [
+      "ProjectList"
+    ],
+    "text": "Project name is required"
+  },
+  "Projects": {
+    "screens": [
+      "BudgetList",
+      "ProjectList",
+      "Settings"
+    ],
+    "text": "Projects"
+  },
+  "QIF file": {
+    "screens": [
+      "Import"
+    ],
+    "text": "QIF file"
+  },
+  "Rate": {
+    "comment": "Exchange rate between two currencies.",
+    "screens": [
+      "ExchangeRateList"
+    ],
+    "text": "Rate"
+  },
+  "Rate must be a positive number.": {
+    "screens": [
+      "ExchangeRateList"
+    ],
+    "text": "Rate must be a positive number."
+  },
+  "Reading documents is unavailable right now. Try again in a few minutes.": {
+    "comment": "Smart Import: the service that reads documents is down or busy",
+    "screens": [
+      "AppImport"
+    ],
+    "text": "Reading documents is unavailable right now. Try again in a few minutes."
+  },
+  "Reading the document…": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Reading the document…"
+  },
+  "Ready to review.": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Ready to review."
+  },
+  "Rebuilding balances...": {
+    "screens": [
+      "AppDB"
+    ],
+    "text": "Rebuilding balances..."
+  },
+  "Receipt": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Receipt"
+  },
+  "Receipt in %lld Photos": {
+    "placeholders": [
+      "%lld"
+    ],
+    "screens": [
+      "Import"
+    ],
+    "text": {
+      "one": "Receipt in %lld Photo",
+      "other": "Receipt in %lld Photos"
+    }
+  },
+  "Reconcile": {
+    "comment": "Action: mark the selected transactions as reconciled.",
+    "screens": [
+      "Blotter"
+    ],
+    "text": "Reconcile"
+  },
+  "Reconcile %lld transactions?": {
+    "placeholders": [
+      "%lld"
+    ],
+    "screens": [
+      "Blotter"
+    ],
+    "text": {
+      "one": "Reconcile %lld transaction?",
+      "other": "Reconcile %lld transactions?"
+    }
+  },
+  "Reconcile failed: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "Blotter"
+    ],
+    "text": "Reconcile failed: %@"
+  },
+  "Reconciled": {
+    "screens": [
+      "Models"
+    ],
+    "text": "Reconciled"
+  },
+  "Reconciling %lld transactions…": {
+    "placeholders": [
+      "%lld"
+    ],
+    "screens": [
+      "Blotter"
+    ],
+    "text": {
+      "one": "Reconciling %lld transaction…",
+      "other": "Reconciling %lld transactions…"
+    }
+  },
+  "Reconstructing categories...": {
+    "screens": [
+      "AppDB"
+    ],
+    "text": "Reconstructing categories..."
+  },
+  "Recurrence": {
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "Recurrence"
+  },
+  "Reference Currency": {
+    "screens": [
+      "Reports"
+    ],
+    "text": "Reference Currency"
+  },
+  "Refreshing…": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Refreshing…"
+  },
+  "Remember Last Account": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Remember Last Account"
+  },
+  "Remove Photo %lld": {
+    "placeholders": [
+      "%lld"
+    ],
+    "screens": [
+      "Import"
+    ],
+    "text": "Remove Photo %lld"
+  },
+  "Repeat %lld times": {
+    "placeholders": [
+      "%lld"
+    ],
+    "screens": [
+      "BudgetList"
+    ],
+    "text": {
+      "one": "Repeat %lld time",
+      "other": "Repeat %lld times"
+    }
+  },
+  "Repeat On": {
+    "screens": [
+      "Pickers"
+    ],
+    "text": "Repeat On"
+  },
+  "Report Filter": {
+    "screens": [
+      "Reports"
+    ],
+    "text": "Report Filter"
+  },
+  "Report Preferences": {
+    "screens": [
+      "Reports"
+    ],
+    "text": "Report Preferences"
+  },
+  "Reports": {
+    "screens": [
+      "App",
+      "Reports"
+    ],
+    "text": "Reports"
+  },
+  "Reset": {
+    "comment": "Action: clear all filters.",
+    "screens": [
+      "Filter"
+    ],
+    "text": "Reset"
+  },
+  "Restore": {
+    "screens": [
+      "AccountList"
+    ],
+    "text": "Restore"
+  },
+  "Restored": {
+    "comment": "Transaction status: created at launch from a scheduled transaction that was missed",
+    "screens": [
+      "Models"
+    ],
+    "text": "Restored"
+  },
+  "Restoring %@… %lld rows processed": {
+    "placeholders": [
+      "%1$@",
+      "%2$lld"
+    ],
+    "screens": [
+      "AppSync"
+    ],
+    "text": {
+      "one": "Restoring %1$@… %2$lld row processed",
+      "other": "Restoring %1$@… %2$lld rows processed"
+    }
+  },
+  "Restoring system entities...": {
+    "screens": [
+      "AppDB"
+    ],
+    "text": "Restoring system entities..."
+  },
+  "Review and Save": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Review and Save"
+  },
+  "Right": {
+    "screens": [
+      "CurrencyList"
+    ],
+    "text": "Right"
+  },
+  "Right with space": {
+    "screens": [
+      "CurrencyList"
+    ],
+    "text": "Right with space"
+  },
+  "Run": {
+    "comment": "Action: run the integrity fix.",
+    "screens": [
+      "Settings"
+    ],
+    "text": "Run"
+  },
+  "Run Integrity Fix?": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Run Integrity Fix?"
+  },
+  "Running restore scripts...": {
+    "screens": [
+      "AppDB"
+    ],
+    "text": "Running restore scripts..."
+  },
+  "Save": {
+    "screens": [
+      "AccountEdit",
+      "AttributeList",
+      "BudgetList",
+      "CategoryList",
+      "CurrencyList",
+      "ExchangeRateList",
+      "Import",
+      "LocationList",
+      "PayeeList",
+      "ProjectList",
+      "TransactionEdit"
+    ],
+    "text": "Save"
+  },
+  "Save %lld Transactions": {
+    "placeholders": [
+      "%lld"
+    ],
+    "screens": [
+      "Import"
+    ],
+    "text": {
+      "one": "Save 1 Transaction",
+      "other": "Save %lld Transactions"
+    }
+  },
+  "Save & New": {
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "Save & New"
+  },
+  "Save as Template": {
+    "screens": [
+      "Blotter"
+    ],
+    "text": "Save as Template"
+  },
+  "Saved.": {
+    "comment": "Smart Import: the import is finished and its transactions were saved",
+    "screens": [
+      "AppImport"
+    ],
+    "text": "Saved."
+  },
+  "Saving Mode": {
+    "comment": "Budget switch: the budget is a savings goal, money to put aside, rather than a spending limit",
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "Saving Mode"
+  },
+  "Saving to device… %@ of %@ rows": {
+    "placeholders": [
+      "%1$@",
+      "%2$@"
+    ],
+    "screens": [
+      "AppSync"
+    ],
+    "text": "Saving to device… %1$@ of %2$@ rows"
+  },
+  "Say It": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Say It"
+  },
+  "Say It…": {
+    "screens": [
+      "Blotter"
+    ],
+    "text": "Say It…"
+  },
+  "Scheduled Transactions": {
+    "screens": [
+      "ScheduledList",
+      "Settings"
+    ],
+    "text": "Scheduled Transactions"
+  },
+  "Search Categories": {
+    "screens": [
+      "CategoryList",
+      "Pickers"
+    ],
+    "text": "Search Categories"
+  },
+  "Search notes": {
+    "screens": [
+      "Blotter"
+    ],
+    "text": "Search notes"
+  },
+  "Search payees": {
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "Search payees"
+  },
+  "Search templates": {
+    "screens": [
+      "TemplateList"
+    ],
+    "text": "Search templates"
+  },
+  "Select Account": {
+    "screens": [
+      "BudgetList",
+      "Form"
+    ],
+    "text": "Select Account"
+  },
+  "Select All": {
+    "screens": [
+      "Blotter"
+    ],
+    "text": "Select All"
+  },
+  "Select Categories": {
+    "screens": [
+      "Pickers"
+    ],
+    "text": "Select Categories"
+  },
+  "Select Category": {
+    "screens": [
+      "Pickers",
+      "TransactionEdit"
+    ],
+    "text": "Select Category"
+  },
+  "Select Currency": {
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "Select Currency"
+  },
+  "Select Locations": {
+    "screens": [
+      "Pickers"
+    ],
+    "text": "Select Locations"
+  },
+  "Select Parent": {
+    "screens": [
+      "CategoryList"
+    ],
+    "text": "Select Parent"
+  },
+  "Select Payee": {
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "Select Payee"
+  },
+  "Select Payees": {
+    "screens": [
+      "Pickers"
+    ],
+    "text": "Select Payees"
+  },
+  "Select Projects": {
+    "screens": [
+      "Pickers"
+    ],
+    "text": "Select Projects"
+  },
+  "Select Template": {
+    "screens": [
+      "TemplateList"
+    ],
+    "text": "Select Template"
+  },
+  "Select Transactions": {
+    "screens": [
+      "Blotter"
+    ],
+    "text": "Select Transactions"
+  },
+  "Selected": {
+    "comment": "VoiceOver: this statement line is ticked and will be saved",
+    "screens": [
+      "Import",
+      "Pickers"
+    ],
+    "text": "Selected"
+  },
+  "Selected account has no currency.": {
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "Selected account has no currency."
+  },
+  "Server retrying %@… %lld rows processed": {
+    "placeholders": [
+      "%1$@",
+      "%2$lld"
+    ],
+    "screens": [
+      "AppSync"
+    ],
+    "text": {
+      "one": "Server retrying %1$@… %2$lld row processed",
+      "other": "Server retrying %1$@… %2$lld rows processed"
+    }
+  },
+  "Server retrying restore…": {
+    "screens": [
+      "AppSync"
+    ],
+    "text": "Server retrying restore…"
+  },
+  "Set Recurrence": {
+    "screens": [
+      "Pickers",
+      "TransactionEdit"
+    ],
+    "text": "Set Recurrence"
+  },
+  "Set as Default": {
+    "screens": [
+      "CurrencyList"
+    ],
+    "text": "Set as Default"
+  },
+  "Set home currency": {
+    "screens": [
+      "AccountList",
+      "Blotter"
+    ],
+    "text": "Set home currency"
+  },
+  "Setting up…": {
+    "comment": "Sign-in screen: the first sync after signing in, for a new account or a new device",
+    "screens": [
+      "Auth"
+    ],
+    "text": "Setting up…"
+  },
+  "Settings": {
+    "screens": [
+      "App",
+      "Settings"
+    ],
+    "text": "Settings"
+  },
+  "Setup couldn't be finished.": {
+    "comment": "Sign-in screen: the first sync failed; the error follows",
+    "screens": [
+      "Auth"
+    ],
+    "text": "Setup couldn't be finished."
+  },
+  "Share Analytics": {
+    "comment": "Settings switch, one short line: usage data (telemetry) and crash reports, one choice",
+    "screens": [
+      "Settings"
+    ],
+    "text": "Share Analytics"
+  },
+  "Share usage data and crash reports to help improve Financisto": {
+    "comment": "First-run question: what is asked",
+    "screens": [
+      "Telemetry"
+    ],
+    "text": "Share usage data and crash reports to help improve Financisto"
+  },
+  "Short Code": {
+    "screens": [
+      "CurrencyList"
+    ],
+    "text": "Short Code"
+  },
+  "Show Category in Transfers": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Show Category in Transfers"
+  },
+  "Show Location": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Show Location"
+  },
+  "Show Payee": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Show Payee"
+  },
+  "Show Tip": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Show Tip"
+  },
+  "Sign in again to import documents.": {
+    "screens": [
+      "AppImport"
+    ],
+    "text": "Sign in again to import documents."
+  },
+  "Sign in before syncing.": {
+    "screens": [
+      "Auth",
+      "Settings"
+    ],
+    "text": "Sign in before syncing."
+  },
+  "Sign-in failed (%lld): %@": {
+    "placeholders": [
+      "%1$lld",
+      "%2$@"
+    ],
+    "screens": [
+      "Auth"
+    ],
+    "text": "Sign-in failed (%1$lld): %2$@"
+  },
+  "Signing out failed.": {
+    "screens": [
+      "Auth"
+    ],
+    "text": "Signing out failed."
+  },
+  "Some changes on this device haven't reached the server. Log out anyway and lose them?": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Some changes on this device haven't reached the server. Log out anyway and lose them?"
+  },
+  "Sort": {
+    "screens": [
+      "TemplateList"
+    ],
+    "text": "Sort"
+  },
+  "Sort Alphabetically": {
+    "screens": [
+      "CategoryList"
+    ],
+    "text": "Sort Alphabetically"
+  },
+  "Sort Order": {
+    "screens": [
+      "Filter"
+    ],
+    "text": "Sort Order"
+  },
+  "Sort Subcategories A–Z": {
+    "screens": [
+      "CategoryList"
+    ],
+    "text": "Sort Subcategories A–Z"
+  },
+  "Source": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Source"
+  },
+  "Speak": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Speak"
+  },
+  "Speech recognition isn't available for this language on this iPhone. Type instead.": {
+    "comment": "Say It: no on-device speech recognition for the chosen language",
+    "screens": [
+      "Import"
+    ],
+    "text": "Speech recognition isn't available for this language on this iPhone. Type instead."
+  },
+  "Speech recognition stopped. Tap to try again, or type.": {
+    "comment": "Say It: speech recognition failed",
+    "screens": [
+      "Import"
+    ],
+    "text": "Speech recognition stopped. Tap to try again, or type."
+  },
+  "Split": {
+    "comment": "A transaction divided across categories (noun).",
+    "screens": [
+      "AppCore",
+      "Import",
+      "Pickers",
+      "TransactionEdit"
+    ],
+    "text": "Split"
+  },
+  "Splits must equal the transaction amount": {
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "Splits must equal the transaction amount"
+  },
+  "Spoken Language": {
+    "comment": "Say It: the menu that picks the language the user speaks in",
+    "screens": [
+      "Import"
+    ],
+    "text": "Spoken Language"
+  },
+  "Start Date": {
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "Start Date"
+  },
+  "Statement": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Statement"
+  },
+  "Status": {
+    "comment": "A transaction's status.",
+    "screens": [
+      "Filter",
+      "Form"
+    ],
+    "text": "Status"
+  },
+  "Stop Listening": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Stop Listening"
+  },
+  "Stopped.": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Stopped."
+  },
+  "Stops on date": {
+    "screens": [
+      "Pickers"
+    ],
+    "text": "Stops on date"
+  },
+  "Summary": {
+    "screens": [
+      "Reports"
+    ],
+    "text": "Summary"
+  },
+  "Support": {
+    "comment": "Settings: link to the Support page on the website (contact email, help)",
+    "screens": [
+      "App"
+    ],
+    "text": "Support"
+  },
+  "Symbol": {
+    "screens": [
+      "CurrencyList"
+    ],
+    "text": "Symbol"
+  },
+  "Symbol Format": {
+    "screens": [
+      "CurrencyList"
+    ],
+    "text": "Symbol Format"
+  },
+  "Sync Complete": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Sync Complete"
+  },
+  "Sync Failed": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Sync Failed"
+  },
+  "Sync Now": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Sync Now"
+  },
+  "Sync failed, so the document cannot be matched to your accounts. %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "AppImport"
+    ],
+    "text": "Sync failed, so the document cannot be matched to your accounts. %@"
+  },
+  "Sync failed, so the transaction cannot be matched to your accounts. %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "AppImport"
+    ],
+    "text": "Sync failed, so the transaction cannot be matched to your accounts. %@"
+  },
+  "Synced %@": {
+    "comment": "Settings, under the email: when the last sync ran; the argument is a relative time such as '5 minutes ago'",
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "Sync"
+    ],
+    "text": "Synced %@"
+  },
+  "Synced just now": {
+    "comment": "Settings, under the email: the last sync was under a minute ago",
+    "screens": [
+      "Sync"
+    ],
+    "text": "Synced just now"
+  },
+  "Syncing your data…": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Syncing your data…"
+  },
+  "Syncing…": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Syncing…"
+  },
+  "TOTAL IN HOME CURRENCY": {
+    "screens": [
+      "AccountList"
+    ],
+    "text": "TOTAL IN HOME CURRENCY"
+  },
+  "Take Next Photo": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Take Next Photo"
+  },
+  "Take Photo": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Take Photo"
+  },
+  "Tap + to add your first attribute.": {
+    "screens": [
+      "AttributeList"
+    ],
+    "text": "Tap + to add your first attribute."
+  },
+  "Tap + to add your first category.": {
+    "screens": [
+      "CategoryList"
+    ],
+    "text": "Tap + to add your first category."
+  },
+  "Tap + to add your first currency.": {
+    "screens": [
+      "CurrencyList"
+    ],
+    "text": "Tap + to add your first currency."
+  },
+  "Tap + to add your first location.": {
+    "screens": [
+      "LocationList"
+    ],
+    "text": "Tap + to add your first location."
+  },
+  "Tap + to add your first payee.": {
+    "screens": [
+      "PayeeList"
+    ],
+    "text": "Tap + to add your first payee."
+  },
+  "Tap + to add your first project.": {
+    "screens": [
+      "ProjectList"
+    ],
+    "text": "Tap + to add your first project."
+  },
+  "Tap + to create a new template, or save an existing transaction as a template from the Transactions tab.": {
+    "screens": [
+      "TemplateList"
+    ],
+    "text": "Tap + to create a new template, or save an existing transaction as a template from the Transactions tab."
+  },
+  "Tap + to create a recurring transaction template.": {
+    "screens": [
+      "ScheduledList"
+    ],
+    "text": "Tap + to create a recurring transaction template."
+  },
+  "Tap + to create your first budget.": {
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "Tap + to create your first budget."
+  },
+  "Tap + to record your first transaction.": {
+    "screens": [
+      "Blotter"
+    ],
+    "text": "Tap + to record your first transaction."
+  },
+  "Tap to speak, or tap the text to type.": {
+    "comment": "Say It: under the microphone before listening",
+    "screens": [
+      "Import"
+    ],
+    "text": "Tap to speak, or tap the text to type."
+  },
+  "Template Name": {
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "Template Name"
+  },
+  "Template Saved": {
+    "screens": [
+      "Blotter"
+    ],
+    "text": "Template Saved"
+  },
+  "Templates": {
+    "screens": [
+      "Blotter",
+      "TemplateList"
+    ],
+    "text": "Templates"
+  },
+  "Terms of Use": {
+    "comment": "Link to the Terms of Use on the website",
+    "screens": [
+      "App"
+    ],
+    "text": "Terms of Use"
+  },
+  "Text": {
+    "screens": [
+      "AttributeList",
+      "CategoryList"
+    ],
+    "text": "Text"
+  },
+  "The account was not deleted. Check the connection and try again.": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "The account was not deleted. Check the connection and try again."
+  },
+  "The connection was interrupted. Try again.": {
+    "screens": [
+      "AppImport"
+    ],
+    "text": "The connection was interrupted. Try again."
+  },
+  "The database couldn't be updated for this version of the app. To keep your data safe, the app stays closed and nothing is synced.": {
+    "screens": [
+      "App"
+    ],
+    "text": "The database couldn't be updated for this version of the app. To keep your data safe, the app stays closed and nothing is synced."
+  },
+  "The document could not be read.": {
+    "comment": "Smart Import: the uploaded photo or file could not be read",
+    "screens": [
+      "AppImport"
+    ],
+    "text": "The document could not be read."
+  },
+  "The import failed. Try again.": {
+    "screens": [
+      "AppImport"
+    ],
+    "text": "The import failed. Try again."
+  },
+  "The operations do not match the statement's balances; some may be missing or misread.": {
+    "screens": [
+      "Import"
+    ],
+    "text": "The operations do not match the statement's balances; some may be missing or misread."
+  },
+  "The operations match the statement's balances.": {
+    "screens": [
+      "Import"
+    ],
+    "text": "The operations match the statement's balances."
+  },
+  "The photo could not be taken. Try again.": {
+    "screens": [
+      "Import"
+    ],
+    "text": "The photo could not be taken. Try again."
+  },
+  "The photos don't look like one receipt. Import each receipt on its own.": {
+    "comment": "Smart Import: several photos were uploaded as parts of one long receipt, but they show different receipts",
+    "screens": [
+      "AppImport"
+    ],
+    "text": "The photos don't look like one receipt. Import each receipt on its own."
+  },
+  "The secure sign-in window could not be opened.": {
+    "screens": [
+      "Auth"
+    ],
+    "text": "The secure sign-in window could not be opened."
+  },
+  "The server address in Settings → Sync is not valid.": {
+    "screens": [
+      "Import"
+    ],
+    "text": "The server address in Settings → Sync is not valid."
+  },
+  "The server could not import this device's data: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "AppSync"
+    ],
+    "text": "The server could not import this device's data: %@"
+  },
+  "The server did not accept the sign-in. Sign in again.": {
+    "screens": [
+      "AppSync"
+    ],
+    "text": "The server did not accept the sign-in. Sign in again."
+  },
+  "The server did not finish importing this device's data in time.": {
+    "screens": [
+      "AppSync"
+    ],
+    "text": "The server did not finish importing this device's data in time."
+  },
+  "The server didn't accept a change made on this device. Last synced: %@.": {
+    "comment": "Sync alert: a change was refused; the argument is a date and time, or 'never'",
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "Sync"
+    ],
+    "text": "The server didn't accept a change made on this device. Last synced: %@."
+  },
+  "The server failed (HTTP %lld). Try again later.": {
+    "placeholders": [
+      "%lld"
+    ],
+    "screens": [
+      "AppSync"
+    ],
+    "text": "The server failed (HTTP %lld). Try again later."
+  },
+  "The server rejected the request (HTTP %lld).": {
+    "placeholders": [
+      "%lld"
+    ],
+    "screens": [
+      "AppSync"
+    ],
+    "text": "The server rejected the request (HTTP %lld)."
+  },
+  "The server rejected the request (HTTP %lld): %@": {
+    "placeholders": [
+      "%1$lld",
+      "%2$@"
+    ],
+    "screens": [
+      "AppSync"
+    ],
+    "text": "The server rejected the request (HTTP %1$lld): %2$@"
+  },
+  "The server sent a response the app could not read.": {
+    "screens": [
+      "AppSync"
+    ],
+    "text": "The server sent a response the app could not read."
+  },
+  "The session could not be saved securely (Keychain error %d).": {
+    "placeholders": [
+      "%d"
+    ],
+    "screens": [
+      "Auth"
+    ],
+    "text": "The session could not be saved securely (Keychain error %d)."
+  },
+  "The sign-in response did not match this request. Please try again.": {
+    "screens": [
+      "Auth"
+    ],
+    "text": "The sign-in response did not match this request. Please try again."
+  },
+  "The sign-in response was not valid. Please try again.": {
+    "screens": [
+      "Auth"
+    ],
+    "text": "The sign-in response was not valid. Please try again."
+  },
+  "The sign-in response was not valid: %@.": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "Auth"
+    ],
+    "text": "The sign-in response was not valid: %@."
+  },
+  "The statement closes on the closing day; the payment is due on the payment day.": {
+    "comment": "Credit card account form: explains the closing and payment days",
+    "screens": [
+      "AccountEdit"
+    ],
+    "text": "The statement closes on the closing day; the payment is due on the payment day."
+  },
+  "The sync server could not be reached.": {
+    "screens": [
+      "AppSync"
+    ],
+    "text": "The sync server could not be reached."
+  },
+  "The sync tables are missing: the database migration has not run.": {
+    "screens": [
+      "AppSync"
+    ],
+    "text": "The sync tables are missing: the database migration has not run."
+  },
+  "The transaction is saved on this device and synced as usual.": {
+    "screens": [
+      "Import"
+    ],
+    "text": "The transaction is saved on this device and synced as usual."
+  },
+  "The transactions are saved on this device and synced as usual.": {
+    "screens": [
+      "Import"
+    ],
+    "text": "The transactions are saved on this device and synced as usual."
+  },
+  "The upload did not finish. Try again.": {
+    "comment": "Smart Import: sending the photo or file to the server did not complete",
+    "screens": [
+      "AppImport"
+    ],
+    "text": "The upload did not finish. Try again."
+  },
+  "The upload failed. Try again.": {
+    "comment": "Smart Import: the server could not accept the photo or file that was sent",
+    "screens": [
+      "AppImport"
+    ],
+    "text": "The upload failed. Try again."
+  },
+  "There are no market rates for this currency: add a rate in Settings → Exchange Rates.": {
+    "screens": [
+      "App"
+    ],
+    "text": "There are no market rates for this currency: add a rate in Settings → Exchange Rates."
+  },
+  "There are no market rates for this pair.": {
+    "screens": [
+      "ExchangeRateList"
+    ],
+    "text": "There are no market rates for this pair."
+  },
+  "There is no market rate for this date.": {
+    "screens": [
+      "ExchangeRateList"
+    ],
+    "text": "There is no market rate for this date."
+  },
+  "These photos don't look like parts of one receipt or one statement. Try again with clearer photos.": {
+    "comment": "Smart Import: several photos were uploaded, but they were not all recognized as the same kind of document (receipt or bank statement)",
+    "screens": [
+      "AppImport"
+    ],
+    "text": "These photos don't look like parts of one receipt or one statement. Try again with clearer photos."
+  },
+  "These screenshots are from different accounts. Import each account on its own.": {
+    "comment": "Smart Import: several screenshots of bank statements were uploaded, but they belong to different bank accounts",
+    "screens": [
+      "AppImport"
+    ],
+    "text": "These screenshots are from different accounts. Import each account on its own."
+  },
+  "These words don't describe a transaction. Say what you paid or received, how much, and from which account.": {
+    "comment": "Say It: the user's words describe no transaction",
+    "screens": [
+      "AppImport"
+    ],
+    "text": "These words don't describe a transaction. Say what you paid or received, how much, and from which account."
+  },
+  "This CSV file is larger than 10 MB.": {
+    "screens": [
+      "Import"
+    ],
+    "text": "This CSV file is larger than 10 MB."
+  },
+  "This Entry": {
+    "comment": "One period of a recurring budget, as opposed to every period",
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "This Entry"
+  },
+  "This PDF is larger than 50 MB.": {
+    "screens": [
+      "Import"
+    ],
+    "text": "This PDF is larger than 50 MB."
+  },
+  "This QIF file is larger than 10 MB.": {
+    "screens": [
+      "Import"
+    ],
+    "text": "This QIF file is larger than 10 MB."
+  },
+  "This account has been deleted.": {
+    "screens": [
+      "AppSync"
+    ],
+    "text": "This account has been deleted."
+  },
+  "This attribute is used by categories or transactions. Remove it from those first.": {
+    "screens": [
+      "AttributeList"
+    ],
+    "text": "This attribute is used by categories or transactions. Remove it from those first."
+  },
+  "This cannot be undone.": {
+    "screens": [
+      "Blotter"
+    ],
+    "text": "This cannot be undone."
+  },
+  "This cannot be undone. Running balances will be recalculated.": {
+    "screens": [
+      "Blotter"
+    ],
+    "text": "This cannot be undone. Running balances will be recalculated."
+  },
+  "This category has subcategories. Delete them first.": {
+    "screens": [
+      "CategoryList"
+    ],
+    "text": "This category has subcategories. Delete them first."
+  },
+  "This category is used by transactions.": {
+    "screens": [
+      "CategoryList"
+    ],
+    "text": "This category is used by transactions."
+  },
+  "This currency is used by %lld accounts. Remove the currency from those accounts first.": {
+    "placeholders": [
+      "%lld"
+    ],
+    "screens": [
+      "CurrencyList"
+    ],
+    "text": {
+      "one": "This currency is used by %lld account. Remove the currency from that account first.",
+      "other": "This currency is used by %lld accounts. Remove the currency from those accounts first."
+    }
+  },
+  "This document can't be imported yet.": {
+    "comment": "Smart Import: this kind of document is not supported by the server yet",
+    "screens": [
+      "AppImport"
+    ],
+    "text": "This document can't be imported yet."
+  },
+  "This document is too long to import at once: at most 20 pages, or about 150 statement lines.": {
+    "comment": "Smart Import: the uploaded file is too long",
+    "screens": [
+      "AppImport"
+    ],
+    "text": "This document is too long to import at once: at most 20 pages, or about 150 statement lines."
+  },
+  "This doesn't look like a receipt or a statement.": {
+    "comment": "Smart Import: the uploaded photo or file is not a receipt or a bank statement",
+    "screens": [
+      "AppImport"
+    ],
+    "text": "This doesn't look like a receipt or a statement."
+  },
+  "This file could not be read.": {
+    "screens": [
+      "Import"
+    ],
+    "text": "This file could not be read."
+  },
+  "This file has several accounts. Import each account on its own.": {
+    "comment": "Smart Import: a QIF file was uploaded that holds the transactions of more than one account",
+    "screens": [
+      "AppImport"
+    ],
+    "text": "This file has several accounts. Import each account on its own."
+  },
+  "This image could not be read.": {
+    "screens": [
+      "Import"
+    ],
+    "text": "This image could not be read."
+  },
+  "This kind of file cannot be imported.": {
+    "screens": [
+      "Import"
+    ],
+    "text": "This kind of file cannot be imported."
+  },
+  "This payee is used by transactions. Remove it from those transactions first.": {
+    "screens": [
+      "PayeeList"
+    ],
+    "text": "This payee is used by transactions. Remove it from those transactions first."
+  },
+  "This project is used by transactions. Remove it from those transactions first.": {
+    "screens": [
+      "ProjectList"
+    ],
+    "text": "This project is used by transactions. Remove it from those transactions first."
+  },
+  "This statement has too many operations to import at once: %lld. The limit is %lld.": {
+    "comment": "Smart Import: a bank statement with more lines (operations) than one import takes; the first number is its lines, the second the most one import takes",
+    "placeholders": [
+      "%1$lld",
+      "%2$lld"
+    ],
+    "screens": [
+      "AppImport"
+    ],
+    "text": "This statement has too many operations to import at once: %1$lld. The limit is %2$lld."
+  },
+  "This will mark the selected transactions as cleared.": {
+    "screens": [
+      "Blotter"
+    ],
+    "text": "This will mark the selected transactions as cleared."
+  },
+  "This will mark the selected transactions as reconciled.": {
+    "screens": [
+      "Blotter"
+    ],
+    "text": "This will mark the selected transactions as reconciled."
+  },
+  "This will permanently delete this scheduled transaction template.": {
+    "screens": [
+      "ScheduledList",
+      "TransactionEdit"
+    ],
+    "text": "This will permanently delete this scheduled transaction template."
+  },
+  "This will permanently delete this template.": {
+    "screens": [
+      "TemplateList",
+      "TransactionEdit"
+    ],
+    "text": "This will permanently delete this template."
+  },
+  "This will repair account balances and system entities.": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "This will repair account balances and system entities."
+  },
+  "To": {
+    "comment": "End of a date range.",
+    "screens": [
+      "Filter",
+      "Settings"
+    ],
+    "text": "To"
+  },
+  "To Account": {
+    "screens": [
+      "Form"
+    ],
+    "text": "To Account"
+  },
+  "To Currency": {
+    "screens": [
+      "ExchangeRateList"
+    ],
+    "text": "To Currency"
+  },
+  "Today": {
+    "screens": [
+      "AppCore",
+      "BudgetList"
+    ],
+    "text": "Today"
+  },
+  "Tomorrow": {
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Tomorrow"
+  },
+  "Total": {
+    "screens": [
+      "Reports"
+    ],
+    "text": "Total"
+  },
+  "Totals use market rates automatically. Tap + to use your own rates for a pair.": {
+    "screens": [
+      "ExchangeRateList"
+    ],
+    "text": "Totals use market rates automatically. Tap + to use your own rates for a pair."
+  },
+  "Transaction": {
+    "screens": [
+      "Blotter"
+    ],
+    "text": "Transaction"
+  },
+  "Transaction Form": {
+    "comment": "Settings section: what the transaction and transfer forms show and which account they start with",
+    "screens": [
+      "Settings"
+    ],
+    "text": "Transaction Form"
+  },
+  "Transaction Total": {
+    "screens": [
+      "Blotter"
+    ],
+    "text": "Transaction Total"
+  },
+  "Transaction Total: %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "Blotter"
+    ],
+    "text": "Transaction Total: %@"
+  },
+  "Transaction Total: Set home currency": {
+    "screens": [
+      "Blotter"
+    ],
+    "text": "Transaction Total: Set home currency"
+  },
+  "Transaction saved as a reusable template.": {
+    "screens": [
+      "Blotter"
+    ],
+    "text": "Transaction saved as a reusable template."
+  },
+  "Transactions": {
+    "screens": [
+      "App",
+      "Blotter"
+    ],
+    "text": "Transactions"
+  },
+  "Transfer": {
+    "comment": "A money transfer between two accounts (noun).",
+    "screens": [
+      "AppKit",
+      "Blotter",
+      "Import",
+      "TransactionEdit"
+    ],
+    "text": "Transfer"
+  },
+  "Transfer from %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "Import"
+    ],
+    "text": "Transfer from %@"
+  },
+  "Transfer to %@": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "Import"
+    ],
+    "text": "Transfer to %@"
+  },
+  "Try Again": {
+    "screens": [
+      "Auth",
+      "Import"
+    ],
+    "text": "Try Again"
+  },
+  "Try Another Document": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Try Another Document"
+  },
+  "Try adjusting your filters.": {
+    "screens": [
+      "Blotter"
+    ],
+    "text": "Try adjusting your filters."
+  },
+  "Type": {
+    "screens": [
+      "AttributeList",
+      "CategoryList"
+    ],
+    "text": "Type"
+  },
+  "Type cannot be changed while attribute is in use.": {
+    "screens": [
+      "AttributeList"
+    ],
+    "text": "Type cannot be changed while attribute is in use."
+  },
+  "Unable to save category. Try again.": {
+    "screens": [
+      "CategoryList"
+    ],
+    "text": "Unable to save category. Try again."
+  },
+  "Unchecked operations are not saved. Operations that look like transactions you already have start unchecked.": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Unchecked operations are not saved. Operations that look like transactions you already have start unchecked."
+  },
+  "Understanding your words…": {
+    "comment": "Say It: the server is reading what the user said",
+    "screens": [
+      "Import"
+    ],
+    "text": "Understanding your words…"
+  },
+  "Unknown": {
+    "screens": [
+      "AttributeList"
+    ],
+    "text": "Unknown"
+  },
+  "Unknown error": {
+    "screens": [
+      "Auth"
+    ],
+    "text": "Unknown error"
+  },
+  "Unreconciled": {
+    "screens": [
+      "Models"
+    ],
+    "text": "Unreconciled"
+  },
+  "Unsplit": {
+    "comment": "Splits: the part of the transaction amount not yet assigned to any split",
+    "screens": [
+      "TransactionEdit"
+    ],
+    "text": "Unsplit"
+  },
+  "Update This Transaction": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Update This Transaction"
+  },
+  "Uploading…": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Uploading…"
+  },
+  "Values": {
+    "screens": [
+      "AttributeList"
+    ],
+    "text": "Values"
+  },
+  "Waiting for server restore…": {
+    "screens": [
+      "AppSync"
+    ],
+    "text": "Waiting for server restore…"
+  },
+  "Waiting to be read…": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Waiting to be read…"
+  },
+  "Week": {
+    "comment": "Budget list filter: this week",
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "Week"
+  },
+  "Weekly": {
+    "screens": [
+      "BudgetList",
+      "Pickers"
+    ],
+    "text": "Weekly"
+  },
+  "When off, this account's transactions are left out of totals and reports.": {
+    "comment": "Account form footer: what Include in Totals does",
+    "screens": [
+      "AccountEdit"
+    ],
+    "text": "When off, this account's transactions are left out of totals and reports."
+  },
+  "Working…": {
+    "screens": [
+      "Import"
+    ],
+    "text": "Working…"
+  },
+  "Year": {
+    "comment": "Budget list filter: this year",
+    "screens": [
+      "BudgetList"
+    ],
+    "text": "Year"
+  },
+  "Yes": {
+    "screens": [
+      "Models",
+      "Settings"
+    ],
+    "text": "Yes"
+  },
+  "Yesterday": {
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Yesterday"
+  },
+  "You manage the pairs below: totals use only your rates for them, never market rates. Delete a pair's rates to use market rates again.": {
+    "screens": [
+      "ExchangeRateList"
+    ],
+    "text": "You manage the pairs below: totals use only your rates for them, never market rates. Delete a pair's rates to use market rates again."
+  },
+  "You manage this pair's rates: add one on or before that date in Settings → Exchange Rates.": {
+    "screens": [
+      "App"
+    ],
+    "text": "You manage this pair's rates: add one on or before that date in Settings → Exchange Rates."
+  },
+  "You've reached this month's limit for importing documents. Try again next month.": {
+    "comment": "Smart Import: the user started the most imports allowed in one month",
+    "screens": [
+      "AppImport"
+    ],
+    "text": "You've reached this month's limit for importing documents. Try again next month."
+  },
+  "You've reached today's limit for Say It. Try again tomorrow.": {
+    "comment": "Say It: the user sent the most descriptions allowed in one day",
+    "screens": [
+      "AppImport"
+    ],
+    "text": "You've reached today's limit for Say It. Try again tomorrow."
+  },
+  "You've reached today's limit for importing documents. Try again tomorrow.": {
+    "comment": "Smart Import: the user started the most imports allowed in one day",
+    "screens": [
+      "AppImport"
+    ],
+    "text": "You've reached today's limit for importing documents. Try again tomorrow."
+  },
+  "Your data has been imported successfully.": {
+    "screens": [
+      "Settings"
+    ],
+    "text": "Your data has been imported successfully."
+  },
+  "[Custom: %@]": {
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "AppCore"
+    ],
+    "text": "[Custom: %@]"
+  },
+  "category.alcohol": {
+    "comment": "Default expense category group: alcoholic drinks and tobacco",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Alcohol & Tobacco"
+  },
+  "category.alcohol.alcohol": {
+    "comment": "Default expense category: alcoholic drinks",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Alcohol"
+  },
+  "category.alcohol.tobacco": {
+    "comment": "Default expense category: cigarettes and other tobacco or vaping products",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Tobacco"
+  },
+  "category.education": {
+    "comment": "Default expense category group: learning and schooling",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Education"
+  },
+  "category.education.supplies": {
+    "comment": "Default expense category: textbooks and school supplies",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Books & Supplies"
+  },
+  "category.education.tuition": {
+    "comment": "Default expense category: school or university fees and paid courses",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Tuition & Courses"
+  },
+  "category.entertainment": {
+    "comment": "Default expense category group: leisure and fun",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Entertainment"
+  },
+  "category.entertainment.events": {
+    "comment": "Default expense category: cinema, concerts, theatre and other tickets",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Events & Tickets"
+  },
+  "category.entertainment.hobbies": {
+    "comment": "Default expense category: spending on hobbies, books and games",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Hobbies"
+  },
+  "category.entertainment.subscriptions": {
+    "comment": "Default expense category: recurring subscriptions such as streaming services and apps",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Subscriptions"
+  },
+  "category.family": {
+    "comment": "Default expense category group: children and pets",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Family & Pets"
+  },
+  "category.family.childcare": {
+    "comment": "Default expense category: nursery, babysitters and day care",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Childcare"
+  },
+  "category.family.kids": {
+    "comment": "Default expense category: children's clubs, classes and outings",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Kids' Activities"
+  },
+  "category.family.pets": {
+    "comment": "Default expense category: pet food, vet and pet supplies",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Pets"
+  },
+  "category.finance": {
+    "comment": "Default expense category group: money paid to banks, insurers and the state",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Finance"
+  },
+  "category.finance.fees": {
+    "comment": "Default expense category: bank charges and interest paid on loans or cards",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Bank Fees & Interest"
+  },
+  "category.finance.fines": {
+    "comment": "Default expense category: penalties such as parking or speeding fines",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Fines"
+  },
+  "category.finance.insurance": {
+    "comment": "Default expense category: insurance premiums of every kind",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Insurance"
+  },
+  "category.finance.taxes": {
+    "comment": "Default expense category: taxes paid",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Taxes"
+  },
+  "category.food": {
+    "comment": "Default expense category group: food and eating out",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Food"
+  },
+  "category.food.groceries": {
+    "comment": "Default expense category: food and everyday goods from a supermarket",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Groceries"
+  },
+  "category.food.restaurants": {
+    "comment": "Default expense category: eating and drinking out",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Restaurants & Cafés"
+  },
+  "category.food.takeaway": {
+    "comment": "Default expense category: ready meals taken away or delivered home",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Takeaway & Delivery"
+  },
+  "category.gifts": {
+    "comment": "Default expense category group: money given to others",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Gifts & Donations"
+  },
+  "category.gifts.charity": {
+    "comment": "Default expense category: donations to charities",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Charity"
+  },
+  "category.gifts.gifts": {
+    "comment": "Default expense category: presents bought for others. Must differ from the income category 'Gifts Received'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Gifts"
+  },
+  "category.health": {
+    "comment": "Default expense category group: health, body care and fitness",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Health & Personal Care"
+  },
+  "category.health.beauty": {
+    "comment": "Default expense category: hairdresser, cosmetics and beauty treatments",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Hair & Beauty"
+  },
+  "category.health.fitness": {
+    "comment": "Default expense category: gym membership, sports classes and equipment",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Sport & Fitness"
+  },
+  "category.health.medical": {
+    "comment": "Default expense category: doctors, dentists and medical treatment",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Medical"
+  },
+  "category.health.pharmacy": {
+    "comment": "Default expense category: medicines bought at a pharmacy",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Pharmacy"
+  },
+  "category.housing": {
+    "comment": "Default expense category group: the home and its running costs",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Housing"
+  },
+  "category.housing.household": {
+    "comment": "Default expense category: home repairs, furniture and household goods",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Repairs & Household"
+  },
+  "category.housing.internet": {
+    "comment": "Default expense category: home internet and mobile phone bills",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Internet & Phone"
+  },
+  "category.housing.mortgage": {
+    "comment": "Default expense category: mortgage payments for the home",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Mortgage"
+  },
+  "category.housing.rent": {
+    "comment": "Default expense category: rent paid for the home",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Rent"
+  },
+  "category.housing.utilities": {
+    "comment": "Default expense category: electricity, gas, heating and water bills together",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Utilities"
+  },
+  "category.income": {
+    "comment": "Default income category group: every kind of money received. Must differ from 'Rental Income'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Income"
+  },
+  "category.income.bonus": {
+    "comment": "Default income category: a bonus from an employer",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Bonus"
+  },
+  "category.income.freelance": {
+    "comment": "Default income category: earnings from self-employment or one's own business",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Freelance & Business"
+  },
+  "category.income.gifts": {
+    "comment": "Default income category: money received as a gift",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Gifts Received"
+  },
+  "category.income.investments": {
+    "comment": "Default income category: interest received and dividends from investments",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Interest & Dividends"
+  },
+  "category.income.refunds": {
+    "comment": "Default income category: money returned for a purchase",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Refunds"
+  },
+  "category.income.rental": {
+    "comment": "Default income category: rent received from tenants",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Rental Income"
+  },
+  "category.income.salary": {
+    "comment": "Default income category: wages from an employer",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Salary"
+  },
+  "category.shopping": {
+    "comment": "Default expense category group: buying personal goods",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Shopping"
+  },
+  "category.shopping.clothing": {
+    "comment": "Default expense category: clothes and footwear",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Clothing & Shoes"
+  },
+  "category.shopping.electronics": {
+    "comment": "Default expense category: phones, computers and other devices",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Electronics"
+  },
+  "category.transport": {
+    "comment": "Default expense category group: getting around, by car or public transport",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Transport"
+  },
+  "category.transport.car": {
+    "comment": "Default expense category: car servicing, repairs and parts",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Car Service & Repairs"
+  },
+  "category.transport.fuel": {
+    "comment": "Default expense category: petrol, diesel or charging for a car",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Fuel"
+  },
+  "category.transport.parking": {
+    "comment": "Default expense category: parking fees and road tolls",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Parking & Tolls"
+  },
+  "category.transport.public": {
+    "comment": "Default expense category: bus, metro, local train and taxi fares",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Public Transport & Taxi"
+  },
+  "category.travel": {
+    "comment": "Default expense category group: trips and holidays",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Travel"
+  },
+  "category.travel.bookings": {
+    "comment": "Default expense category: flights, long-distance trains and hotels booked for a trip. Must differ from the 'Transport' group and from 'Events & Tickets'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Tickets & Bookings"
+  },
+  "category.travel.holiday": {
+    "comment": "Default expense category: money spent while on holiday",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "Holiday Spending"
+  },
+  "day": {
+    "comment": "Recurrence: the first day of the month",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "day"
+  },
+  "first": {
+    "comment": "Recurrence: the first Monday of the month",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "first"
+  },
+  "fourth": {
+    "comment": "Recurrence: the fourth Monday of the month",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "fourth"
+  },
+  "home currency": {
+    "screens": [
+      "AccountList"
+    ],
+    "text": "home currency"
+  },
+  "last": {
+    "comment": "Recurrence: the last Monday of the month",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "last"
+  },
+  "never": {
+    "comment": "Sync alert: the device has never synced",
+    "screens": [
+      "Sync"
+    ],
+    "text": "never"
+  },
+  "on the first Friday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the first Friday"
+  },
+  "on the first Monday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the first Monday"
+  },
+  "on the first Saturday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the first Saturday"
+  },
+  "on the first Sunday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the first Sunday"
+  },
+  "on the first Thursday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the first Thursday"
+  },
+  "on the first Tuesday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the first Tuesday"
+  },
+  "on the first Wednesday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the first Wednesday"
+  },
+  "on the first day": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the first day"
+  },
+  "on the first weekday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the first weekday"
+  },
+  "on the first weekend day": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the first weekend day"
+  },
+  "on the fourth Friday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the fourth Friday"
+  },
+  "on the fourth Monday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the fourth Monday"
+  },
+  "on the fourth Saturday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the fourth Saturday"
+  },
+  "on the fourth Sunday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the fourth Sunday"
+  },
+  "on the fourth Thursday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the fourth Thursday"
+  },
+  "on the fourth Tuesday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the fourth Tuesday"
+  },
+  "on the fourth Wednesday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the fourth Wednesday"
+  },
+  "on the fourth day": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the fourth day"
+  },
+  "on the fourth weekday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the fourth weekday"
+  },
+  "on the fourth weekend day": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the fourth weekend day"
+  },
+  "on the last Friday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the last Friday"
+  },
+  "on the last Monday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the last Monday"
+  },
+  "on the last Saturday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the last Saturday"
+  },
+  "on the last Sunday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the last Sunday"
+  },
+  "on the last Thursday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the last Thursday"
+  },
+  "on the last Tuesday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the last Tuesday"
+  },
+  "on the last Wednesday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the last Wednesday"
+  },
+  "on the last day": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the last day"
+  },
+  "on the last weekday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the last weekday"
+  },
+  "on the last weekend day": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the last weekend day"
+  },
+  "on the second Friday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the second Friday"
+  },
+  "on the second Monday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the second Monday"
+  },
+  "on the second Saturday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the second Saturday"
+  },
+  "on the second Sunday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the second Sunday"
+  },
+  "on the second Thursday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the second Thursday"
+  },
+  "on the second Tuesday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the second Tuesday"
+  },
+  "on the second Wednesday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the second Wednesday"
+  },
+  "on the second day": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the second day"
+  },
+  "on the second weekday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the second weekday"
+  },
+  "on the second weekend day": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the second weekend day"
+  },
+  "on the third Friday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the third Friday"
+  },
+  "on the third Monday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the third Monday"
+  },
+  "on the third Saturday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the third Saturday"
+  },
+  "on the third Sunday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the third Sunday"
+  },
+  "on the third Thursday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the third Thursday"
+  },
+  "on the third Tuesday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the third Tuesday"
+  },
+  "on the third Wednesday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the third Wednesday"
+  },
+  "on the third day": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the third day"
+  },
+  "on the third weekday": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the third weekday"
+  },
+  "on the third weekend day": {
+    "comment": "Recurrence: follows 'Every month', as in 'Every month on the first Monday'",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "on the third weekend day"
+  },
+  "recurrence.monthlyOnDay": {
+    "comment": "Recurrence: 'Every month' 'on the first Monday'",
+    "placeholders": [
+      "%1$@",
+      "%2$@"
+    ],
+    "screens": [
+      "AppCore"
+    ],
+    "text": "%1$@ %2$@"
+  },
+  "second": {
+    "comment": "Recurrence: the second Monday of the month",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "second"
+  },
+  "third": {
+    "comment": "Recurrence: the third Monday of the month",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "third"
+  },
+  "unknown date": {
+    "screens": [
+      "App"
+    ],
+    "text": "unknown date"
+  },
+  "via %@": {
+    "comment": "Under a currency in the totals breakdown: the currencies its rate to the home currency goes through, e.g. \"via GBP\"",
+    "placeholders": [
+      "%@"
+    ],
+    "screens": [
+      "AccountList"
+    ],
+    "text": "via %@"
+  },
+  "weekday": {
+    "comment": "Recurrence: the first weekday of the month",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "weekday"
+  },
+  "weekend day": {
+    "comment": "Recurrence: the first weekend day of the month",
+    "screens": [
+      "AppCore"
+    ],
+    "text": "weekend day"
+  }
+}

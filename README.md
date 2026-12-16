@@ -88,7 +88,7 @@ Every item on the [original feature list](https://github.com/dsolonenko/financis
 | Automatic daily backups | **New:** changes sync as you make them, and you can save a backup file at any time |
 | QIF and CSV import and export | Import from QIF and CSV, export to CSV |
 
-The app speaks English and 19 more languages.
+The app speaks English and 19 more languages, and you can [help translate it](#help-translate-financisto).
 
 ### Bring your Android history with you
 
@@ -122,5 +122,31 @@ Download the app, sign in, then import your Android backup or add your first acc
 </details>
 
 Questions and ideas are welcome at [support@financisto.app](mailto:support@financisto.app), and there is more help on the [support page](https://financisto.app/support). With thanks to Denis Solonenko and everyone who contributed to the original Financisto.
+
+## Help translate Financisto
+
+The text of the app, in every language it ships, is in this repo. Anyone can correct a translation or add a language, and accepted changes go into the app. Most of the text starts as a machine draft, so you may well find mistakes. Please fix them.
+
+You don't need to be a programmer: most fixes change one line, and you can make them in the GitHub web editor. [CONTRIBUTING.md](CONTRIBUTING.md) shows how.
+
+| Path | What it is |
+| :--- | :--- |
+| [`source/`](source) | The English text, with notes for translators. Generated from the app, so don't edit it |
+| [`translations/<language>/`](translations) | The translations, in files named like those in `source/` |
+| [`glossary/<language>.json`](glossary) | Each language's style and finance terms |
+| [`languages.json`](languages.json) | Each language's code, names and plural forms |
+| [`tools/`](tools) | Python tools, run with [uv](https://docs.astral.sh/uv/) |
+
+To check your change:
+
+```bash
+uv run tools/validate.py
+```
+
+### Licence
+
+The [MIT licence](LICENSE) covers the app text and translations (`source/`, `translations/`, `glossary/`, `languages.json`), and the tools and their tests (`tools/`, `tests/`).
+
+It doesn't cover the images in `images/`, the Financisto name and logo, or the app itself, whose code isn't here.
 
 <sub>Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc. App Store is a service mark of Apple Inc.</sub>

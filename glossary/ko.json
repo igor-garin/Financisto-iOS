@@ -1,0 +1,150 @@
+{
+  "style": "Polite formal 합쇼체 as in Apple's Korean iOS: messages end in -습니다, instructions in -하십시오, and buttons and titles are short nouns (저장, 삭제, 편집). Avoid pronouns; after a placeholder use paired particles such as 을(를) and (으)로.",
+  "terms": {
+    "account": {
+      "note": "A place money is kept: bank account, card, cash, and so on",
+      "translation": "계좌"
+    },
+    "assets": {
+      "translation": "자산"
+    },
+    "attribute": {
+      "note": "A custom field the user adds to a category",
+      "translation": "속성"
+    },
+    "backup": {
+      "note": "Noun: a saved copy of the user's data",
+      "translation": "백업"
+    },
+    "balance": {
+      "note": "The amount in an account",
+      "translation": "잔액"
+    },
+    "budget": {
+      "note": "A spending limit for a period",
+      "translation": "예산"
+    },
+    "card issuer": {
+      "note": "The card's brand, such as Visa or Mastercard",
+      "translation": "카드 브랜드"
+    },
+    "cash": {
+      "translation": "현금"
+    },
+    "category": {
+      "note": "Spending or income group, may be nested",
+      "translation": "카테고리"
+    },
+    "cleared": {
+      "note": "Transaction status: the bank has processed it",
+      "translation": "처리됨"
+    },
+    "credit card": {
+      "translation": "신용카드"
+    },
+    "credit limit": {
+      "translation": "신용 한도"
+    },
+    "currency": {
+      "translation": "통화"
+    },
+    "debit card": {
+      "translation": "체크카드"
+    },
+    "exchange rate": {
+      "translation": "환율"
+    },
+    "expense": {
+      "translation": "지출"
+    },
+    "filter": {
+      "translation": "필터"
+    },
+    "income": {
+      "translation": "수입"
+    },
+    "liabilities": {
+      "translation": "부채"
+    },
+    "location": {
+      "note": "Where a transaction happened",
+      "translation": "장소"
+    },
+    "net worth": {
+      "note": "Assets minus liabilities",
+      "translation": "순자산"
+    },
+    "opening balance": {
+      "note": "The amount an account starts with",
+      "translation": "초기 잔액"
+    },
+    "payee": {
+      "note": "Who was paid, or who paid the user",
+      "translation": "거래처"
+    },
+    "pending": {
+      "note": "Transaction status: not yet processed",
+      "translation": "대기 중"
+    },
+    "project": {
+      "note": "A user-defined tag that groups transactions across categories",
+      "translation": "프로젝트"
+    },
+    "receipt": {
+      "note": "Proof of a purchase, from a shop",
+      "translation": "영수증"
+    },
+    "reconcile": {
+      "note": "Verb: confirm a transaction against the bank's statement",
+      "translation": "대조"
+    },
+    "reconciled": {
+      "note": "Transaction status: confirmed against a statement",
+      "translation": "대조됨"
+    },
+    "recurring": {
+      "note": "Adjective: repeating on a schedule",
+      "translation": "반복"
+    },
+    "report": {
+      "note": "A chart or summary of spending",
+      "translation": "보고서"
+    },
+    "restore": {
+      "note": "Verb: bring data back from a backup",
+      "translation": "복원"
+    },
+    "scheduled": {
+      "note": "Adjective: a transaction set to happen at a future date",
+      "translation": "예약"
+    },
+    "split": {
+      "note": "Noun: one transaction divided across several categories",
+      "translation": "분할"
+    },
+    "statement": {
+      "note": "A document from the bank listing transactions",
+      "translation": "거래내역서"
+    },
+    "sync": {
+      "note": "Keeping data the same across the user's devices",
+      "translation": "동기화"
+    },
+    "template": {
+      "note": "A saved transaction to reuse",
+      "translation": "템플릿"
+    },
+    "transaction": {
+      "note": "One recorded money movement",
+      "translation": "거래"
+    },
+    "transfer": {
+      "note": "Noun: money moved between two of the user's own accounts",
+      "translation": "이체"
+    },
+    "unreconciled": {
+      "note": "Transaction status: not yet confirmed",
+      "translation": "대조 안 됨"
+    }
+  }
+}

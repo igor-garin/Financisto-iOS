@@ -1,0 +1,4147 @@
+{
+  "%@ (Active)": {
+    "source": "%@ (Active)",
+    "status": "machine",
+    "text": "%@（已启用）"
+  },
+  "%@ and %lld more": {
+    "source": {
+      "one": "%1$@ and %2$lld more",
+      "other": "%1$@ and %2$lld more"
+    },
+    "status": "machine",
+    "text": {
+      "other": "%1$@ 及另外 %2$lld 项"
+    }
+  },
+  "%@ for %lld times": {
+    "source": {
+      "one": "%1$@ for %2$lld time",
+      "other": "%1$@ for %2$lld times"
+    },
+    "status": "machine",
+    "text": {
+      "other": "%1$@，共 %2$lld 次"
+    }
+  },
+  "%@ is in another currency.": {
+    "source": "%@ is in another currency.",
+    "status": "machine",
+    "text": "%@ 使用其他货币。"
+  },
+  "%@ is not one of your accounts.": {
+    "source": "%@ is not one of your accounts.",
+    "status": "machine",
+    "text": "%@ 不是您的账户。"
+  },
+  "%@ on %@": {
+    "source": "%1$@ on %2$@",
+    "status": "machine",
+    "text": "%1$@：%2$@"
+  },
+  "%@ on day %lld": {
+    "source": "%1$@ on day %2$lld",
+    "status": "machine",
+    "text": "%1$@的 %2$lld 日"
+  },
+  "%@ until %@": {
+    "source": "%1$@ until %2$@",
+    "status": "machine",
+    "text": "%1$@，直到 %2$@"
+  },
+  "%@. The backup file may be corrupted or from an incompatible version.": {
+    "source": "%@. The backup file may be corrupted or from an incompatible version.",
+    "status": "machine",
+    "text": "%@。备份文件可能已损坏或来自不兼容的版本。"
+  },
+  "%lld items": {
+    "source": {
+      "one": "%lld item",
+      "other": "%lld items"
+    },
+    "status": "machine",
+    "text": {
+      "other": "%lld 个条目"
+    }
+  },
+  "%lld of %lld Selected": {
+    "source": "%1$lld of %2$lld Selected",
+    "status": "machine",
+    "text": "已选择 %1$lld/%2$lld"
+  },
+  "%lld of %lld entities": {
+    "source": "%1$lld of %2$lld entities",
+    "status": "machine",
+    "text": "%1$lld/%2$lld 类数据"
+  },
+  "%lld selected": {
+    "source": {
+      "one": "%lld selected",
+      "other": "%lld selected"
+    },
+    "status": "machine",
+    "text": {
+      "other": "已选择 %lld 项"
+    }
+  },
+  "A photo could not be read.": {
+    "source": "A photo could not be read.",
+    "status": "machine",
+    "text": "无法读取照片。"
+  },
+  "A queued change names a table that does not sync: %@.": {
+    "source": "A queued change names a table that does not sync: %@.",
+    "status": "machine",
+    "text": "队列中的更改涉及不同步的表：%@。"
+  },
+  "A receipt or a statement from Files: PDF, CSV, QIF, JPEG, PNG or HEIC.": {
+    "source": "A receipt or a statement from Files: PDF, CSV, QIF, JPEG, PNG or HEIC.",
+    "status": "machine",
+    "text": "来自“文件”的收据或对账单：PDF、CSV、QIF、JPEG、PNG 或 HEIC。"
+  },
+  "A statement can't be imported from several photos. Import it as one PDF or one screenshot.": {
+    "source": "A statement can't be imported from several photos. Import it as one PDF or one screenshot.",
+    "status": "machine",
+    "text": "无法从多张照片导入对账单。请将其作为一个 PDF 或一张截屏导入。"
+  },
+  "A subcategory has its parent's type.": {
+    "source": "A subcategory has its parent's type.",
+    "status": "machine",
+    "text": "子分类的类型与其上级相同。"
+  },
+  "A transaction with the same amount is already entered. Updating it gives it this receipt's account, payee, date and categories; its amount stays.": {
+    "source": "A transaction with the same amount is already entered. Updating it gives it this receipt's account, payee, date and categories; its amount stays.",
+    "status": "machine",
+    "text": "已录入一笔金额相同的交易。更新后，它将采用这张收据的账户、交易对方、日期和分类；金额不变。"
+  },
+  "A transfer needs another account.": {
+    "source": "A transfer needs another account.",
+    "status": "machine",
+    "text": "转账需要另一个账户。"
+  },
+  "ALL %@ ACCOUNTS": {
+    "source": "ALL %@ ACCOUNTS",
+    "status": "machine",
+    "text": "所有 %@ 账户"
+  },
+  "ALL %@ TRANSACTIONS": {
+    "source": "ALL %@ TRANSACTIONS",
+    "status": "machine",
+    "text": "所有 %@ 交易"
+  },
+  "Account": {
+    "source": "Account",
+    "status": "machine",
+    "text": "账户"
+  },
+  "Account Currency": {
+    "source": "Account Currency",
+    "status": "machine",
+    "text": "账户货币"
+  },
+  "Account Name": {
+    "source": "Account Name",
+    "status": "machine",
+    "text": "账户名称"
+  },
+  "Account Type": {
+    "source": "Account Type",
+    "status": "machine",
+    "text": "账户类型"
+  },
+  "Account name is required": {
+    "source": "Account name is required",
+    "status": "machine",
+    "text": "账户名称为必填项"
+  },
+  "Account type: %@": {
+    "source": "Account type: %@",
+    "status": "machine",
+    "text": "账户类型：%@"
+  },
+  "Accounts": {
+    "source": "Accounts",
+    "status": "machine",
+    "text": "账户"
+  },
+  "Activate": {
+    "source": "Activate",
+    "status": "machine",
+    "text": "启用"
+  },
+  "Active": {
+    "source": "Active",
+    "status": "machine",
+    "text": "已启用"
+  },
+  "Add Account": {
+    "source": "Add Account",
+    "status": "machine",
+    "text": "添加账户"
+  },
+  "Add Attribute": {
+    "source": "Add Attribute",
+    "status": "machine",
+    "text": "添加属性"
+  },
+  "Add Budget": {
+    "source": "Add Budget",
+    "status": "machine",
+    "text": "添加预算"
+  },
+  "Add Category": {
+    "source": "Add Category",
+    "status": "machine",
+    "text": "添加分类"
+  },
+  "Add Currency": {
+    "source": "Add Currency",
+    "status": "machine",
+    "text": "添加货币"
+  },
+  "Add Exchange Rate": {
+    "source": "Add Exchange Rate",
+    "status": "machine",
+    "text": "添加汇率"
+  },
+  "Add Location": {
+    "source": "Add Location",
+    "status": "machine",
+    "text": "添加地点"
+  },
+  "Add Payee": {
+    "source": "Add Payee",
+    "status": "machine",
+    "text": "添加交易对方"
+  },
+  "Add Project": {
+    "source": "Add Project",
+    "status": "machine",
+    "text": "添加项目"
+  },
+  "Add Split": {
+    "source": "Add Split",
+    "status": "machine",
+    "text": "添加拆分项"
+  },
+  "Add Subcategory": {
+    "source": "Add Subcategory",
+    "status": "machine",
+    "text": "添加子分类"
+  },
+  "Add Template": {
+    "source": "Add Template",
+    "status": "machine",
+    "text": "添加模板"
+  },
+  "Add Transaction": {
+    "source": "Add Transaction",
+    "status": "machine",
+    "text": "添加交易"
+  },
+  "Add as New": {
+    "source": "Add as New",
+    "status": "machine",
+    "text": "添加为新交易"
+  },
+  "Add value": {
+    "source": "Add value",
+    "status": "machine",
+    "text": "添加值"
+  },
+  "Add…": {
+    "source": "Add…",
+    "status": "machine",
+    "text": "添加…"
+  },
+  "Adjust": {
+    "source": "Adjust",
+    "status": "machine",
+    "text": "调整"
+  },
+  "Adjust Amount": {
+    "source": "Adjust Amount",
+    "status": "machine",
+    "text": "调整金额"
+  },
+  "Adjust Evenly": {
+    "source": "Adjust Evenly",
+    "status": "machine",
+    "text": "平均调整"
+  },
+  "Adjust Last": {
+    "source": "Adjust Last",
+    "status": "machine",
+    "text": "调整最后一项"
+  },
+  "After %lld times": {
+    "source": {
+      "one": "After %lld time",
+      "other": "After %lld times"
+    },
+    "status": "machine",
+    "text": {
+      "other": "%lld 次后"
+    }
+  },
+  "After N Times": {
+    "source": "After N Times",
+    "status": "machine",
+    "text": "N 次后"
+  },
+  "After N times": {
+    "source": "After N times",
+    "status": "machine",
+    "text": "N 次后"
+  },
+  "All Categories": {
+    "source": "All Categories",
+    "status": "machine",
+    "text": "所有分类"
+  },
+  "All Entries": {
+    "source": "All Entries",
+    "status": "machine",
+    "text": "所有周期"
+  },
+  "All Projects": {
+    "source": "All Projects",
+    "status": "machine",
+    "text": "所有项目"
+  },
+  "Allow": {
+    "source": "Allow",
+    "status": "machine",
+    "text": "允许"
+  },
+  "Already Entered?": {
+    "source": "Already Entered?",
+    "status": "machine",
+    "text": "已录入？"
+  },
+  "Already entered: %@": {
+    "source": "Already entered: %@",
+    "status": "machine",
+    "text": "已录入：%@"
+  },
+  "Amount": {
+    "source": "Amount",
+    "status": "machine",
+    "text": "金额"
+  },
+  "An account needs a currency. Add one first.": {
+    "source": "An account needs a currency. Add one first.",
+    "status": "machine",
+    "text": "账户需要货币。请先添加一种货币。"
+  },
+  "Apply": {
+    "source": "Apply",
+    "status": "machine",
+    "text": "应用"
+  },
+  "Archive": {
+    "source": "Archive",
+    "status": "machine",
+    "text": "归档"
+  },
+  "Asset": {
+    "source": "Asset",
+    "status": "machine",
+    "text": "资产"
+  },
+  "Assets": {
+    "source": "Assets",
+    "status": "machine",
+    "text": "资产"
+  },
+  "Attribute Name": {
+    "source": "Attribute Name",
+    "status": "machine",
+    "text": "属性名称"
+  },
+  "Attribute name is required": {
+    "source": "Attribute name is required",
+    "status": "machine",
+    "text": "属性名称为必填项"
+  },
+  "Attributes": {
+    "source": "Attributes",
+    "status": "machine",
+    "text": "属性"
+  },
+  "Available credit: %lld%%": {
+    "source": "Available credit: %lld%%",
+    "status": "machine",
+    "text": "可用额度：%lld%%"
+  },
+  "Backup": {
+    "source": "Backup",
+    "status": "machine",
+    "text": "备份"
+  },
+  "Bank": {
+    "source": "Bank",
+    "status": "machine",
+    "text": "银行"
+  },
+  "Both": {
+    "source": "Both",
+    "status": "machine",
+    "text": "全部"
+  },
+  "Both accounts are required": {
+    "source": "Both accounts are required",
+    "status": "machine",
+    "text": "两个账户均为必填项"
+  },
+  "Breakdown": {
+    "source": "Breakdown",
+    "status": "machine",
+    "text": "明细"
+  },
+  "Budget By": {
+    "source": "Budget By",
+    "status": "machine",
+    "text": "预算依据"
+  },
+  "Budget Title": {
+    "source": "Budget Title",
+    "status": "machine",
+    "text": "预算名称"
+  },
+  "Budget not found": {
+    "source": "Budget not found",
+    "status": "machine",
+    "text": "未找到预算"
+  },
+  "Budget progress: %lld%%": {
+    "source": "Budget progress: %lld%%",
+    "status": "machine",
+    "text": "预算进度：%lld%%"
+  },
+  "BudgetFilter.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "全部"
+  },
+  "Budgets": {
+    "source": "Budgets",
+    "status": "machine",
+    "text": "预算"
+  },
+  "By Category": {
+    "source": "By Category",
+    "status": "machine",
+    "text": "按分类"
+  },
+  "By Location": {
+    "source": "By Location",
+    "status": "machine",
+    "text": "按地点"
+  },
+  "By Payee": {
+    "source": "By Payee",
+    "status": "machine",
+    "text": "按交易对方"
+  },
+  "By Period": {
+    "source": "By Period",
+    "status": "machine",
+    "text": "按期间"
+  },
+  "By Project": {
+    "source": "By Project",
+    "status": "machine",
+    "text": "按项目"
+  },
+  "CSV Export": {
+    "source": "CSV Export",
+    "status": "machine",
+    "text": "CSV 导出"
+  },
+  "CSV file": {
+    "source": "CSV file",
+    "status": "machine",
+    "text": "CSV 文件"
+  },
+  "Camera": {
+    "source": "Camera",
+    "status": "machine",
+    "text": "相机"
+  },
+  "Cancel": {
+    "source": "Cancel",
+    "status": "machine",
+    "text": "取消"
+  },
+  "Cannot Delete": {
+    "source": "Cannot Delete",
+    "status": "machine",
+    "text": "无法删除"
+  },
+  "Cannot Use This File": {
+    "source": "Cannot Use This File",
+    "status": "machine",
+    "text": "无法使用此文件"
+  },
+  "Cannot be imported.": {
+    "source": "Cannot be imported.",
+    "status": "machine",
+    "text": "无法导入。"
+  },
+  "Cannot transfer to the same account": {
+    "source": "Cannot transfer to the same account",
+    "status": "machine",
+    "text": "不能转账到同一账户"
+  },
+  "Card Network": {
+    "source": "Card Network",
+    "status": "machine",
+    "text": "卡组织"
+  },
+  "CardIssuer.default": {
+    "source": "None",
+    "status": "machine",
+    "text": "未指定"
+  },
+  "Cash": {
+    "source": "Cash",
+    "status": "machine",
+    "text": "现金"
+  },
+  "Categories": {
+    "source": "Categories",
+    "status": "machine",
+    "text": "分类"
+  },
+  "Category": {
+    "source": "Category",
+    "status": "machine",
+    "text": "分类"
+  },
+  "Category Name": {
+    "source": "Category Name",
+    "status": "machine",
+    "text": "分类名称"
+  },
+  "Category name is required": {
+    "source": "Category name is required",
+    "status": "machine",
+    "text": "分类名称为必填项"
+  },
+  "Change Category of All %lld": {
+    "source": {
+      "one": "Change Category of All %lld",
+      "other": "Change Category of All %lld"
+    },
+    "status": "machine",
+    "text": {
+      "other": "更改全部 %lld 项的分类"
+    }
+  },
+  "Changes on this device have waited more than two weeks to sync. Last synced: %@.": {
+    "source": "Changes on this device have waited more than two weeks to sync. Last synced: %@.",
+    "status": "machine",
+    "text": "此设备上的更改已等待同步超过两周。上次同步：%@。"
+  },
+  "Checkbox": {
+    "source": "Checkbox",
+    "status": "machine",
+    "text": "复选框"
+  },
+  "Choose Document": {
+    "source": "Choose Document",
+    "status": "machine",
+    "text": "选择文稿"
+  },
+  "Choose File": {
+    "source": "Choose File",
+    "status": "machine",
+    "text": "选择文件"
+  },
+  "Choose a Document": {
+    "source": "Choose a Document",
+    "status": "machine",
+    "text": "选择文稿"
+  },
+  "Choose a File": {
+    "source": "Choose a File",
+    "status": "machine",
+    "text": "选择文件"
+  },
+  "Choose a document to import.": {
+    "source": "Choose a document to import.",
+    "status": "machine",
+    "text": "选择要导入的文稿。"
+  },
+  "Choose the account this statement belongs to.": {
+    "source": "Choose the account this statement belongs to.",
+    "status": "machine",
+    "text": "选择此对账单所属的账户。"
+  },
+  "Choose…": {
+    "source": "Choose…",
+    "status": "machine",
+    "text": "选择…"
+  },
+  "Cleaning database...": {
+    "source": "Cleaning database...",
+    "status": "machine",
+    "text": "正在清理数据库..."
+  },
+  "Clear": {
+    "source": "Clear",
+    "status": "machine",
+    "text": "标记为已结算"
+  },
+  "Clear %lld transactions?": {
+    "source": {
+      "one": "Clear %lld transaction?",
+      "other": "Clear %lld transactions?"
+    },
+    "status": "machine",
+    "text": {
+      "other": "要将 %lld 笔交易标记为已结算吗？"
+    }
+  },
+  "Clear failed: %@": {
+    "source": "Clear failed: %@",
+    "status": "machine",
+    "text": "标记失败：%@"
+  },
+  "Cleared": {
+    "source": "Cleared",
+    "status": "machine",
+    "text": "已结算"
+  },
+  "Clearing %lld transactions…": {
+    "source": {
+      "one": "Clearing %lld transaction…",
+      "other": "Clearing %lld transactions…"
+    },
+    "status": "machine",
+    "text": {
+      "other": "正在将 %lld 笔交易标记为已结算…"
+    }
+  },
+  "Close": {
+    "source": "Close",
+    "status": "machine",
+    "text": "关闭"
+  },
+  "Closing Day": {
+    "source": "Closing Day",
+    "status": "machine",
+    "text": "账单日"
+  },
+  "Closing day must be between 1 and 31": {
+    "source": "Closing day must be between 1 and 31",
+    "status": "machine",
+    "text": "账单日必须介于 1 到 31 之间"
+  },
+  "Collapse": {
+    "source": "Collapse",
+    "status": "machine",
+    "text": "折叠"
+  },
+  "Collapse All": {
+    "source": "Collapse All",
+    "status": "machine",
+    "text": "全部折叠"
+  },
+  "Complete": {
+    "source": "Complete",
+    "status": "machine",
+    "text": "已完成"
+  },
+  "Completed via %@.": {
+    "source": "Completed via %@.",
+    "status": "machine",
+    "text": "已通过 %@ 完成。"
+  },
+  "Continue with Google": {
+    "source": "Continue with Google",
+    "status": "machine",
+    "text": "使用 Google 账号继续"
+  },
+  "Could not save budget. Please try again.": {
+    "source": "Could not save budget. Please try again.",
+    "status": "machine",
+    "text": "无法存储预算。请重试。"
+  },
+  "Couldn't reach the server for market rates. Check the connection and try again.": {
+    "source": "Couldn't reach the server for market rates. Check the connection and try again.",
+    "status": "machine",
+    "text": "无法连接市场汇率服务器。请检查网络连接后重试。"
+  },
+  "Create & Edit": {
+    "source": "Create & Edit",
+    "status": "machine",
+    "text": "创建并编辑"
+  },
+  "Create templates from existing transactions using the Save as Template action.": {
+    "source": "Create templates from existing transactions using the Save as Template action.",
+    "status": "machine",
+    "text": "使用“存储为模板”操作，从现有交易创建模板。"
+  },
+  "Credit Card": {
+    "source": "Credit Card",
+    "status": "machine",
+    "text": "信用卡"
+  },
+  "Credit Limit": {
+    "source": "Credit Limit",
+    "status": "machine",
+    "text": "信用额度"
+  },
+  "Currencies": {
+    "source": "Currencies",
+    "status": "machine",
+    "text": "货币"
+  },
+  "Currency": {
+    "source": "Currency",
+    "status": "machine",
+    "text": "货币"
+  },
+  "Currency Name": {
+    "source": "Currency Name",
+    "status": "machine",
+    "text": "货币名称"
+  },
+  "Currency name is required": {
+    "source": "Currency name is required",
+    "status": "machine",
+    "text": "货币名称为必填项"
+  },
+  "Current & Next Month": {
+    "source": "Current & Next Month",
+    "status": "machine",
+    "text": "本月和下月"
+  },
+  "Current & Previous Month": {
+    "source": "Current & Previous Month",
+    "status": "machine",
+    "text": "本月和上月"
+  },
+  "Current & Previous Week": {
+    "source": "Current & Previous Week",
+    "status": "machine",
+    "text": "本周和上周"
+  },
+  "Current Month": {
+    "source": "Current Month",
+    "status": "machine",
+    "text": "本月"
+  },
+  "Current Week": {
+    "source": "Current Week",
+    "status": "machine",
+    "text": "本周"
+  },
+  "Current Year": {
+    "source": "Current Year",
+    "status": "machine",
+    "text": "今年"
+  },
+  "Custom": {
+    "source": "Custom",
+    "status": "machine",
+    "text": "自定义"
+  },
+  "Custom Currency…": {
+    "source": "Custom Currency…",
+    "status": "machine",
+    "text": "自定义货币…"
+  },
+  "Daily": {
+    "source": "Daily",
+    "status": "machine",
+    "text": "每天"
+  },
+  "Database repaired successfully.": {
+    "source": "Database repaired successfully.",
+    "status": "machine",
+    "text": "已修复数据库。"
+  },
+  "Date": {
+    "source": "Date",
+    "status": "machine",
+    "text": "日期"
+  },
+  "Date Range": {
+    "source": "Date Range",
+    "status": "machine",
+    "text": "日期范围"
+  },
+  "Day": {
+    "source": "Day",
+    "status": "machine",
+    "text": "日"
+  },
+  "Day of month": {
+    "source": "Day of month",
+    "status": "machine",
+    "text": "每月的第几天"
+  },
+  "Day of week": {
+    "source": "Day of week",
+    "status": "machine",
+    "text": "星期几"
+  },
+  "Deactivate": {
+    "source": "Deactivate",
+    "status": "machine",
+    "text": "停用"
+  },
+  "Debit Card": {
+    "source": "Debit Card",
+    "status": "machine",
+    "text": "借记卡"
+  },
+  "Decimal Places: %lld": {
+    "source": "Decimal Places: %lld",
+    "status": "machine",
+    "text": "小数位数：%lld"
+  },
+  "Default": {
+    "source": "Default",
+    "status": "machine",
+    "text": "默认"
+  },
+  "Default (Home Currency)": {
+    "source": "Default (Home Currency)",
+    "status": "machine",
+    "text": "默认（本位币）"
+  },
+  "Default Currency": {
+    "source": "Default Currency",
+    "status": "machine",
+    "text": "默认货币"
+  },
+  "Default Value": {
+    "source": "Default Value",
+    "status": "machine",
+    "text": "默认值"
+  },
+  "Delete": {
+    "source": "Delete",
+    "status": "machine",
+    "text": "删除"
+  },
+  "Delete \"%@\"?": {
+    "source": "Delete \"%@\"?",
+    "status": "machine",
+    "text": "要删除“%@”吗？"
+  },
+  "Delete %lld transactions?": {
+    "source": {
+      "one": "Delete %lld transaction?",
+      "other": "Delete %lld transactions?"
+    },
+    "status": "machine",
+    "text": {
+      "other": "要删除 %lld 笔交易吗？"
+    }
+  },
+  "Delete Account": {
+    "source": "Delete Account",
+    "status": "machine",
+    "text": "删除账号"
+  },
+  "Delete Budget": {
+    "source": "Delete Budget",
+    "status": "machine",
+    "text": "删除预算"
+  },
+  "Delete Budget?": {
+    "source": "Delete Budget?",
+    "status": "machine",
+    "text": "要删除预算吗？"
+  },
+  "Delete Scheduled Transaction": {
+    "source": "Delete Scheduled Transaction",
+    "status": "machine",
+    "text": "删除计划交易"
+  },
+  "Delete Template": {
+    "source": "Delete Template",
+    "status": "machine",
+    "text": "删除模板"
+  },
+  "Delete Transaction": {
+    "source": "Delete Transaction",
+    "status": "machine",
+    "text": "删除交易"
+  },
+  "Delete attribute?": {
+    "source": "Delete attribute?",
+    "status": "machine",
+    "text": "要删除属性吗？"
+  },
+  "Delete category?": {
+    "source": "Delete category?",
+    "status": "machine",
+    "text": "要删除分类吗？"
+  },
+  "Delete currency?": {
+    "source": "Delete currency?",
+    "status": "machine",
+    "text": "要删除货币吗？"
+  },
+  "Delete exchange rate?": {
+    "source": "Delete exchange rate?",
+    "status": "machine",
+    "text": "要删除汇率吗？"
+  },
+  "Delete failed: %@": {
+    "source": "Delete failed: %@",
+    "status": "machine",
+    "text": "删除失败：%@"
+  },
+  "Delete location?": {
+    "source": "Delete location?",
+    "status": "machine",
+    "text": "要删除地点吗？"
+  },
+  "Delete payee?": {
+    "source": "Delete payee?",
+    "status": "machine",
+    "text": "要删除交易对方吗？"
+  },
+  "Delete project?": {
+    "source": "Delete project?",
+    "status": "machine",
+    "text": "要删除项目吗？"
+  },
+  "Delete scheduled transaction?": {
+    "source": "Delete scheduled transaction?",
+    "status": "machine",
+    "text": "要删除计划交易吗？"
+  },
+  "Delete this transaction?": {
+    "source": "Delete this transaction?",
+    "status": "machine",
+    "text": "要删除此交易吗？"
+  },
+  "Delete this transaction? This cannot be undone.": {
+    "source": "Delete this transaction? This cannot be undone.",
+    "status": "machine",
+    "text": "要删除此交易吗？此操作无法撤销。"
+  },
+  "Delete your account?": {
+    "source": "Delete your account?",
+    "status": "machine",
+    "text": "要删除您的账号吗？"
+  },
+  "Deleting %lld transactions…": {
+    "source": {
+      "one": "Deleting %lld transaction…",
+      "other": "Deleting %lld transactions…"
+    },
+    "status": "machine",
+    "text": {
+      "other": "正在删除 %lld 笔交易…"
+    }
+  },
+  "Deleting account…": {
+    "source": "Deleting account…",
+    "status": "machine",
+    "text": "正在删除账号…"
+  },
+  "Describe one transaction at a time.": {
+    "source": "Describe one transaction at a time.",
+    "status": "machine",
+    "text": "请一次只描述一笔交易。"
+  },
+  "Deselect All": {
+    "source": "Deselect All",
+    "status": "machine",
+    "text": "取消全选"
+  },
+  "Discard": {
+    "source": "Discard",
+    "status": "machine",
+    "text": "放弃"
+  },
+  "Done": {
+    "source": "Done",
+    "status": "machine",
+    "text": "完成"
+  },
+  "Don’t Allow": {
+    "source": "Don’t Allow",
+    "status": "machine",
+    "text": "不允许"
+  },
+  "Downloading… %@ rows (%lld%%)": {
+    "source": "Downloading… %1$@ rows (%2$lld%%)",
+    "status": "machine",
+    "text": "正在下载… %1$@ 行（%2$lld%%）"
+  },
+  "Duplicate": {
+    "source": "Duplicate",
+    "status": "machine",
+    "text": "复制"
+  },
+  "Edit": {
+    "source": "Edit",
+    "status": "machine",
+    "text": "编辑"
+  },
+  "Edit Account": {
+    "source": "Edit Account",
+    "status": "machine",
+    "text": "编辑账户"
+  },
+  "Edit Attribute": {
+    "source": "Edit Attribute",
+    "status": "machine",
+    "text": "编辑属性"
+  },
+  "Edit Budget": {
+    "source": "Edit Budget",
+    "status": "machine",
+    "text": "编辑预算"
+  },
+  "Edit Category": {
+    "source": "Edit Category",
+    "status": "machine",
+    "text": "编辑分类"
+  },
+  "Edit Currency": {
+    "source": "Edit Currency",
+    "status": "machine",
+    "text": "编辑货币"
+  },
+  "Edit Exchange Rate": {
+    "source": "Edit Exchange Rate",
+    "status": "machine",
+    "text": "编辑汇率"
+  },
+  "Edit Location": {
+    "source": "Edit Location",
+    "status": "machine",
+    "text": "编辑地点"
+  },
+  "Edit Payee": {
+    "source": "Edit Payee",
+    "status": "machine",
+    "text": "编辑交易对方"
+  },
+  "Edit Project": {
+    "source": "Edit Project",
+    "status": "machine",
+    "text": "编辑项目"
+  },
+  "Edit Scheduled": {
+    "source": "Edit Scheduled",
+    "status": "machine",
+    "text": "编辑计划交易"
+  },
+  "Edit Template": {
+    "source": "Edit Template",
+    "status": "machine",
+    "text": "编辑模板"
+  },
+  "Edit Templates": {
+    "source": "Edit Templates",
+    "status": "machine",
+    "text": "编辑模板"
+  },
+  "Edit Transaction": {
+    "source": "Edit Transaction",
+    "status": "machine",
+    "text": "编辑交易"
+  },
+  "Edit Transfer": {
+    "source": "Edit Transfer",
+    "status": "machine",
+    "text": "编辑转账"
+  },
+  "Electronic": {
+    "source": "Electronic",
+    "status": "machine",
+    "text": "电子账户"
+  },
+  "End Date": {
+    "source": "End Date",
+    "status": "machine",
+    "text": "结束日期"
+  },
+  "Ends": {
+    "source": "Ends",
+    "status": "machine",
+    "text": "结束"
+  },
+  "Ensure the receipt is fully visible, well-lit, and text is clear.": {
+    "source": "Ensure the receipt is fully visible, well-lit, and text is clear.",
+    "status": "machine",
+    "text": "请确保收据完整可见、光线充足且文字清晰。"
+  },
+  "Enter a debt as a negative balance. When off, this account's transactions are left out of totals and reports.": {
+    "source": "Enter a debt as a negative balance. When off, this account's transactions are left out of totals and reports.",
+    "status": "machine",
+    "text": "欠款请输入为负余额。关闭后，此账户的交易不计入总计和报表。"
+  },
+  "Entities": {
+    "source": "Entities",
+    "status": "machine",
+    "text": "基础数据"
+  },
+  "Error": {
+    "source": "Error",
+    "status": "machine",
+    "text": "错误"
+  },
+  "Every %lld days": {
+    "source": {
+      "one": "Every %lld day",
+      "other": "Every %lld days"
+    },
+    "status": "machine",
+    "text": {
+      "other": "每 %lld 天"
+    }
+  },
+  "Every %lld months": {
+    "source": {
+      "one": "Every %lld month",
+      "other": "Every %lld months"
+    },
+    "status": "machine",
+    "text": {
+      "other": "每 %lld 个月"
+    }
+  },
+  "Every %lld weeks": {
+    "source": {
+      "one": "Every %lld week",
+      "other": "Every %lld weeks"
+    },
+    "status": "machine",
+    "text": {
+      "other": "每 %lld 周"
+    }
+  },
+  "Every day": {
+    "source": "Every day",
+    "status": "machine",
+    "text": "每天"
+  },
+  "Every month": {
+    "source": "Every month",
+    "status": "machine",
+    "text": "每月"
+  },
+  "Every week": {
+    "source": "Every week",
+    "status": "machine",
+    "text": "每周"
+  },
+  "Everything in this account is erased from the server and from this device: accounts, transactions, budgets and Smart Import history. Your other devices are signed out. This can't be undone.": {
+    "source": "Everything in this account is erased from the server and from this device: accounts, transactions, budgets and Smart Import history. Your other devices are signed out. This can't be undone.",
+    "status": "machine",
+    "text": "此账号中的所有内容都将从服务器和此设备上抹掉：账户、交易、预算和 Smart Import 记录。您的其他设备将退出登录。此操作无法撤销。"
+  },
+  "Exchange Rate Unavailable": {
+    "source": "Exchange Rate Unavailable",
+    "status": "machine",
+    "text": "汇率不可用"
+  },
+  "Exchange Rates": {
+    "source": "Exchange Rates",
+    "status": "machine",
+    "text": "汇率"
+  },
+  "Exchange rate unavailable": {
+    "source": "Exchange rate unavailable",
+    "status": "machine",
+    "text": "汇率不可用"
+  },
+  "Exchange rate unavailable — tap for details": {
+    "source": "Exchange rate unavailable — tap for details",
+    "status": "machine",
+    "text": "汇率不可用 — 轻点查看详情"
+  },
+  "Expand": {
+    "source": "Expand",
+    "status": "machine",
+    "text": "展开"
+  },
+  "Expand All": {
+    "source": "Expand All",
+    "status": "machine",
+    "text": "全部展开"
+  },
+  "Expense": {
+    "source": "Expense",
+    "status": "machine",
+    "text": "支出"
+  },
+  "Expenses": {
+    "source": "Expenses",
+    "status": "machine",
+    "text": "支出"
+  },
+  "Export Backup": {
+    "source": "Export Backup",
+    "status": "machine",
+    "text": "导出备份"
+  },
+  "Export CSV": {
+    "source": "Export CSV",
+    "status": "machine",
+    "text": "导出 CSV"
+  },
+  "Export Failed": {
+    "source": "Export Failed",
+    "status": "machine",
+    "text": "导出失败"
+  },
+  "Export failed: %@": {
+    "source": "Export failed: %@",
+    "status": "machine",
+    "text": "导出失败：%@"
+  },
+  "Exporting...": {
+    "source": "Exporting...",
+    "status": "machine",
+    "text": "正在导出..."
+  },
+  "Failed to archive: %@": {
+    "source": "Failed to archive: %@",
+    "status": "machine",
+    "text": "归档失败：%@"
+  },
+  "Failed to create from template: %@": {
+    "source": "Failed to create from template: %@",
+    "status": "machine",
+    "text": "从模板创建失败：%@"
+  },
+  "Failed to delete currency: %@": {
+    "source": "Failed to delete currency: %@",
+    "status": "machine",
+    "text": "删除货币失败：%@"
+  },
+  "Failed to delete rate: %@": {
+    "source": "Failed to delete rate: %@",
+    "status": "machine",
+    "text": "删除汇率失败：%@"
+  },
+  "Failed to delete: %@": {
+    "source": "Failed to delete: %@",
+    "status": "machine",
+    "text": "删除失败：%@"
+  },
+  "Failed to duplicate: %@": {
+    "source": "Failed to duplicate: %@",
+    "status": "machine",
+    "text": "复制失败：%@"
+  },
+  "Failed to load accounts: %@": {
+    "source": "Failed to load accounts: %@",
+    "status": "machine",
+    "text": "载入账户失败：%@"
+  },
+  "Failed to load attributes: %@": {
+    "source": "Failed to load attributes: %@",
+    "status": "machine",
+    "text": "载入属性失败：%@"
+  },
+  "Failed to load budgets: %@": {
+    "source": "Failed to load budgets: %@",
+    "status": "machine",
+    "text": "载入预算失败：%@"
+  },
+  "Failed to load categories: %@": {
+    "source": "Failed to load categories: %@",
+    "status": "machine",
+    "text": "载入分类失败：%@"
+  },
+  "Failed to load currencies: %@": {
+    "source": "Failed to load currencies: %@",
+    "status": "machine",
+    "text": "载入货币失败：%@"
+  },
+  "Failed to load currency: %@": {
+    "source": "Failed to load currency: %@",
+    "status": "machine",
+    "text": "载入货币失败：%@"
+  },
+  "Failed to load locations: %@": {
+    "source": "Failed to load locations: %@",
+    "status": "machine",
+    "text": "载入地点失败：%@"
+  },
+  "Failed to load payees: %@": {
+    "source": "Failed to load payees: %@",
+    "status": "machine",
+    "text": "载入交易对方失败：%@"
+  },
+  "Failed to load projects: %@": {
+    "source": "Failed to load projects: %@",
+    "status": "machine",
+    "text": "载入项目失败：%@"
+  },
+  "Failed to load rates: %@": {
+    "source": "Failed to load rates: %@",
+    "status": "machine",
+    "text": "载入汇率失败：%@"
+  },
+  "Failed to load report.": {
+    "source": "Failed to load report.",
+    "status": "machine",
+    "text": "载入报表失败。"
+  },
+  "Failed to load templates: %@": {
+    "source": "Failed to load templates: %@",
+    "status": "machine",
+    "text": "载入模板失败：%@"
+  },
+  "Failed to load transactions: %@": {
+    "source": "Failed to load transactions: %@",
+    "status": "machine",
+    "text": "载入交易失败：%@"
+  },
+  "Failed to save as template: %@": {
+    "source": "Failed to save as template: %@",
+    "status": "machine",
+    "text": "存储为模板失败：%@"
+  },
+  "Failed to save rate: %@": {
+    "source": "Failed to save rate: %@",
+    "status": "machine",
+    "text": "存储汇率失败：%@"
+  },
+  "Failed to save transfer: %@": {
+    "source": "Failed to save transfer: %@",
+    "status": "machine",
+    "text": "存储转账失败：%@"
+  },
+  "Failed to save: %@": {
+    "source": "Failed to save: %@",
+    "status": "machine",
+    "text": "存储失败：%@"
+  },
+  "Failed to set default: %@": {
+    "source": "Failed to set default: %@",
+    "status": "machine",
+    "text": "设为默认失败：%@"
+  },
+  "Failed to write CSV file: %@": {
+    "source": "Failed to write CSV file: %@",
+    "status": "machine",
+    "text": "写入 CSV 文件失败：%@"
+  },
+  "Failed to write export file: %@": {
+    "source": "Failed to write export file: %@",
+    "status": "machine",
+    "text": "写入导出文件失败：%@"
+  },
+  "Files": {
+    "source": "Files",
+    "status": "machine",
+    "text": "文件"
+  },
+  "Filter Transactions": {
+    "source": "Filter Transactions",
+    "status": "machine",
+    "text": "筛选交易"
+  },
+  "Filter.account.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "全部"
+  },
+  "Filter.category.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "全部"
+  },
+  "Filter.clearRow": {
+    "source": "Clear",
+    "status": "machine",
+    "text": "清除"
+  },
+  "Filter.currency.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "全部"
+  },
+  "Filter.location.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "全部"
+  },
+  "Filter.payee.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "全部"
+  },
+  "Filter.period.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "全部时间"
+  },
+  "Filter.project.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "全部"
+  },
+  "Filter.status.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "全部"
+  },
+  "Financisto Can't Open": {
+    "source": "Financisto Can't Open",
+    "status": "machine",
+    "text": "无法打开 Financisto"
+  },
+  "Financisto can't open this file.": {
+    "source": "Financisto can't open this file.",
+    "status": "machine",
+    "text": "Financisto 无法打开此文件。"
+  },
+  "Financisto has no access to the camera. Allow it in Settings, or choose a photo or a file instead.": {
+    "source": "Financisto has no access to the camera. Allow it in Settings, or choose a photo or a file instead.",
+    "status": "machine",
+    "text": "Financisto 无权访问相机。请在“设置”中允许访问，或选择照片或文件。"
+  },
+  "Finishing…": {
+    "source": "Finishing…",
+    "status": "machine",
+    "text": "正在完成…"
+  },
+  "Flash Off": {
+    "source": "Flash Off",
+    "status": "machine",
+    "text": "闪光灯关闭"
+  },
+  "Flash On": {
+    "source": "Flash On",
+    "status": "machine",
+    "text": "闪光灯打开"
+  },
+  "For example: “Milk, 8 pounds, from Revolut”, or “Lunch with Anna yesterday, 24.50 on my credit card, Mason's project”.": {
+    "source": "For example: “Milk, 8 pounds, from Revolut”, or “Lunch with Anna yesterday, 24.50 on my credit card, Mason's project”.",
+    "status": "machine",
+    "text": "例如：“牛奶，8 元，用支付宝”，或“昨天和安娜吃午饭，信用卡付了 124.50，Mason 项目”。"
+  },
+  "Frequency": {
+    "source": "Frequency",
+    "status": "machine",
+    "text": "频率"
+  },
+  "From": {
+    "source": "From",
+    "status": "machine",
+    "text": "从"
+  },
+  "From Account": {
+    "source": "From Account",
+    "status": "machine",
+    "text": "转出账户"
+  },
+  "From Currency": {
+    "source": "From Currency",
+    "status": "machine",
+    "text": "源货币"
+  },
+  "From Document…": {
+    "source": "From Document…",
+    "status": "machine",
+    "text": "从文稿…"
+  },
+  "From and To currencies must be different.": {
+    "source": "From and To currencies must be different.",
+    "status": "machine",
+    "text": "源货币和目标货币必须不同。"
+  },
+  "Get Market Rate": {
+    "source": "Get Market Rate",
+    "status": "machine",
+    "text": "获取市场汇率"
+  },
+  "Getting speech recognition ready…": {
+    "source": "Getting speech recognition ready…",
+    "status": "machine",
+    "text": "正在准备语音识别…"
+  },
+  "Got It": {
+    "source": "Got It",
+    "status": "machine",
+    "text": "好"
+  },
+  "Help Improve Financisto": {
+    "source": "Help Improve Financisto",
+    "status": "machine",
+    "text": "帮助改进 Financisto"
+  },
+  "Hide Tip": {
+    "source": "Hide Tip",
+    "status": "machine",
+    "text": "隐藏提示"
+  },
+  "Import": {
+    "source": "Import",
+    "status": "machine",
+    "text": "导入"
+  },
+  "Import %lld Photos": {
+    "source": {
+      "one": "Import Photo",
+      "other": "Import %lld Photos"
+    },
+    "status": "machine",
+    "text": {
+      "other": "导入 %lld 张照片"
+    }
+  },
+  "Import Another Document": {
+    "source": "Import Another Document",
+    "status": "machine",
+    "text": "导入其他文稿"
+  },
+  "Import Backup": {
+    "source": "Import Backup",
+    "status": "machine",
+    "text": "导入备份"
+  },
+  "Import Complete": {
+    "source": "Import Complete",
+    "status": "machine",
+    "text": "导入完成"
+  },
+  "Import Failed": {
+    "source": "Import Failed",
+    "status": "machine",
+    "text": "导入失败"
+  },
+  "Import backup? It replaces the data on this device and on the server.": {
+    "source": "Import backup? It replaces the data on this device and on the server.",
+    "status": "machine",
+    "text": "要导入备份吗？这将替换此设备和服务器上的数据。"
+  },
+  "Imported.": {
+    "source": "Imported.",
+    "status": "machine",
+    "text": "已导入。"
+  },
+  "Inactive.attribute": {
+    "source": "Inactive",
+    "status": "machine",
+    "text": "已停用"
+  },
+  "Inactive.category": {
+    "source": "Inactive",
+    "status": "machine",
+    "text": "已停用"
+  },
+  "Inactive.payee": {
+    "source": "Inactive",
+    "status": "machine",
+    "text": "已停用"
+  },
+  "Inactive.project": {
+    "source": "Inactive",
+    "status": "machine",
+    "text": "已停用"
+  },
+  "Include Income and Refunds": {
+    "source": "Include Income and Refunds",
+    "status": "machine",
+    "text": "计入收入和退款"
+  },
+  "Include Subcategories": {
+    "source": "Include Subcategories",
+    "status": "machine",
+    "text": "包括子分类"
+  },
+  "Include in Totals": {
+    "source": "Include in Totals",
+    "status": "machine",
+    "text": "计入总计"
+  },
+  "Income": {
+    "source": "Income",
+    "status": "machine",
+    "text": "收入"
+  },
+  "Indefinitely": {
+    "source": "Indefinitely",
+    "status": "machine",
+    "text": "无限期"
+  },
+  "Integrity Fix": {
+    "source": "Integrity Fix",
+    "status": "machine",
+    "text": "数据修复"
+  },
+  "Integrity Fix Complete": {
+    "source": "Integrity Fix Complete",
+    "status": "machine",
+    "text": "数据修复完成"
+  },
+  "Integrity Fix Failed": {
+    "source": "Integrity Fix Failed",
+    "status": "machine",
+    "text": "数据修复失败"
+  },
+  "Interval": {
+    "source": "Interval",
+    "status": "machine",
+    "text": "间隔"
+  },
+  "Invalid response": {
+    "source": "Invalid response",
+    "status": "machine",
+    "text": "响应无效"
+  },
+  "Items by Category": {
+    "source": "Items by Category",
+    "status": "machine",
+    "text": "按分类查看条目"
+  },
+  "Last 4 Digits": {
+    "source": "Last 4 Digits",
+    "status": "machine",
+    "text": "后 4 位"
+  },
+  "Left": {
+    "source": "Left",
+    "status": "machine",
+    "text": "左侧"
+  },
+  "Left with space": {
+    "source": "Left with space",
+    "status": "machine",
+    "text": "左侧加空格"
+  },
+  "Liabilities": {
+    "source": "Liabilities",
+    "status": "machine",
+    "text": "负债"
+  },
+  "Liability": {
+    "source": "Liability",
+    "status": "machine",
+    "text": "负债"
+  },
+  "List": {
+    "source": "List",
+    "status": "machine",
+    "text": "列表"
+  },
+  "Listening… Tap to stop.": {
+    "source": "Listening… Tap to stop.",
+    "status": "machine",
+    "text": "正在聆听… 轻点以停止。"
+  },
+  "Loading all selected transactions…": {
+    "source": "Loading all selected transactions…",
+    "status": "machine",
+    "text": "正在载入所有选中的交易…"
+  },
+  "Location": {
+    "source": "Location",
+    "status": "machine",
+    "text": "地点"
+  },
+  "Location Name": {
+    "source": "Location Name",
+    "status": "machine",
+    "text": "地点名称"
+  },
+  "Location name is required": {
+    "source": "Location name is required",
+    "status": "machine",
+    "text": "地点名称为必填项"
+  },
+  "Locations": {
+    "source": "Locations",
+    "status": "machine",
+    "text": "地点"
+  },
+  "Log Out": {
+    "source": "Log Out",
+    "status": "machine",
+    "text": "退出登录"
+  },
+  "Log Out Anyway": {
+    "source": "Log Out Anyway",
+    "status": "machine",
+    "text": "仍然退出登录"
+  },
+  "Log out? This erases the data on this device. Your data stays on the server.": {
+    "source": "Log out? This erases the data on this device. Your data stays on the server.",
+    "status": "machine",
+    "text": "要退出登录吗？此设备上的数据将被抹掉。您的数据仍保留在服务器上。"
+  },
+  "Logging in…": {
+    "source": "Logging in…",
+    "status": "machine",
+    "text": "正在登录…"
+  },
+  "Logging out…": {
+    "source": "Logging out…",
+    "status": "machine",
+    "text": "正在退出登录…"
+  },
+  "Market rates don't go back that far: add a rate in Settings → Exchange Rates.": {
+    "source": "Market rates don't go back that far: add a rate in Settings → Exchange Rates.",
+    "status": "machine",
+    "text": "市场汇率没有这么早的数据：请在设置 → 汇率中添加汇率。"
+  },
+  "Market rates will arrive with the next connection to the server.": {
+    "source": "Market rates will arrive with the next connection to the server.",
+    "status": "machine",
+    "text": "市场汇率将在下次连接服务器时获取。"
+  },
+  "Matching with your transactions…": {
+    "source": "Matching with your transactions…",
+    "status": "machine",
+    "text": "正在与您的交易匹配…"
+  },
+  "Microphone access is off. Allow it in Settings, or type instead.": {
+    "source": "Microphone access is off. Allow it in Settings, or type instead.",
+    "status": "machine",
+    "text": "麦克风访问已关闭。请在“设置”中允许，或改为输入文字。"
+  },
+  "Mode": {
+    "source": "Mode",
+    "status": "machine",
+    "text": "模式"
+  },
+  "Month": {
+    "source": "Month",
+    "status": "machine",
+    "text": "月"
+  },
+  "Monthly": {
+    "source": "Monthly",
+    "status": "machine",
+    "text": "每月"
+  },
+  "Monthly Pattern": {
+    "source": "Monthly Pattern",
+    "status": "machine",
+    "text": "每月规则"
+  },
+  "Move To…": {
+    "source": "Move To…",
+    "status": "machine",
+    "text": "移动到…"
+  },
+  "Multiplier: %lld": {
+    "source": "Multiplier: %lld",
+    "status": "machine",
+    "text": "倍数：%lld"
+  },
+  "N/A": {
+    "source": "N/A",
+    "status": "machine",
+    "text": "不可用"
+  },
+  "Name": {
+    "source": "Name",
+    "status": "machine",
+    "text": "名称"
+  },
+  "Net Worth": {
+    "source": "Net Worth",
+    "status": "machine",
+    "text": "净资产"
+  },
+  "Net Worth: %@, Assets: %@, Liabilities: %@": {
+    "source": "Net Worth: %1$@, Assets: %2$@, Liabilities: %3$@",
+    "status": "machine",
+    "text": "净资产：%1$@，资产：%2$@，负债：%3$@"
+  },
+  "New Account": {
+    "source": "New Account",
+    "status": "machine",
+    "text": "新建账户"
+  },
+  "New Attribute": {
+    "source": "New Attribute",
+    "status": "machine",
+    "text": "新建属性"
+  },
+  "New Budget": {
+    "source": "New Budget",
+    "status": "machine",
+    "text": "新建预算"
+  },
+  "New Category": {
+    "source": "New Category",
+    "status": "machine",
+    "text": "新建分类"
+  },
+  "New Currency": {
+    "source": "New Currency",
+    "status": "machine",
+    "text": "新建货币"
+  },
+  "New Exchange Rate": {
+    "source": "New Exchange Rate",
+    "status": "machine",
+    "text": "新建汇率"
+  },
+  "New Location": {
+    "source": "New Location",
+    "status": "machine",
+    "text": "新建地点"
+  },
+  "New Payee": {
+    "source": "New Payee",
+    "status": "machine",
+    "text": "新建交易对方"
+  },
+  "New Project": {
+    "source": "New Project",
+    "status": "machine",
+    "text": "新建项目"
+  },
+  "New Scheduled": {
+    "source": "New Scheduled",
+    "status": "machine",
+    "text": "新建计划交易"
+  },
+  "New Template": {
+    "source": "New Template",
+    "status": "machine",
+    "text": "新建模板"
+  },
+  "New Transaction": {
+    "source": "New Transaction",
+    "status": "machine",
+    "text": "新建交易"
+  },
+  "New Transfer": {
+    "source": "New Transfer",
+    "status": "machine",
+    "text": "新建转账"
+  },
+  "New payee": {
+    "source": "New payee",
+    "status": "machine",
+    "text": "新交易对方"
+  },
+  "Newest First": {
+    "source": "Newest First",
+    "status": "machine",
+    "text": "最新优先"
+  },
+  "Next 3 Months": {
+    "source": "Next 3 Months",
+    "status": "machine",
+    "text": "未来 3 个月"
+  },
+  "Next Month": {
+    "source": "Next Month",
+    "status": "machine",
+    "text": "下月"
+  },
+  "Next Week": {
+    "source": "Next Week",
+    "status": "machine",
+    "text": "下周"
+  },
+  "No": {
+    "source": "No",
+    "status": "machine",
+    "text": "否"
+  },
+  "No Accounts": {
+    "source": "No Accounts",
+    "status": "machine",
+    "text": "无账户"
+  },
+  "No Attributes": {
+    "source": "No Attributes",
+    "status": "machine",
+    "text": "无属性"
+  },
+  "No Budgets": {
+    "source": "No Budgets",
+    "status": "machine",
+    "text": "无预算"
+  },
+  "No Camera": {
+    "source": "No Camera",
+    "status": "machine",
+    "text": "无相机"
+  },
+  "No Camera Access": {
+    "source": "No Camera Access",
+    "status": "machine",
+    "text": "无法访问相机"
+  },
+  "No Categories": {
+    "source": "No Categories",
+    "status": "machine",
+    "text": "无分类"
+  },
+  "No Category": {
+    "source": "No Category",
+    "status": "machine",
+    "text": "无分类"
+  },
+  "No Currencies": {
+    "source": "No Currencies",
+    "status": "machine",
+    "text": "无货币"
+  },
+  "No Data": {
+    "source": "No Data",
+    "status": "machine",
+    "text": "无数据"
+  },
+  "No Exchange Rates": {
+    "source": "No Exchange Rates",
+    "status": "machine",
+    "text": "无汇率"
+  },
+  "No Location": {
+    "source": "No Location",
+    "status": "machine",
+    "text": "无地点"
+  },
+  "No Locations": {
+    "source": "No Locations",
+    "status": "machine",
+    "text": "无地点"
+  },
+  "No Matching Transactions": {
+    "source": "No Matching Transactions",
+    "status": "machine",
+    "text": "无匹配的交易"
+  },
+  "No Parent (root category)": {
+    "source": "No Parent (root category)",
+    "status": "machine",
+    "text": "无上级（顶级分类）"
+  },
+  "No Payee": {
+    "source": "No Payee",
+    "status": "machine",
+    "text": "无交易对方"
+  },
+  "No Payees": {
+    "source": "No Payees",
+    "status": "machine",
+    "text": "无交易对方"
+  },
+  "No Project": {
+    "source": "No Project",
+    "status": "machine",
+    "text": "无项目"
+  },
+  "No Projects": {
+    "source": "No Projects",
+    "status": "machine",
+    "text": "无项目"
+  },
+  "No Recurrence": {
+    "source": "No Recurrence",
+    "status": "machine",
+    "text": "不重复"
+  },
+  "No Scheduled Transactions": {
+    "source": "No Scheduled Transactions",
+    "status": "machine",
+    "text": "无计划交易"
+  },
+  "No Templates": {
+    "source": "No Templates",
+    "status": "machine",
+    "text": "无模板"
+  },
+  "No Transactions": {
+    "source": "No Transactions",
+    "status": "machine",
+    "text": "无交易"
+  },
+  "No accounts to display.": {
+    "source": "No accounts to display.",
+    "status": "machine",
+    "text": "没有可显示的账户。"
+  },
+  "No active payees found.": {
+    "source": "No active payees found.",
+    "status": "machine",
+    "text": "未找到已启用的交易对方。"
+  },
+  "No active projects found.": {
+    "source": "No active projects found.",
+    "status": "machine",
+    "text": "未找到已启用的项目。"
+  },
+  "No amount was read.": {
+    "source": "No amount was read.",
+    "status": "machine",
+    "text": "未读取到金额。"
+  },
+  "No attributes defined": {
+    "source": "No attributes defined",
+    "status": "machine",
+    "text": "未定义属性"
+  },
+  "No budgets for this period.": {
+    "source": "No budgets for this period.",
+    "status": "machine",
+    "text": "此期间没有预算。"
+  },
+  "No camera is available. Choose a photo or a file instead.": {
+    "source": "No camera is available. Choose a photo or a file instead.",
+    "status": "machine",
+    "text": "相机不可用。请改为选择照片或文件。"
+  },
+  "No categories found.": {
+    "source": "No categories found.",
+    "status": "machine",
+    "text": "未找到分类。"
+  },
+  "No connection to the server.": {
+    "source": "No connection to the server.",
+    "status": "machine",
+    "text": "未连接到服务器。"
+  },
+  "No date was read.": {
+    "source": "No date was read.",
+    "status": "machine",
+    "text": "未读取到日期。"
+  },
+  "No exchange rate on %@ to convert %@ to %@.": {
+    "source": "No exchange rate on %1$@ to convert %2$@ to %3$@.",
+    "status": "machine",
+    "text": "%1$@ 没有将 %2$@ 换算为 %3$@ 的汇率。"
+  },
+  "No locations found.": {
+    "source": "No locations found.",
+    "status": "machine",
+    "text": "未找到地点。"
+  },
+  "No payee": {
+    "source": "No payee",
+    "status": "machine",
+    "text": "无交易对方"
+  },
+  "No payees found.": {
+    "source": "No payees found.",
+    "status": "machine",
+    "text": "未找到交易对方。"
+  },
+  "No recurrence": {
+    "source": "No recurrence",
+    "status": "machine",
+    "text": "不重复"
+  },
+  "No transactions for this period.": {
+    "source": "No transactions for this period.",
+    "status": "machine",
+    "text": "此期间没有交易。"
+  },
+  "No transactions found for the selected filters.": {
+    "source": "No transactions found for the selected filters.",
+    "status": "machine",
+    "text": "未找到符合所选筛选条件的交易。"
+  },
+  "None": {
+    "source": "None",
+    "status": "machine",
+    "text": "无"
+  },
+  "Not Synced": {
+    "source": "Not Synced",
+    "status": "machine",
+    "text": "未同步"
+  },
+  "Not a Transfer": {
+    "source": "Not a Transfer",
+    "status": "machine",
+    "text": "非转账"
+  },
+  "Not selected": {
+    "source": "Not selected",
+    "status": "machine",
+    "text": "未选择"
+  },
+  "Not synced yet": {
+    "source": "Not synced yet",
+    "status": "machine",
+    "text": "尚未同步"
+  },
+  "Not synced: no connection": {
+    "source": "Not synced: no connection",
+    "status": "machine",
+    "text": "未同步：无网络连接"
+  },
+  "Not synced: the server didn't accept a change": {
+    "source": "Not synced: the server didn't accept a change",
+    "status": "machine",
+    "text": "未同步：服务器未接受一项更改"
+  },
+  "Not synced: will try again": {
+    "source": "Not synced: will try again",
+    "status": "machine",
+    "text": "未同步：稍后将重试"
+  },
+  "Note": {
+    "source": "Note",
+    "status": "machine",
+    "text": "备注"
+  },
+  "Nothing was imported.": {
+    "source": "Nothing was imported.",
+    "status": "machine",
+    "text": "未导入任何内容。"
+  },
+  "Number": {
+    "source": "Number",
+    "status": "machine",
+    "text": "数字"
+  },
+  "OK": {
+    "source": "OK",
+    "status": "machine",
+    "text": "好"
+  },
+  "Oldest First": {
+    "source": "Oldest First",
+    "status": "machine",
+    "text": "最早优先"
+  },
+  "On Date": {
+    "source": "On Date",
+    "status": "machine",
+    "text": "在指定日期"
+  },
+  "On day %lld": {
+    "source": "On day %lld",
+    "status": "machine",
+    "text": "第 %lld 天"
+  },
+  "On the statement": {
+    "source": "On the statement",
+    "status": "machine",
+    "text": "对账单上"
+  },
+  "Open Settings": {
+    "source": "Open Settings",
+    "status": "machine",
+    "text": "打开“设置”"
+  },
+  "Opening Balance": {
+    "source": "Opening Balance",
+    "status": "machine",
+    "text": "期初余额"
+  },
+  "Opening amount (%@)": {
+    "source": "Opening amount (%@)",
+    "status": "machine",
+    "text": "期初金额（%@）"
+  },
+  "Operation": {
+    "source": "Operation",
+    "status": "machine",
+    "text": "明细"
+  },
+  "Ordinal": {
+    "source": "Ordinal",
+    "status": "machine",
+    "text": "序数"
+  },
+  "Other": {
+    "source": "Other",
+    "status": "machine",
+    "text": "其他"
+  },
+  "PDF document": {
+    "source": "PDF document",
+    "status": "machine",
+    "text": "PDF 文稿"
+  },
+  "Paid with": {
+    "source": "Paid with",
+    "status": "machine",
+    "text": "付款账户"
+  },
+  "Parent": {
+    "source": "Parent",
+    "status": "machine",
+    "text": "上级"
+  },
+  "Parsing backup...": {
+    "source": "Parsing backup...",
+    "status": "machine",
+    "text": "正在解析备份..."
+  },
+  "Partly selected": {
+    "source": "Partly selected",
+    "status": "machine",
+    "text": "已部分选择"
+  },
+  "Payee": {
+    "source": "Payee",
+    "status": "machine",
+    "text": "交易对方"
+  },
+  "Payee Name": {
+    "source": "Payee Name",
+    "status": "machine",
+    "text": "交易对方名称"
+  },
+  "Payee name is required": {
+    "source": "Payee name is required",
+    "status": "machine",
+    "text": "交易对方名称为必填项"
+  },
+  "Payees": {
+    "source": "Payees",
+    "status": "machine",
+    "text": "交易对方"
+  },
+  "Payment Day": {
+    "source": "Payment Day",
+    "status": "machine",
+    "text": "还款日"
+  },
+  "Payment Type": {
+    "source": "Payment Type",
+    "status": "machine",
+    "text": "支付服务"
+  },
+  "Payment day must be between 1 and 31": {
+    "source": "Payment day must be between 1 and 31",
+    "status": "machine",
+    "text": "还款日必须介于 1 到 31 之间"
+  },
+  "Pending": {
+    "source": "Pending",
+    "status": "machine",
+    "text": "待处理"
+  },
+  "Pending changes": {
+    "source": "Pending changes",
+    "status": "machine",
+    "text": "待同步的更改"
+  },
+  "Period": {
+    "source": "Period",
+    "status": "machine",
+    "text": "期间"
+  },
+  "Photo": {
+    "source": "Photo",
+    "status": "machine",
+    "text": "照片"
+  },
+  "Photos": {
+    "source": "Photos",
+    "status": "machine",
+    "text": "照片"
+  },
+  "Please select a currency.": {
+    "source": "Please select a currency.",
+    "status": "machine",
+    "text": "请选择货币。"
+  },
+  "Previous Month": {
+    "source": "Previous Month",
+    "status": "machine",
+    "text": "上月"
+  },
+  "Previous Week": {
+    "source": "Previous Week",
+    "status": "machine",
+    "text": "上周"
+  },
+  "Previous Year": {
+    "source": "Previous Year",
+    "status": "machine",
+    "text": "去年"
+  },
+  "Privacy Policy": {
+    "source": "Privacy Policy",
+    "status": "machine",
+    "text": "隐私政策"
+  },
+  "Probably already entered": {
+    "source": "Probably already entered",
+    "status": "machine",
+    "text": "可能已录入"
+  },
+  "Project": {
+    "source": "Project",
+    "status": "machine",
+    "text": "项目"
+  },
+  "Project Name": {
+    "source": "Project Name",
+    "status": "machine",
+    "text": "项目名称"
+  },
+  "Project name is required": {
+    "source": "Project name is required",
+    "status": "machine",
+    "text": "项目名称为必填项"
+  },
+  "Projects": {
+    "source": "Projects",
+    "status": "machine",
+    "text": "项目"
+  },
+  "QIF file": {
+    "source": "QIF file",
+    "status": "machine",
+    "text": "QIF 文件"
+  },
+  "Rate": {
+    "source": "Rate",
+    "status": "machine",
+    "text": "汇率"
+  },
+  "Rate must be a positive number.": {
+    "source": "Rate must be a positive number.",
+    "status": "machine",
+    "text": "汇率必须是正数。"
+  },
+  "Reading documents is unavailable right now. Try again in a few minutes.": {
+    "source": "Reading documents is unavailable right now. Try again in a few minutes.",
+    "status": "machine",
+    "text": "文稿读取服务暂不可用。请过几分钟再试。"
+  },
+  "Reading the document…": {
+    "source": "Reading the document…",
+    "status": "machine",
+    "text": "正在读取文稿…"
+  },
+  "Ready to review.": {
+    "source": "Ready to review.",
+    "status": "machine",
+    "text": "可以查看了。"
+  },
+  "Rebuilding balances...": {
+    "source": "Rebuilding balances...",
+    "status": "machine",
+    "text": "正在重建余额..."
+  },
+  "Receipt": {
+    "source": "Receipt",
+    "status": "machine",
+    "text": "收据"
+  },
+  "Receipt in %lld Photos": {
+    "source": {
+      "one": "Receipt in %lld Photo",
+      "other": "Receipt in %lld Photos"
+    },
+    "status": "machine",
+    "text": {
+      "other": "收据共 %lld 张照片"
+    }
+  },
+  "Reconcile": {
+    "source": "Reconcile",
+    "status": "machine",
+    "text": "对账"
+  },
+  "Reconcile %lld transactions?": {
+    "source": {
+      "one": "Reconcile %lld transaction?",
+      "other": "Reconcile %lld transactions?"
+    },
+    "status": "machine",
+    "text": {
+      "other": "要将 %lld 笔交易标记为已对账吗？"
+    }
+  },
+  "Reconcile failed: %@": {
+    "source": "Reconcile failed: %@",
+    "status": "machine",
+    "text": "对账失败：%@"
+  },
+  "Reconciled": {
+    "source": "Reconciled",
+    "status": "machine",
+    "text": "已对账"
+  },
+  "Reconciling %lld transactions…": {
+    "source": {
+      "one": "Reconciling %lld transaction…",
+      "other": "Reconciling %lld transactions…"
+    },
+    "status": "machine",
+    "text": {
+      "other": "正在将 %lld 笔交易标记为已对账…"
+    }
+  },
+  "Reconstructing categories...": {
+    "source": "Reconstructing categories...",
+    "status": "machine",
+    "text": "正在重建分类..."
+  },
+  "Recurrence": {
+    "source": "Recurrence",
+    "status": "machine",
+    "text": "重复"
+  },
+  "Reference Currency": {
+    "source": "Reference Currency",
+    "status": "machine",
+    "text": "参考货币"
+  },
+  "Refreshing…": {
+    "source": "Refreshing…",
+    "status": "machine",
+    "text": "正在刷新…"
+  },
+  "Remember Last Account": {
+    "source": "Remember Last Account",
+    "status": "machine",
+    "text": "记住上次使用的账户"
+  },
+  "Remove Photo %lld": {
+    "source": "Remove Photo %lld",
+    "status": "machine",
+    "text": "移除照片 %lld"
+  },
+  "Repeat %lld times": {
+    "source": {
+      "one": "Repeat %lld time",
+      "other": "Repeat %lld times"
+    },
+    "status": "machine",
+    "text": {
+      "other": "重复 %lld 次"
+    }
+  },
+  "Repeat On": {
+    "source": "Repeat On",
+    "status": "machine",
+    "text": "重复日"
+  },
+  "Report Filter": {
+    "source": "Report Filter",
+    "status": "machine",
+    "text": "报表筛选"
+  },
+  "Report Preferences": {
+    "source": "Report Preferences",
+    "status": "machine",
+    "text": "报表偏好设置"
+  },
+  "Reports": {
+    "source": "Reports",
+    "status": "machine",
+    "text": "报表"
+  },
+  "Reset": {
+    "source": "Reset",
+    "status": "machine",
+    "text": "重置"
+  },
+  "Restore": {
+    "source": "Restore",
+    "status": "machine",
+    "text": "恢复"
+  },
+  "Restored": {
+    "source": "Restored",
+    "status": "machine",
+    "text": "已恢复"
+  },
+  "Restoring %@… %lld rows processed": {
+    "source": {
+      "one": "Restoring %1$@… %2$lld row processed",
+      "other": "Restoring %1$@… %2$lld rows processed"
+    },
+    "status": "machine",
+    "text": {
+      "other": "正在恢复 %1$@… 已处理 %2$lld 行"
+    }
+  },
+  "Restoring system entities...": {
+    "source": "Restoring system entities...",
+    "status": "machine",
+    "text": "正在恢复系统数据..."
+  },
+  "Review and Save": {
+    "source": "Review and Save",
+    "status": "machine",
+    "text": "查看并存储"
+  },
+  "Right": {
+    "source": "Right",
+    "status": "machine",
+    "text": "右侧"
+  },
+  "Right with space": {
+    "source": "Right with space",
+    "status": "machine",
+    "text": "右侧加空格"
+  },
+  "Run": {
+    "source": "Run",
+    "status": "machine",
+    "text": "运行"
+  },
+  "Run Integrity Fix?": {
+    "source": "Run Integrity Fix?",
+    "status": "machine",
+    "text": "要运行数据修复吗？"
+  },
+  "Running restore scripts...": {
+    "source": "Running restore scripts...",
+    "status": "machine",
+    "text": "正在运行恢复脚本..."
+  },
+  "Save": {
+    "source": "Save",
+    "status": "machine",
+    "text": "存储"
+  },
+  "Save %lld Transactions": {
+    "source": {
+      "one": "Save 1 Transaction",
+      "other": "Save %lld Transactions"
+    },
+    "status": "machine",
+    "text": {
+      "other": "存储 %lld 笔交易"
+    }
+  },
+  "Save & New": {
+    "source": "Save & New",
+    "status": "machine",
+    "text": "存储并新建"
+  },
+  "Save as Template": {
+    "source": "Save as Template",
+    "status": "machine",
+    "text": "存储为模板"
+  },
+  "Saved.": {
+    "source": "Saved.",
+    "status": "machine",
+    "text": "已存储。"
+  },
+  "Saving Mode": {
+    "source": "Saving Mode",
+    "status": "machine",
+    "text": "储蓄目标"
+  },
+  "Saving to device… %@ of %@ rows": {
+    "source": "Saving to device… %1$@ of %2$@ rows",
+    "status": "machine",
+    "text": "正在存储到设备… %1$@/%2$@ 行"
+  },
+  "Say It": {
+    "source": "Say It",
+    "status": "machine",
+    "text": "说出来"
+  },
+  "Say It…": {
+    "source": "Say It…",
+    "status": "machine",
+    "text": "说出来…"
+  },
+  "Scheduled Transactions": {
+    "source": "Scheduled Transactions",
+    "status": "machine",
+    "text": "计划交易"
+  },
+  "Search Categories": {
+    "source": "Search Categories",
+    "status": "machine",
+    "text": "搜索分类"
+  },
+  "Search notes": {
+    "source": "Search notes",
+    "status": "machine",
+    "text": "搜索备注"
+  },
+  "Search payees": {
+    "source": "Search payees",
+    "status": "machine",
+    "text": "搜索交易对方"
+  },
+  "Search templates": {
+    "source": "Search templates",
+    "status": "machine",
+    "text": "搜索模板"
+  },
+  "Select Account": {
+    "source": "Select Account",
+    "status": "machine",
+    "text": "选择账户"
+  },
+  "Select All": {
+    "source": "Select All",
+    "status": "machine",
+    "text": "全选"
+  },
+  "Select Categories": {
+    "source": "Select Categories",
+    "status": "machine",
+    "text": "选择分类"
+  },
+  "Select Category": {
+    "source": "Select Category",
+    "status": "machine",
+    "text": "选择分类"
+  },
+  "Select Currency": {
+    "source": "Select Currency",
+    "status": "machine",
+    "text": "选择货币"
+  },
+  "Select Locations": {
+    "source": "Select Locations",
+    "status": "machine",
+    "text": "选择地点"
+  },
+  "Select Parent": {
+    "source": "Select Parent",
+    "status": "machine",
+    "text": "选择上级"
+  },
+  "Select Payee": {
+    "source": "Select Payee",
+    "status": "machine",
+    "text": "选择交易对方"
+  },
+  "Select Payees": {
+    "source": "Select Payees",
+    "status": "machine",
+    "text": "选择交易对方"
+  },
+  "Select Projects": {
+    "source": "Select Projects",
+    "status": "machine",
+    "text": "选择项目"
+  },
+  "Select Template": {
+    "source": "Select Template",
+    "status": "machine",
+    "text": "选择模板"
+  },
+  "Select Transactions": {
+    "source": "Select Transactions",
+    "status": "machine",
+    "text": "选择交易"
+  },
+  "Selected": {
+    "source": "Selected",
+    "status": "machine",
+    "text": "已选择"
+  },
+  "Selected account has no currency.": {
+    "source": "Selected account has no currency.",
+    "status": "machine",
+    "text": "所选账户没有货币。"
+  },
+  "Server retrying %@… %lld rows processed": {
+    "source": {
+      "one": "Server retrying %1$@… %2$lld row processed",
+      "other": "Server retrying %1$@… %2$lld rows processed"
+    },
+    "status": "machine",
+    "text": {
+      "other": "服务器正在重试 %1$@… 已处理 %2$lld 行"
+    }
+  },
+  "Server retrying restore…": {
+    "source": "Server retrying restore…",
+    "status": "machine",
+    "text": "服务器正在重试恢复…"
+  },
+  "Set Recurrence": {
+    "source": "Set Recurrence",
+    "status": "machine",
+    "text": "设置重复"
+  },
+  "Set as Default": {
+    "source": "Set as Default",
+    "status": "machine",
+    "text": "设为默认"
+  },
+  "Set home currency": {
+    "source": "Set home currency",
+    "status": "machine",
+    "text": "设置本位币"
+  },
+  "Setting up…": {
+    "source": "Setting up…",
+    "status": "machine",
+    "text": "正在设置…"
+  },
+  "Settings": {
+    "source": "Settings",
+    "status": "machine",
+    "text": "设置"
+  },
+  "Setup couldn't be finished.": {
+    "source": "Setup couldn't be finished.",
+    "status": "machine",
+    "text": "无法完成设置。"
+  },
+  "Share Analytics": {
+    "source": "Share Analytics",
+    "status": "machine",
+    "text": "共享分析数据"
+  },
+  "Share usage data and crash reports to help improve Financisto": {
+    "source": "Share usage data and crash reports to help improve Financisto",
+    "status": "machine",
+    "text": "共享使用数据和崩溃报告以帮助改进 Financisto"
+  },
+  "Short Code": {
+    "source": "Short Code",
+    "status": "machine",
+    "text": "代码"
+  },
+  "Show Category in Transfers": {
+    "source": "Show Category in Transfers",
+    "status": "machine",
+    "text": "在转账中显示分类"
+  },
+  "Show Location": {
+    "source": "Show Location",
+    "status": "machine",
+    "text": "显示地点"
+  },
+  "Show Payee": {
+    "source": "Show Payee",
+    "status": "machine",
+    "text": "显示交易对方"
+  },
+  "Show Tip": {
+    "source": "Show Tip",
+    "status": "machine",
+    "text": "显示提示"
+  },
+  "Sign in again to import documents.": {
+    "source": "Sign in again to import documents.",
+    "status": "machine",
+    "text": "请重新登录以导入文稿。"
+  },
+  "Sign in before syncing.": {
+    "source": "Sign in before syncing.",
+    "status": "machine",
+    "text": "同步前请先登录。"
+  },
+  "Sign-in failed (%lld): %@": {
+    "source": "Sign-in failed (%1$lld): %2$@",
+    "status": "machine",
+    "text": "登录失败（%1$lld）：%2$@"
+  },
+  "Signing out failed.": {
+    "source": "Signing out failed.",
+    "status": "machine",
+    "text": "退出登录失败。"
+  },
+  "Some changes on this device haven't reached the server. Log out anyway and lose them?": {
+    "source": "Some changes on this device haven't reached the server. Log out anyway and lose them?",
+    "status": "machine",
+    "text": "此设备上的部分更改尚未同步到服务器。仍要退出登录并丢失这些更改吗？"
+  },
+  "Sort": {
+    "source": "Sort",
+    "status": "machine",
+    "text": "排序"
+  },
+  "Sort Alphabetically": {
+    "source": "Sort Alphabetically",
+    "status": "machine",
+    "text": "按字母排序"
+  },
+  "Sort Order": {
+    "source": "Sort Order",
+    "status": "machine",
+    "text": "排序方式"
+  },
+  "Sort Subcategories A–Z": {
+    "source": "Sort Subcategories A–Z",
+    "status": "machine",
+    "text": "按字母排序子分类"
+  },
+  "Source": {
+    "source": "Source",
+    "status": "machine",
+    "text": "来源"
+  },
+  "Speak": {
+    "source": "Speak",
+    "status": "machine",
+    "text": "说话"
+  },
+  "Speech recognition isn't available for this language on this iPhone. Type instead.": {
+    "source": "Speech recognition isn't available for this language on this iPhone. Type instead.",
+    "status": "machine",
+    "text": "此 iPhone 上没有该语言的语音识别。请改为输入文字。"
+  },
+  "Speech recognition stopped. Tap to try again, or type.": {
+    "source": "Speech recognition stopped. Tap to try again, or type.",
+    "status": "machine",
+    "text": "语音识别已停止。轻点以重试，或改为输入文字。"
+  },
+  "Split": {
+    "source": "Split",
+    "status": "machine",
+    "text": "拆分"
+  },
+  "Splits must equal the transaction amount": {
+    "source": "Splits must equal the transaction amount",
+    "status": "machine",
+    "text": "拆分项之和必须等于交易金额"
+  },
+  "Spoken Language": {
+    "source": "Spoken Language",
+    "status": "machine",
+    "text": "所说语言"
+  },
+  "Start Date": {
+    "source": "Start Date",
+    "status": "machine",
+    "text": "开始日期"
+  },
+  "Statement": {
+    "source": "Statement",
+    "status": "machine",
+    "text": "对账单"
+  },
+  "Status": {
+    "source": "Status",
+    "status": "machine",
+    "text": "状态"
+  },
+  "Stop Listening": {
+    "source": "Stop Listening",
+    "status": "machine",
+    "text": "停止聆听"
+  },
+  "Stopped.": {
+    "source": "Stopped.",
+    "status": "machine",
+    "text": "已停止。"
+  },
+  "Stops on date": {
+    "source": "Stops on date",
+    "status": "machine",
+    "text": "在指定日期结束"
+  },
+  "Summary": {
+    "source": "Summary",
+    "status": "machine",
+    "text": "汇总"
+  },
+  "Support": {
+    "source": "Support",
+    "status": "machine",
+    "text": "支持"
+  },
+  "Symbol": {
+    "source": "Symbol",
+    "status": "machine",
+    "text": "符号"
+  },
+  "Symbol Format": {
+    "source": "Symbol Format",
+    "status": "machine",
+    "text": "符号格式"
+  },
+  "Sync Complete": {
+    "source": "Sync Complete",
+    "status": "machine",
+    "text": "同步完成"
+  },
+  "Sync Failed": {
+    "source": "Sync Failed",
+    "status": "machine",
+    "text": "同步失败"
+  },
+  "Sync Now": {
+    "source": "Sync Now",
+    "status": "machine",
+    "text": "立即同步"
+  },
+  "Sync failed, so the document cannot be matched to your accounts. %@": {
+    "source": "Sync failed, so the document cannot be matched to your accounts. %@",
+    "status": "machine",
+    "text": "同步失败，因此无法将文稿与您的账户匹配。%@"
+  },
+  "Sync failed, so the transaction cannot be matched to your accounts. %@": {
+    "source": "Sync failed, so the transaction cannot be matched to your accounts. %@",
+    "status": "machine",
+    "text": "同步失败，因此无法将交易与您的账户匹配。%@"
+  },
+  "Synced %@": {
+    "source": "Synced %@",
+    "status": "machine",
+    "text": "%@已同步"
+  },
+  "Synced just now": {
+    "source": "Synced just now",
+    "status": "machine",
+    "text": "刚刚已同步"
+  },
+  "Syncing your data…": {
+    "source": "Syncing your data…",
+    "status": "machine",
+    "text": "正在同步您的数据…"
+  },
+  "Syncing…": {
+    "source": "Syncing…",
+    "status": "machine",
+    "text": "正在同步…"
+  },
+  "TOTAL IN HOME CURRENCY": {
+    "source": "TOTAL IN HOME CURRENCY",
+    "status": "machine",
+    "text": "本位币总计"
+  },
+  "Take Next Photo": {
+    "source": "Take Next Photo",
+    "status": "machine",
+    "text": "拍下一张"
+  },
+  "Take Photo": {
+    "source": "Take Photo",
+    "status": "machine",
+    "text": "拍照"
+  },
+  "Tap + to add your first attribute.": {
+    "source": "Tap + to add your first attribute.",
+    "status": "machine",
+    "text": "轻点 + 添加您的第一个属性。"
+  },
+  "Tap + to add your first category.": {
+    "source": "Tap + to add your first category.",
+    "status": "machine",
+    "text": "轻点 + 添加您的第一个分类。"
+  },
+  "Tap + to add your first currency.": {
+    "source": "Tap + to add your first currency.",
+    "status": "machine",
+    "text": "轻点 + 添加您的第一种货币。"
+  },
+  "Tap + to add your first location.": {
+    "source": "Tap + to add your first location.",
+    "status": "machine",
+    "text": "轻点 + 添加您的第一个地点。"
+  },
+  "Tap + to add your first payee.": {
+    "source": "Tap + to add your first payee.",
+    "status": "machine",
+    "text": "轻点 + 添加您的第一个交易对方。"
+  },
+  "Tap + to add your first project.": {
+    "source": "Tap + to add your first project.",
+    "status": "machine",
+    "text": "轻点 + 添加您的第一个项目。"
+  },
+  "Tap + to create a new template, or save an existing transaction as a template from the Transactions tab.": {
+    "source": "Tap + to create a new template, or save an existing transaction as a template from the Transactions tab.",
+    "status": "machine",
+    "text": "轻点 + 新建模板，或在“交易”标签页将现有交易存储为模板。"
+  },
+  "Tap + to create a recurring transaction template.": {
+    "source": "Tap + to create a recurring transaction template.",
+    "status": "machine",
+    "text": "轻点 + 创建重复交易模板。"
+  },
+  "Tap + to create your first budget.": {
+    "source": "Tap + to create your first budget.",
+    "status": "machine",
+    "text": "轻点 + 创建您的第一个预算。"
+  },
+  "Tap + to record your first transaction.": {
+    "source": "Tap + to record your first transaction.",
+    "status": "machine",
+    "text": "轻点 + 记录您的第一笔交易。"
+  },
+  "Tap to speak, or tap the text to type.": {
+    "source": "Tap to speak, or tap the text to type.",
+    "status": "machine",
+    "text": "轻点以说话，或轻点文字以输入。"
+  },
+  "Template Name": {
+    "source": "Template Name",
+    "status": "machine",
+    "text": "模板名称"
+  },
+  "Template Saved": {
+    "source": "Template Saved",
+    "status": "machine",
+    "text": "模板已存储"
+  },
+  "Templates": {
+    "source": "Templates",
+    "status": "machine",
+    "text": "模板"
+  },
+  "Terms of Use": {
+    "source": "Terms of Use",
+    "status": "machine",
+    "text": "使用条款"
+  },
+  "Text": {
+    "source": "Text",
+    "status": "machine",
+    "text": "文本"
+  },
+  "The account was not deleted. Check the connection and try again.": {
+    "source": "The account was not deleted. Check the connection and try again.",
+    "status": "machine",
+    "text": "账号未删除。请检查网络连接后重试。"
+  },
+  "The connection was interrupted. Try again.": {
+    "source": "The connection was interrupted. Try again.",
+    "status": "machine",
+    "text": "连接已中断。请重试。"
+  },
+  "The database couldn't be updated for this version of the app. To keep your data safe, the app stays closed and nothing is synced.": {
+    "source": "The database couldn't be updated for this version of the app. To keep your data safe, the app stays closed and nothing is synced.",
+    "status": "machine",
+    "text": "无法为此版本的 App 更新数据库。为保护您的数据安全，App 将保持关闭，且不会同步任何内容。"
+  },
+  "The document could not be read.": {
+    "source": "The document could not be read.",
+    "status": "machine",
+    "text": "无法读取文稿。"
+  },
+  "The import failed. Try again.": {
+    "source": "The import failed. Try again.",
+    "status": "machine",
+    "text": "导入失败。请重试。"
+  },
+  "The operations do not match the statement's balances; some may be missing or misread.": {
+    "source": "The operations do not match the statement's balances; some may be missing or misread.",
+    "status": "machine",
+    "text": "明细与对账单余额不符，部分明细可能缺失或读取有误。"
+  },
+  "The operations match the statement's balances.": {
+    "source": "The operations match the statement's balances.",
+    "status": "machine",
+    "text": "明细与对账单余额相符。"
+  },
+  "The photo could not be taken. Try again.": {
+    "source": "The photo could not be taken. Try again.",
+    "status": "machine",
+    "text": "无法拍摄照片。请重试。"
+  },
+  "The photos don't look like one receipt. Import each receipt on its own.": {
+    "source": "The photos don't look like one receipt. Import each receipt on its own.",
+    "status": "machine",
+    "text": "这些照片看起来不是同一张收据。请分别导入每张收据。"
+  },
+  "The secure sign-in window could not be opened.": {
+    "source": "The secure sign-in window could not be opened.",
+    "status": "machine",
+    "text": "无法打开安全登录窗口。"
+  },
+  "The server address in Settings → Sync is not valid.": {
+    "source": "The server address in Settings → Sync is not valid.",
+    "status": "machine",
+    "text": "“设置”→“同步”中的服务器地址无效。"
+  },
+  "The server could not import this device's data: %@": {
+    "source": "The server could not import this device's data: %@",
+    "status": "machine",
+    "text": "服务器无法导入此设备的数据：%@"
+  },
+  "The server did not accept the sign-in. Sign in again.": {
+    "source": "The server did not accept the sign-in. Sign in again.",
+    "status": "machine",
+    "text": "服务器未接受登录。请重新登录。"
+  },
+  "The server did not finish importing this device's data in time.": {
+    "source": "The server did not finish importing this device's data in time.",
+    "status": "machine",
+    "text": "服务器未能及时完成此设备数据的导入。"
+  },
+  "The server didn't accept a change made on this device. Last synced: %@.": {
+    "source": "The server didn't accept a change made on this device. Last synced: %@.",
+    "status": "machine",
+    "text": "服务器未接受此设备上的一项更改。上次同步：%@。"
+  },
+  "The server failed (HTTP %lld). Try again later.": {
+    "source": "The server failed (HTTP %lld). Try again later.",
+    "status": "machine",
+    "text": "服务器出错（HTTP %lld）。请稍后重试。"
+  },
+  "The server rejected the request (HTTP %lld).": {
+    "source": "The server rejected the request (HTTP %lld).",
+    "status": "machine",
+    "text": "服务器拒绝了请求（HTTP %lld）。"
+  },
+  "The server rejected the request (HTTP %lld): %@": {
+    "source": "The server rejected the request (HTTP %1$lld): %2$@",
+    "status": "machine",
+    "text": "服务器拒绝了请求（HTTP %1$lld）：%2$@"
+  },
+  "The server sent a response the app could not read.": {
+    "source": "The server sent a response the app could not read.",
+    "status": "machine",
+    "text": "服务器发送了 App 无法读取的响应。"
+  },
+  "The session could not be saved securely (Keychain error %d).": {
+    "source": "The session could not be saved securely (Keychain error %d).",
+    "status": "machine",
+    "text": "无法安全存储会话（钥匙串错误 %d）。"
+  },
+  "The sign-in response did not match this request. Please try again.": {
+    "source": "The sign-in response did not match this request. Please try again.",
+    "status": "machine",
+    "text": "登录响应与此请求不匹配。请重试。"
+  },
+  "The sign-in response was not valid. Please try again.": {
+    "source": "The sign-in response was not valid. Please try again.",
+    "status": "machine",
+    "text": "登录响应无效。请重试。"
+  },
+  "The sign-in response was not valid: %@.": {
+    "source": "The sign-in response was not valid: %@.",
+    "status": "machine",
+    "text": "登录响应无效：%@。"
+  },
+  "The statement closes on the closing day; the payment is due on the payment day.": {
+    "source": "The statement closes on the closing day; the payment is due on the payment day.",
+    "status": "machine",
+    "text": "账单在账单日出账，需在还款日前还款。"
+  },
+  "The sync server could not be reached.": {
+    "source": "The sync server could not be reached.",
+    "status": "machine",
+    "text": "无法连接到同步服务器。"
+  },
+  "The sync tables are missing: the database migration has not run.": {
+    "source": "The sync tables are missing: the database migration has not run.",
+    "status": "machine",
+    "text": "同步表缺失：数据库迁移尚未运行。"
+  },
+  "The transaction is saved on this device and synced as usual.": {
+    "source": "The transaction is saved on this device and synced as usual.",
+    "status": "machine",
+    "text": "交易已存储在此设备上，并将照常同步。"
+  },
+  "The transactions are saved on this device and synced as usual.": {
+    "source": "The transactions are saved on this device and synced as usual.",
+    "status": "machine",
+    "text": "交易已存储在此设备上，并将照常同步。"
+  },
+  "The upload did not finish. Try again.": {
+    "source": "The upload did not finish. Try again.",
+    "status": "machine",
+    "text": "上传未完成。请重试。"
+  },
+  "The upload failed. Try again.": {
+    "source": "The upload failed. Try again.",
+    "status": "machine",
+    "text": "上传失败。请重试。"
+  },
+  "There are no market rates for this currency: add a rate in Settings → Exchange Rates.": {
+    "source": "There are no market rates for this currency: add a rate in Settings → Exchange Rates.",
+    "status": "machine",
+    "text": "此货币没有市场汇率：请在设置 → 汇率中添加汇率。"
+  },
+  "There are no market rates for this pair.": {
+    "source": "There are no market rates for this pair.",
+    "status": "machine",
+    "text": "此货币对没有市场汇率。"
+  },
+  "There is no market rate for this date.": {
+    "source": "There is no market rate for this date.",
+    "status": "machine",
+    "text": "此日期没有市场汇率。"
+  },
+  "These photos don't look like parts of one receipt or one statement. Try again with clearer photos.": {
+    "source": "These photos don't look like parts of one receipt or one statement. Try again with clearer photos.",
+    "status": "machine",
+    "text": "这些照片看起来不是同一张收据或同一份对账单的各个部分。请用更清晰的照片重试。"
+  },
+  "These screenshots are from different accounts. Import each account on its own.": {
+    "source": "These screenshots are from different accounts. Import each account on its own.",
+    "status": "machine",
+    "text": "这些截屏来自不同的账户。请分别导入每个账户。"
+  },
+  "These words don't describe a transaction. Say what you paid or received, how much, and from which account.": {
+    "source": "These words don't describe a transaction. Say what you paid or received, how much, and from which account.",
+    "status": "machine",
+    "text": "这些话没有描述交易。请说明您支付或收到了什么、金额多少、用的哪个账户。"
+  },
+  "This CSV file is larger than 10 MB.": {
+    "source": "This CSV file is larger than 10 MB.",
+    "status": "machine",
+    "text": "此 CSV 文件大于 10 MB。"
+  },
+  "This Entry": {
+    "source": "This Entry",
+    "status": "machine",
+    "text": "仅此周期"
+  },
+  "This PDF is larger than 50 MB.": {
+    "source": "This PDF is larger than 50 MB.",
+    "status": "machine",
+    "text": "此 PDF 大于 50 MB。"
+  },
+  "This QIF file is larger than 10 MB.": {
+    "source": "This QIF file is larger than 10 MB.",
+    "status": "machine",
+    "text": "此 QIF 文件大于 10 MB。"
+  },
+  "This account has been deleted.": {
+    "source": "This account has been deleted.",
+    "status": "machine",
+    "text": "此账号已删除。"
+  },
+  "This attribute is used by categories or transactions. Remove it from those first.": {
+    "source": "This attribute is used by categories or transactions. Remove it from those first.",
+    "status": "machine",
+    "text": "此属性正被分类或交易使用。请先从中移除。"
+  },
+  "This cannot be undone.": {
+    "source": "This cannot be undone.",
+    "status": "machine",
+    "text": "此操作无法撤销。"
+  },
+  "This cannot be undone. Running balances will be recalculated.": {
+    "source": "This cannot be undone. Running balances will be recalculated.",
+    "status": "machine",
+    "text": "此操作无法撤销。将重新计算累计余额。"
+  },
+  "This category has subcategories. Delete them first.": {
+    "source": "This category has subcategories. Delete them first.",
+    "status": "machine",
+    "text": "此分类包含子分类。请先删除子分类。"
+  },
+  "This category is used by transactions.": {
+    "source": "This category is used by transactions.",
+    "status": "machine",
+    "text": "此分类正被交易使用。"
+  },
+  "This currency is used by %lld accounts. Remove the currency from those accounts first.": {
+    "source": {
+      "one": "This currency is used by %lld account. Remove the currency from that account first.",
+      "other": "This currency is used by %lld accounts. Remove the currency from those accounts first."
+    },
+    "status": "machine",
+    "text": {
+      "other": "此货币正被 %lld 个账户使用。请先从这些账户中移除此货币。"
+    }
+  },
+  "This document can't be imported yet.": {
+    "source": "This document can't be imported yet.",
+    "status": "machine",
+    "text": "暂不支持导入此文稿。"
+  },
+  "This document is too long to import at once: at most 20 pages, or about 150 statement lines.": {
+    "source": "This document is too long to import at once: at most 20 pages, or about 150 statement lines.",
+    "status": "machine",
+    "text": "此文稿过长，无法一次导入：最多 20 页，或约 150 条对账单明细。"
+  },
+  "This doesn't look like a receipt or a statement.": {
+    "source": "This doesn't look like a receipt or a statement.",
+    "status": "machine",
+    "text": "这看起来不像收据或对账单。"
+  },
+  "This file could not be read.": {
+    "source": "This file could not be read.",
+    "status": "machine",
+    "text": "无法读取此文件。"
+  },
+  "This file has several accounts. Import each account on its own.": {
+    "source": "This file has several accounts. Import each account on its own.",
+    "status": "machine",
+    "text": "此文件包含多个账户。请分别导入每个账户。"
+  },
+  "This image could not be read.": {
+    "source": "This image could not be read.",
+    "status": "machine",
+    "text": "无法读取此图像。"
+  },
+  "This kind of file cannot be imported.": {
+    "source": "This kind of file cannot be imported.",
+    "status": "machine",
+    "text": "无法导入此类文件。"
+  },
+  "This payee is used by transactions. Remove it from those transactions first.": {
+    "source": "This payee is used by transactions. Remove it from those transactions first.",
+    "status": "machine",
+    "text": "此交易对方正被交易使用。请先从这些交易中移除。"
+  },
+  "This project is used by transactions. Remove it from those transactions first.": {
+    "source": "This project is used by transactions. Remove it from those transactions first.",
+    "status": "machine",
+    "text": "此项目正被交易使用。请先从这些交易中移除。"
+  },
+  "This statement has too many operations to import at once: %lld. The limit is %lld.": {
+    "source": "This statement has too many operations to import at once: %1$lld. The limit is %2$lld.",
+    "status": "machine",
+    "text": "此对账单的明细过多，无法一次导入：%lld 条。上限为 %lld 条。"
+  },
+  "This will mark the selected transactions as cleared.": {
+    "source": "This will mark the selected transactions as cleared.",
+    "status": "machine",
+    "text": "所选交易将标记为已结算。"
+  },
+  "This will mark the selected transactions as reconciled.": {
+    "source": "This will mark the selected transactions as reconciled.",
+    "status": "machine",
+    "text": "所选交易将标记为已对账。"
+  },
+  "This will permanently delete this scheduled transaction template.": {
+    "source": "This will permanently delete this scheduled transaction template.",
+    "status": "machine",
+    "text": "此计划交易模板将被永久删除。"
+  },
+  "This will permanently delete this template.": {
+    "source": "This will permanently delete this template.",
+    "status": "machine",
+    "text": "此模板将被永久删除。"
+  },
+  "This will repair account balances and system entities.": {
+    "source": "This will repair account balances and system entities.",
+    "status": "machine",
+    "text": "这将修复账户余额和系统数据。"
+  },
+  "To": {
+    "source": "To",
+    "status": "machine",
+    "text": "至"
+  },
+  "To Account": {
+    "source": "To Account",
+    "status": "machine",
+    "text": "转入账户"
+  },
+  "To Currency": {
+    "source": "To Currency",
+    "status": "machine",
+    "text": "目标货币"
+  },
+  "Today": {
+    "source": "Today",
+    "status": "machine",
+    "text": "今天"
+  },
+  "Tomorrow": {
+    "source": "Tomorrow",
+    "status": "machine",
+    "text": "明天"
+  },
+  "Total": {
+    "source": "Total",
+    "status": "machine",
+    "text": "总计"
+  },
+  "Totals use market rates automatically. Tap + to use your own rates for a pair.": {
+    "source": "Totals use market rates automatically. Tap + to use your own rates for a pair.",
+    "status": "machine",
+    "text": "合计会自动使用市场汇率。轻点 + 可为货币对使用您自己的汇率。"
+  },
+  "Transaction": {
+    "source": "Transaction",
+    "status": "machine",
+    "text": "交易"
+  },
+  "Transaction Form": {
+    "source": "Transaction Form",
+    "status": "machine",
+    "text": "交易表单"
+  },
+  "Transaction Total": {
+    "source": "Transaction Total",
+    "status": "machine",
+    "text": "交易总计"
+  },
+  "Transaction Total: %@": {
+    "source": "Transaction Total: %@",
+    "status": "machine",
+    "text": "交易总计：%@"
+  },
+  "Transaction Total: Set home currency": {
+    "source": "Transaction Total: Set home currency",
+    "status": "machine",
+    "text": "交易总计：设置本位币"
+  },
+  "Transaction saved as a reusable template.": {
+    "source": "Transaction saved as a reusable template.",
+    "status": "machine",
+    "text": "交易已存储为可重复使用的模板。"
+  },
+  "Transactions": {
+    "source": "Transactions",
+    "status": "machine",
+    "text": "交易"
+  },
+  "Transfer": {
+    "source": "Transfer",
+    "status": "machine",
+    "text": "转账"
+  },
+  "Transfer from %@": {
+    "source": "Transfer from %@",
+    "status": "machine",
+    "text": "从 %@ 转入"
+  },
+  "Transfer to %@": {
+    "source": "Transfer to %@",
+    "status": "machine",
+    "text": "转账至 %@"
+  },
+  "Try Again": {
+    "source": "Try Again",
+    "status": "machine",
+    "text": "重试"
+  },
+  "Try Another Document": {
+    "source": "Try Another Document",
+    "status": "machine",
+    "text": "尝试其他文稿"
+  },
+  "Try adjusting your filters.": {
+    "source": "Try adjusting your filters.",
+    "status": "machine",
+    "text": "请尝试调整筛选条件。"
+  },
+  "Type": {
+    "source": "Type",
+    "status": "machine",
+    "text": "类型"
+  },
+  "Type cannot be changed while attribute is in use.": {
+    "source": "Type cannot be changed while attribute is in use.",
+    "status": "machine",
+    "text": "属性使用期间无法更改类型。"
+  },
+  "Unable to save category. Try again.": {
+    "source": "Unable to save category. Try again.",
+    "status": "machine",
+    "text": "无法存储分类。请重试。"
+  },
+  "Unchecked operations are not saved. Operations that look like transactions you already have start unchecked.": {
+    "source": "Unchecked operations are not saved. Operations that look like transactions you already have start unchecked.",
+    "status": "machine",
+    "text": "未勾选的明细不会存储。与现有交易相似的明细默认不勾选。"
+  },
+  "Understanding your words…": {
+    "source": "Understanding your words…",
+    "status": "machine",
+    "text": "正在理解您说的话…"
+  },
+  "Unknown": {
+    "source": "Unknown",
+    "status": "machine",
+    "text": "未知"
+  },
+  "Unknown error": {
+    "source": "Unknown error",
+    "status": "machine",
+    "text": "未知错误"
+  },
+  "Unreconciled": {
+    "source": "Unreconciled",
+    "status": "machine",
+    "text": "未对账"
+  },
+  "Unsplit": {
+    "source": "Unsplit",
+    "status": "machine",
+    "text": "未分配"
+  },
+  "Update This Transaction": {
+    "source": "Update This Transaction",
+    "status": "machine",
+    "text": "更新这笔交易"
+  },
+  "Uploading…": {
+    "source": "Uploading…",
+    "status": "machine",
+    "text": "正在上传…"
+  },
+  "Values": {
+    "source": "Values",
+    "status": "machine",
+    "text": "值"
+  },
+  "Waiting for server restore…": {
+    "source": "Waiting for server restore…",
+    "status": "machine",
+    "text": "正在等待服务器恢复数据…"
+  },
+  "Waiting to be read…": {
+    "source": "Waiting to be read…",
+    "status": "machine",
+    "text": "等待读取…"
+  },
+  "Week": {
+    "source": "Week",
+    "status": "machine",
+    "text": "周"
+  },
+  "Weekly": {
+    "source": "Weekly",
+    "status": "machine",
+    "text": "每周"
+  },
+  "When off, this account's transactions are left out of totals and reports.": {
+    "source": "When off, this account's transactions are left out of totals and reports.",
+    "status": "machine",
+    "text": "关闭后，此账户的交易不计入总计和报表。"
+  },
+  "Working…": {
+    "source": "Working…",
+    "status": "machine",
+    "text": "正在处理…"
+  },
+  "Year": {
+    "source": "Year",
+    "status": "machine",
+    "text": "年"
+  },
+  "Yes": {
+    "source": "Yes",
+    "status": "machine",
+    "text": "是"
+  },
+  "Yesterday": {
+    "source": "Yesterday",
+    "status": "machine",
+    "text": "昨天"
+  },
+  "You manage the pairs below: totals use only your rates for them, never market rates. Delete a pair's rates to use market rates again.": {
+    "source": "You manage the pairs below: totals use only your rates for them, never market rates. Delete a pair's rates to use market rates again.",
+    "status": "machine",
+    "text": "以下货币对由您自行管理：合计只使用您为其设定的汇率，不使用市场汇率。删除某个货币对的汇率即可恢复使用市场汇率。"
+  },
+  "You manage this pair's rates: add one on or before that date in Settings → Exchange Rates.": {
+    "source": "You manage this pair's rates: add one on or before that date in Settings → Exchange Rates.",
+    "status": "machine",
+    "text": "此货币对的汇率由您自行管理：请在设置 → 汇率中添加该日期或更早的汇率。"
+  },
+  "You've reached this month's limit for importing documents. Try again next month.": {
+    "source": "You've reached this month's limit for importing documents. Try again next month.",
+    "status": "machine",
+    "text": "您已达到本月导入文稿的次数上限。请下月再试。"
+  },
+  "You've reached today's limit for Say It. Try again tomorrow.": {
+    "source": "You've reached today's limit for Say It. Try again tomorrow.",
+    "status": "machine",
+    "text": "您今天的“说出来”次数已达上限。请明天再试。"
+  },
+  "You've reached today's limit for importing documents. Try again tomorrow.": {
+    "source": "You've reached today's limit for importing documents. Try again tomorrow.",
+    "status": "machine",
+    "text": "您已达到今日导入文稿的次数上限。请明天再试。"
+  },
+  "Your data has been imported successfully.": {
+    "source": "Your data has been imported successfully.",
+    "status": "machine",
+    "text": "您的数据已成功导入。"
+  },
+  "[Custom: %@]": {
+    "source": "[Custom: %@]",
+    "status": "machine",
+    "text": "[自定义：%@]"
+  },
+  "category.alcohol": {
+    "source": "Alcohol & Tobacco",
+    "status": "machine",
+    "text": "烟酒"
+  },
+  "category.alcohol.alcohol": {
+    "source": "Alcohol",
+    "status": "machine",
+    "text": "酒类"
+  },
+  "category.alcohol.tobacco": {
+    "source": "Tobacco",
+    "status": "machine",
+    "text": "烟草"
+  },
+  "category.education": {
+    "source": "Education",
+    "status": "machine",
+    "text": "教育"
+  },
+  "category.education.supplies": {
+    "source": "Books & Supplies",
+    "status": "machine",
+    "text": "书本与文具"
+  },
+  "category.education.tuition": {
+    "source": "Tuition & Courses",
+    "status": "machine",
+    "text": "学费与课程"
+  },
+  "category.entertainment": {
+    "source": "Entertainment",
+    "status": "machine",
+    "text": "娱乐"
+  },
+  "category.entertainment.events": {
+    "source": "Events & Tickets",
+    "status": "machine",
+    "text": "演出与门票"
+  },
+  "category.entertainment.hobbies": {
+    "source": "Hobbies",
+    "status": "machine",
+    "text": "兴趣爱好"
+  },
+  "category.entertainment.subscriptions": {
+    "source": "Subscriptions",
+    "status": "machine",
+    "text": "会员订阅"
+  },
+  "category.family": {
+    "source": "Family & Pets",
+    "status": "machine",
+    "text": "家庭与宠物"
+  },
+  "category.family.childcare": {
+    "source": "Childcare",
+    "status": "machine",
+    "text": "托育"
+  },
+  "category.family.kids": {
+    "source": "Kids' Activities",
+    "status": "machine",
+    "text": "儿童活动"
+  },
+  "category.family.pets": {
+    "source": "Pets",
+    "status": "machine",
+    "text": "宠物"
+  },
+  "category.finance": {
+    "source": "Finance",
+    "status": "machine",
+    "text": "金融"
+  },
+  "category.finance.fees": {
+    "source": "Bank Fees & Interest",
+    "status": "machine",
+    "text": "银行费用与利息"
+  },
+  "category.finance.fines": {
+    "source": "Fines",
+    "status": "machine",
+    "text": "罚款"
+  },
+  "category.finance.insurance": {
+    "source": "Insurance",
+    "status": "machine",
+    "text": "保险"
+  },
+  "category.finance.taxes": {
+    "source": "Taxes",
+    "status": "machine",
+    "text": "税费"
+  },
+  "category.food": {
+    "source": "Food",
+    "status": "machine",
+    "text": "餐饮"
+  },
+  "category.food.groceries": {
+    "source": "Groceries",
+    "status": "machine",
+    "text": "食品杂货"
+  },
+  "category.food.restaurants": {
+    "source": "Restaurants & Cafés",
+    "status": "machine",
+    "text": "餐厅与咖啡馆"
+  },
+  "category.food.takeaway": {
+    "source": "Takeaway & Delivery",
+    "status": "machine",
+    "text": "外卖与打包"
+  },
+  "category.gifts": {
+    "source": "Gifts & Donations",
+    "status": "machine",
+    "text": "礼物与捐赠"
+  },
+  "category.gifts.charity": {
+    "source": "Charity",
+    "status": "machine",
+    "text": "慈善捐款"
+  },
+  "category.gifts.gifts": {
+    "source": "Gifts",
+    "status": "machine",
+    "text": "送礼"
+  },
+  "category.health": {
+    "source": "Health & Personal Care",
+    "status": "machine",
+    "text": "健康与个人护理"
+  },
+  "category.health.beauty": {
+    "source": "Hair & Beauty",
+    "status": "machine",
+    "text": "美发与美容"
+  },
+  "category.health.fitness": {
+    "source": "Sport & Fitness",
+    "status": "machine",
+    "text": "运动与健身"
+  },
+  "category.health.medical": {
+    "source": "Medical",
+    "status": "machine",
+    "text": "医疗"
+  },
+  "category.health.pharmacy": {
+    "source": "Pharmacy",
+    "status": "machine",
+    "text": "药品"
+  },
+  "category.housing": {
+    "source": "Housing",
+    "status": "machine",
+    "text": "住房"
+  },
+  "category.housing.household": {
+    "source": "Repairs & Household",
+    "status": "machine",
+    "text": "维修与家居"
+  },
+  "category.housing.internet": {
+    "source": "Internet & Phone",
+    "status": "machine",
+    "text": "网费与话费"
+  },
+  "category.housing.mortgage": {
+    "source": "Mortgage",
+    "status": "machine",
+    "text": "房贷"
+  },
+  "category.housing.rent": {
+    "source": "Rent",
+    "status": "machine",
+    "text": "房租"
+  },
+  "category.housing.utilities": {
+    "source": "Utilities",
+    "status": "machine",
+    "text": "水电燃气"
+  },
+  "category.income": {
+    "source": "Income",
+    "status": "machine",
+    "text": "收入"
+  },
+  "category.income.bonus": {
+    "source": "Bonus",
+    "status": "machine",
+    "text": "奖金"
+  },
+  "category.income.freelance": {
+    "source": "Freelance & Business",
+    "status": "machine",
+    "text": "自由职业与经营"
+  },
+  "category.income.gifts": {
+    "source": "Gifts Received",
+    "status": "machine",
+    "text": "礼金收入"
+  },
+  "category.income.investments": {
+    "source": "Interest & Dividends",
+    "status": "machine",
+    "text": "利息与股息"
+  },
+  "category.income.refunds": {
+    "source": "Refunds",
+    "status": "machine",
+    "text": "退款"
+  },
+  "category.income.rental": {
+    "source": "Rental Income",
+    "status": "machine",
+    "text": "租金收入"
+  },
+  "category.income.salary": {
+    "source": "Salary",
+    "status": "machine",
+    "text": "工资"
+  },
+  "category.shopping": {
+    "source": "Shopping",
+    "status": "machine",
+    "text": "购物"
+  },
+  "category.shopping.clothing": {
+    "source": "Clothing & Shoes",
+    "status": "machine",
+    "text": "服装与鞋类"
+  },
+  "category.shopping.electronics": {
+    "source": "Electronics",
+    "status": "machine",
+    "text": "电子产品"
+  },
+  "category.transport": {
+    "source": "Transport",
+    "status": "machine",
+    "text": "交通"
+  },
+  "category.transport.car": {
+    "source": "Car Service & Repairs",
+    "status": "machine",
+    "text": "汽车保养与维修"
+  },
+  "category.transport.fuel": {
+    "source": "Fuel",
+    "status": "machine",
+    "text": "加油与充电"
+  },
+  "category.transport.parking": {
+    "source": "Parking & Tolls",
+    "status": "machine",
+    "text": "停车与过路费"
+  },
+  "category.transport.public": {
+    "source": "Public Transport & Taxi",
+    "status": "machine",
+    "text": "公交与打车"
+  },
+  "category.travel": {
+    "source": "Travel",
+    "status": "machine",
+    "text": "旅行"
+  },
+  "category.travel.bookings": {
+    "source": "Tickets & Bookings",
+    "status": "machine",
+    "text": "机票车票与住宿"
+  },
+  "category.travel.holiday": {
+    "source": "Holiday Spending",
+    "status": "machine",
+    "text": "度假消费"
+  },
+  "day": {
+    "source": "day",
+    "status": "machine",
+    "text": "天"
+  },
+  "first": {
+    "source": "first",
+    "status": "machine",
+    "text": "第一个"
+  },
+  "fourth": {
+    "source": "fourth",
+    "status": "machine",
+    "text": "第四个"
+  },
+  "home currency": {
+    "source": "home currency",
+    "status": "machine",
+    "text": "本位币"
+  },
+  "last": {
+    "source": "last",
+    "status": "machine",
+    "text": "最后一个"
+  },
+  "never": {
+    "source": "never",
+    "status": "machine",
+    "text": "从未"
+  },
+  "on the first Friday": {
+    "source": "on the first Friday",
+    "status": "machine",
+    "text": "第一个星期五"
+  },
+  "on the first Monday": {
+    "source": "on the first Monday",
+    "status": "machine",
+    "text": "第一个星期一"
+  },
+  "on the first Saturday": {
+    "source": "on the first Saturday",
+    "status": "machine",
+    "text": "第一个星期六"
+  },
+  "on the first Sunday": {
+    "source": "on the first Sunday",
+    "status": "machine",
+    "text": "第一个星期日"
+  },
+  "on the first Thursday": {
+    "source": "on the first Thursday",
+    "status": "machine",
+    "text": "第一个星期四"
+  },
+  "on the first Tuesday": {
+    "source": "on the first Tuesday",
+    "status": "machine",
+    "text": "第一个星期二"
+  },
+  "on the first Wednesday": {
+    "source": "on the first Wednesday",
+    "status": "machine",
+    "text": "第一个星期三"
+  },
+  "on the first day": {
+    "source": "on the first day",
+    "status": "machine",
+    "text": "第一天"
+  },
+  "on the first weekday": {
+    "source": "on the first weekday",
+    "status": "machine",
+    "text": "第一个工作日"
+  },
+  "on the first weekend day": {
+    "source": "on the first weekend day",
+    "status": "machine",
+    "text": "第一个周末日"
+  },
+  "on the fourth Friday": {
+    "source": "on the fourth Friday",
+    "status": "machine",
+    "text": "第四个星期五"
+  },
+  "on the fourth Monday": {
+    "source": "on the fourth Monday",
+    "status": "machine",
+    "text": "第四个星期一"
+  },
+  "on the fourth Saturday": {
+    "source": "on the fourth Saturday",
+    "status": "machine",
+    "text": "第四个星期六"
+  },
+  "on the fourth Sunday": {
+    "source": "on the fourth Sunday",
+    "status": "machine",
+    "text": "第四个星期日"
+  },
+  "on the fourth Thursday": {
+    "source": "on the fourth Thursday",
+    "status": "machine",
+    "text": "第四个星期四"
+  },
+  "on the fourth Tuesday": {
+    "source": "on the fourth Tuesday",
+    "status": "machine",
+    "text": "第四个星期二"
+  },
+  "on the fourth Wednesday": {
+    "source": "on the fourth Wednesday",
+    "status": "machine",
+    "text": "第四个星期三"
+  },
+  "on the fourth day": {
+    "source": "on the fourth day",
+    "status": "machine",
+    "text": "第四天"
+  },
+  "on the fourth weekday": {
+    "source": "on the fourth weekday",
+    "status": "machine",
+    "text": "第四个工作日"
+  },
+  "on the fourth weekend day": {
+    "source": "on the fourth weekend day",
+    "status": "machine",
+    "text": "第四个周末日"
+  },
+  "on the last Friday": {
+    "source": "on the last Friday",
+    "status": "machine",
+    "text": "最后一个星期五"
+  },
+  "on the last Monday": {
+    "source": "on the last Monday",
+    "status": "machine",
+    "text": "最后一个星期一"
+  },
+  "on the last Saturday": {
+    "source": "on the last Saturday",
+    "status": "machine",
+    "text": "最后一个星期六"
+  },
+  "on the last Sunday": {
+    "source": "on the last Sunday",
+    "status": "machine",
+    "text": "最后一个星期日"
+  },
+  "on the last Thursday": {
+    "source": "on the last Thursday",
+    "status": "machine",
+    "text": "最后一个星期四"
+  },
+  "on the last Tuesday": {
+    "source": "on the last Tuesday",
+    "status": "machine",
+    "text": "最后一个星期二"
+  },
+  "on the last Wednesday": {
+    "source": "on the last Wednesday",
+    "status": "machine",
+    "text": "最后一个星期三"
+  },
+  "on the last day": {
+    "source": "on the last day",
+    "status": "machine",
+    "text": "最后一天"
+  },
+  "on the last weekday": {
+    "source": "on the last weekday",
+    "status": "machine",
+    "text": "最后一个工作日"
+  },
+  "on the last weekend day": {
+    "source": "on the last weekend day",
+    "status": "machine",
+    "text": "最后一个周末日"
+  },
+  "on the second Friday": {
+    "source": "on the second Friday",
+    "status": "machine",
+    "text": "第二个星期五"
+  },
+  "on the second Monday": {
+    "source": "on the second Monday",
+    "status": "machine",
+    "text": "第二个星期一"
+  },
+  "on the second Saturday": {
+    "source": "on the second Saturday",
+    "status": "machine",
+    "text": "第二个星期六"
+  },
+  "on the second Sunday": {
+    "source": "on the second Sunday",
+    "status": "machine",
+    "text": "第二个星期日"
+  },
+  "on the second Thursday": {
+    "source": "on the second Thursday",
+    "status": "machine",
+    "text": "第二个星期四"
+  },
+  "on the second Tuesday": {
+    "source": "on the second Tuesday",
+    "status": "machine",
+    "text": "第二个星期二"
+  },
+  "on the second Wednesday": {
+    "source": "on the second Wednesday",
+    "status": "machine",
+    "text": "第二个星期三"
+  },
+  "on the second day": {
+    "source": "on the second day",
+    "status": "machine",
+    "text": "第二天"
+  },
+  "on the second weekday": {
+    "source": "on the second weekday",
+    "status": "machine",
+    "text": "第二个工作日"
+  },
+  "on the second weekend day": {
+    "source": "on the second weekend day",
+    "status": "machine",
+    "text": "第二个周末日"
+  },
+  "on the third Friday": {
+    "source": "on the third Friday",
+    "status": "machine",
+    "text": "第三个星期五"
+  },
+  "on the third Monday": {
+    "source": "on the third Monday",
+    "status": "machine",
+    "text": "第三个星期一"
+  },
+  "on the third Saturday": {
+    "source": "on the third Saturday",
+    "status": "machine",
+    "text": "第三个星期六"
+  },
+  "on the third Sunday": {
+    "source": "on the third Sunday",
+    "status": "machine",
+    "text": "第三个星期日"
+  },
+  "on the third Thursday": {
+    "source": "on the third Thursday",
+    "status": "machine",
+    "text": "第三个星期四"
+  },
+  "on the third Tuesday": {
+    "source": "on the third Tuesday",
+    "status": "machine",
+    "text": "第三个星期二"
+  },
+  "on the third Wednesday": {
+    "source": "on the third Wednesday",
+    "status": "machine",
+    "text": "第三个星期三"
+  },
+  "on the third day": {
+    "source": "on the third day",
+    "status": "machine",
+    "text": "第三天"
+  },
+  "on the third weekday": {
+    "source": "on the third weekday",
+    "status": "machine",
+    "text": "第三个工作日"
+  },
+  "on the third weekend day": {
+    "source": "on the third weekend day",
+    "status": "machine",
+    "text": "第三个周末日"
+  },
+  "recurrence.monthlyOnDay": {
+    "source": "%1$@ %2$@",
+    "status": "machine",
+    "text": "%1$@的%2$@"
+  },
+  "second": {
+    "source": "second",
+    "status": "machine",
+    "text": "第二个"
+  },
+  "third": {
+    "source": "third",
+    "status": "machine",
+    "text": "第三个"
+  },
+  "unknown date": {
+    "source": "unknown date",
+    "status": "machine",
+    "text": "未知日期"
+  },
+  "via %@": {
+    "source": "via %@",
+    "status": "machine",
+    "text": "经由 %@"
+  },
+  "weekday": {
+    "source": "weekday",
+    "status": "machine",
+    "text": "工作日"
+  },
+  "weekend day": {
+    "source": "weekend day",
+    "status": "machine",
+    "text": "周末日"
+  }
+}

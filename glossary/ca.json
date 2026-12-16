@@ -1,0 +1,150 @@
+{
+  "style": "Informal tu, as in Apple's Catalan iOS. Buttons and menu items use the tu imperative (Desa, Elimina, Cancel·la), titles use sentence case, and instructions also use the imperative (Toca, Tria).",
+  "terms": {
+    "account": {
+      "note": "A place money is kept: bank account, card, cash, and so on",
+      "translation": "compte"
+    },
+    "assets": {
+      "translation": "actius"
+    },
+    "attribute": {
+      "note": "A custom field the user adds to a category",
+      "translation": "atribut"
+    },
+    "backup": {
+      "note": "Noun: a saved copy of the user's data",
+      "translation": "còpia de seguretat"
+    },
+    "balance": {
+      "note": "The amount in an account",
+      "translation": "saldo"
+    },
+    "budget": {
+      "note": "A spending limit for a period",
+      "translation": "pressupost"
+    },
+    "card issuer": {
+      "note": "The card's brand, such as Visa or Mastercard",
+      "translation": "emissor de la targeta"
+    },
+    "cash": {
+      "translation": "efectiu"
+    },
+    "category": {
+      "note": "Spending or income group, may be nested",
+      "translation": "categoria"
+    },
+    "cleared": {
+      "note": "Transaction status: the bank has processed it",
+      "translation": "processada"
+    },
+    "credit card": {
+      "translation": "targeta de crèdit"
+    },
+    "credit limit": {
+      "translation": "límit de crèdit"
+    },
+    "currency": {
+      "translation": "moneda"
+    },
+    "debit card": {
+      "translation": "targeta de dèbit"
+    },
+    "exchange rate": {
+      "translation": "tipus de canvi"
+    },
+    "expense": {
+      "translation": "despesa"
+    },
+    "filter": {
+      "translation": "filtre"
+    },
+    "income": {
+      "translation": "ingrés"
+    },
+    "liabilities": {
+      "translation": "passius"
+    },
+    "location": {
+      "note": "Where a transaction happened",
+      "translation": "ubicació"
+    },
+    "net worth": {
+      "note": "Assets minus liabilities",
+      "translation": "patrimoni net"
+    },
+    "opening balance": {
+      "note": "The amount an account starts with",
+      "translation": "saldo inicial"
+    },
+    "payee": {
+      "note": "Who was paid, or who paid the user",
+      "translation": "contrapart"
+    },
+    "pending": {
+      "note": "Transaction status: not yet processed",
+      "translation": "pendent"
+    },
+    "project": {
+      "note": "A user-defined tag that groups transactions across categories",
+      "translation": "projecte"
+    },
+    "receipt": {
+      "note": "Proof of a purchase, from a shop",
+      "translation": "tiquet"
+    },
+    "reconcile": {
+      "note": "Verb: confirm a transaction against the bank's statement",
+      "translation": "conciliar"
+    },
+    "reconciled": {
+      "note": "Transaction status: confirmed against a statement",
+      "translation": "conciliada"
+    },
+    "recurring": {
+      "note": "Adjective: repeating on a schedule",
+      "translation": "periòdic"
+    },
+    "report": {
+      "note": "A chart or summary of spending",
+      "translation": "informe"
+    },
+    "restore": {
+      "note": "Verb: bring data back from a backup",
+      "translation": "restaurar"
+    },
+    "scheduled": {
+      "note": "Adjective: a transaction set to happen at a future date",
+      "translation": "programada"
+    },
+    "split": {
+      "note": "Noun: one transaction divided across several categories",
+      "translation": "divisió"
+    },
+    "statement": {
+      "note": "A document from the bank listing transactions",
+      "translation": "extracte"
+    },
+    "sync": {
+      "note": "Keeping data the same across the user's devices",
+      "translation": "sincronització"
+    },
+    "template": {
+      "note": "A saved transaction to reuse",
+      "translation": "plantilla"
+    },
+    "transaction": {
+      "note": "One recorded money movement",
+      "translation": "transacció"
+    },
+    "transfer": {
+      "note": "Noun: money moved between two of the user's own accounts",
+      "translation": "traspàs"
+    },
+    "unreconciled": {
+      "note": "Transaction status: not yet confirmed",
+      "translation": "no conciliada"
+    }
+  }
+}

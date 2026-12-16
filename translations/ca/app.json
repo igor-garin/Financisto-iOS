@@ -1,0 +1,4191 @@
+{
+  "%@ (Active)": {
+    "source": "%@ (Active)",
+    "status": "machine",
+    "text": "%@ (activat)"
+  },
+  "%@ and %lld more": {
+    "source": {
+      "one": "%1$@ and %2$lld more",
+      "other": "%1$@ and %2$lld more"
+    },
+    "status": "machine",
+    "text": {
+      "many": "%1$@ i %2$lld més",
+      "one": "%1$@ i %2$lld més",
+      "other": "%1$@ i %2$lld més"
+    }
+  },
+  "%@ for %lld times": {
+    "source": {
+      "one": "%1$@ for %2$lld time",
+      "other": "%1$@ for %2$lld times"
+    },
+    "status": "machine",
+    "text": {
+      "many": "%1$@, %2$lld vegades en total",
+      "one": "%1$@, %2$lld vegada en total",
+      "other": "%1$@, %2$lld vegades en total"
+    }
+  },
+  "%@ is in another currency.": {
+    "source": "%@ is in another currency.",
+    "status": "machine",
+    "text": "%@ està en una altra moneda."
+  },
+  "%@ is not one of your accounts.": {
+    "source": "%@ is not one of your accounts.",
+    "status": "machine",
+    "text": "%@ no és cap dels teus comptes."
+  },
+  "%@ on %@": {
+    "source": "%1$@ on %2$@",
+    "status": "machine",
+    "text": "%1$@ els %2$@"
+  },
+  "%@ on day %lld": {
+    "source": "%1$@ on day %2$lld",
+    "status": "machine",
+    "text": "%1$@ el dia %2$lld"
+  },
+  "%@ until %@": {
+    "source": "%1$@ until %2$@",
+    "status": "machine",
+    "text": "%1$@ fins al dia %2$@"
+  },
+  "%@. The backup file may be corrupted or from an incompatible version.": {
+    "source": "%@. The backup file may be corrupted or from an incompatible version.",
+    "status": "machine",
+    "text": "%@. Pot ser que el fitxer de la còpia de seguretat estigui malmès o que sigui d’una versió incompatible."
+  },
+  "%lld items": {
+    "source": {
+      "one": "%lld item",
+      "other": "%lld items"
+    },
+    "status": "machine",
+    "text": {
+      "many": "%lld elements",
+      "one": "%lld element",
+      "other": "%lld elements"
+    }
+  },
+  "%lld of %lld Selected": {
+    "source": "%1$lld of %2$lld Selected",
+    "status": "machine",
+    "text": "Seleccionades: %1$lld de %2$lld"
+  },
+  "%lld of %lld entities": {
+    "source": "%1$lld of %2$lld entities",
+    "status": "machine",
+    "text": "%1$lld de %2$lld elements"
+  },
+  "%lld selected": {
+    "source": {
+      "one": "%lld selected",
+      "other": "%lld selected"
+    },
+    "status": "machine",
+    "text": {
+      "many": "%lld seleccionades",
+      "one": "%lld seleccionada",
+      "other": "%lld seleccionades"
+    }
+  },
+  "A photo could not be read.": {
+    "source": "A photo could not be read.",
+    "status": "machine",
+    "text": "No s’ha pogut llegir una foto."
+  },
+  "A queued change names a table that does not sync: %@.": {
+    "source": "A queued change names a table that does not sync: %@.",
+    "status": "machine",
+    "text": "Un canvi a la cua fa referència a una taula que no se sincronitza: %@."
+  },
+  "A receipt or a statement from Files: PDF, CSV, QIF, JPEG, PNG or HEIC.": {
+    "source": "A receipt or a statement from Files: PDF, CSV, QIF, JPEG, PNG or HEIC.",
+    "status": "machine",
+    "text": "Un tiquet o un extracte de Fitxers: PDF, CSV, QIF, JPEG, PNG o HEIC."
+  },
+  "A statement can't be imported from several photos. Import it as one PDF or one screenshot.": {
+    "source": "A statement can't be imported from several photos. Import it as one PDF or one screenshot.",
+    "status": "machine",
+    "text": "Un extracte no es pot importar a partir de diverses fotos. Importa’l com un sol PDF o una sola captura de pantalla."
+  },
+  "A subcategory has its parent's type.": {
+    "source": "A subcategory has its parent's type.",
+    "status": "machine",
+    "text": "Una subcategoria té el tipus de la seva categoria superior."
+  },
+  "A transaction with the same amount is already entered. Updating it gives it this receipt's account, payee, date and categories; its amount stays.": {
+    "source": "A transaction with the same amount is already entered. Updating it gives it this receipt's account, payee, date and categories; its amount stays.",
+    "status": "machine",
+    "text": "Ja hi ha una transacció amb el mateix import. En actualitzar-la, pren el compte, la contrapart, la data i les categories d'aquest rebut; l'import no canvia."
+  },
+  "A transfer needs another account.": {
+    "source": "A transfer needs another account.",
+    "status": "machine",
+    "text": "Un traspàs necessita un altre compte."
+  },
+  "ALL %@ ACCOUNTS": {
+    "source": "ALL %@ ACCOUNTS",
+    "status": "machine",
+    "text": "TOTS ELS COMPTES EN %@"
+  },
+  "ALL %@ TRANSACTIONS": {
+    "source": "ALL %@ TRANSACTIONS",
+    "status": "machine",
+    "text": "TOTES LES TRANSACCIONS EN %@"
+  },
+  "Account": {
+    "source": "Account",
+    "status": "machine",
+    "text": "Compte"
+  },
+  "Account Currency": {
+    "source": "Account Currency",
+    "status": "machine",
+    "text": "Moneda del compte"
+  },
+  "Account Name": {
+    "source": "Account Name",
+    "status": "machine",
+    "text": "Nom del compte"
+  },
+  "Account Type": {
+    "source": "Account Type",
+    "status": "machine",
+    "text": "Tipus de compte"
+  },
+  "Account name is required": {
+    "source": "Account name is required",
+    "status": "machine",
+    "text": "Cal indicar el nom del compte"
+  },
+  "Account type: %@": {
+    "source": "Account type: %@",
+    "status": "machine",
+    "text": "Tipus de compte: %@"
+  },
+  "Accounts": {
+    "source": "Accounts",
+    "status": "machine",
+    "text": "Comptes"
+  },
+  "Activate": {
+    "source": "Activate",
+    "status": "machine",
+    "text": "Activa"
+  },
+  "Active": {
+    "source": "Active",
+    "status": "machine",
+    "text": "Activa"
+  },
+  "Add Account": {
+    "source": "Add Account",
+    "status": "machine",
+    "text": "Afegeix un compte"
+  },
+  "Add Attribute": {
+    "source": "Add Attribute",
+    "status": "machine",
+    "text": "Afegeix un atribut"
+  },
+  "Add Budget": {
+    "source": "Add Budget",
+    "status": "machine",
+    "text": "Afegeix un pressupost"
+  },
+  "Add Category": {
+    "source": "Add Category",
+    "status": "machine",
+    "text": "Afegeix una categoria"
+  },
+  "Add Currency": {
+    "source": "Add Currency",
+    "status": "machine",
+    "text": "Afegeix una moneda"
+  },
+  "Add Exchange Rate": {
+    "source": "Add Exchange Rate",
+    "status": "machine",
+    "text": "Afegeix un tipus de canvi"
+  },
+  "Add Location": {
+    "source": "Add Location",
+    "status": "machine",
+    "text": "Afegeix una ubicació"
+  },
+  "Add Payee": {
+    "source": "Add Payee",
+    "status": "machine",
+    "text": "Afegeix una contrapart"
+  },
+  "Add Project": {
+    "source": "Add Project",
+    "status": "machine",
+    "text": "Afegeix un projecte"
+  },
+  "Add Split": {
+    "source": "Add Split",
+    "status": "machine",
+    "text": "Afegeix una divisió"
+  },
+  "Add Subcategory": {
+    "source": "Add Subcategory",
+    "status": "machine",
+    "text": "Afegeix una subcategoria"
+  },
+  "Add Template": {
+    "source": "Add Template",
+    "status": "machine",
+    "text": "Afegeix una plantilla"
+  },
+  "Add Transaction": {
+    "source": "Add Transaction",
+    "status": "machine",
+    "text": "Afegeix una transacció"
+  },
+  "Add as New": {
+    "source": "Add as New",
+    "status": "machine",
+    "text": "Afegeix com a nova"
+  },
+  "Add value": {
+    "source": "Add value",
+    "status": "machine",
+    "text": "Afegeix un valor"
+  },
+  "Add…": {
+    "source": "Add…",
+    "status": "machine",
+    "text": "Afegeix…"
+  },
+  "Adjust": {
+    "source": "Adjust",
+    "status": "machine",
+    "text": "Ajusta"
+  },
+  "Adjust Amount": {
+    "source": "Adjust Amount",
+    "status": "machine",
+    "text": "Ajusta l’import"
+  },
+  "Adjust Evenly": {
+    "source": "Adjust Evenly",
+    "status": "machine",
+    "text": "Ajusta a parts iguals"
+  },
+  "Adjust Last": {
+    "source": "Adjust Last",
+    "status": "machine",
+    "text": "Ajusta l’última"
+  },
+  "After %lld times": {
+    "source": {
+      "one": "After %lld time",
+      "other": "After %lld times"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Després de %lld vegades",
+      "one": "Després de %lld vegada",
+      "other": "Després de %lld vegades"
+    }
+  },
+  "After N Times": {
+    "source": "After N Times",
+    "status": "machine",
+    "text": "Després de N vegades"
+  },
+  "After N times": {
+    "source": "After N times",
+    "status": "machine",
+    "text": "Després de N vegades"
+  },
+  "All Categories": {
+    "source": "All Categories",
+    "status": "machine",
+    "text": "Totes les categories"
+  },
+  "All Entries": {
+    "source": "All Entries",
+    "status": "machine",
+    "text": "Tots els períodes"
+  },
+  "All Projects": {
+    "source": "All Projects",
+    "status": "machine",
+    "text": "Tots els projectes"
+  },
+  "Allow": {
+    "source": "Allow",
+    "status": "machine",
+    "text": "Permet"
+  },
+  "Already Entered?": {
+    "source": "Already Entered?",
+    "status": "machine",
+    "text": "Ja introduïda?"
+  },
+  "Already entered: %@": {
+    "source": "Already entered: %@",
+    "status": "machine",
+    "text": "Ja registrada: %@"
+  },
+  "Amount": {
+    "source": "Amount",
+    "status": "machine",
+    "text": "Import"
+  },
+  "An account needs a currency. Add one first.": {
+    "source": "An account needs a currency. Add one first.",
+    "status": "machine",
+    "text": "Un compte necessita una moneda. Afegeix-ne una primer."
+  },
+  "Apply": {
+    "source": "Apply",
+    "status": "machine",
+    "text": "Aplica"
+  },
+  "Archive": {
+    "source": "Archive",
+    "status": "machine",
+    "text": "Arxiva"
+  },
+  "Asset": {
+    "source": "Asset",
+    "status": "machine",
+    "text": "Actiu"
+  },
+  "Assets": {
+    "source": "Assets",
+    "status": "machine",
+    "text": "Actius"
+  },
+  "Attribute Name": {
+    "source": "Attribute Name",
+    "status": "machine",
+    "text": "Nom de l’atribut"
+  },
+  "Attribute name is required": {
+    "source": "Attribute name is required",
+    "status": "machine",
+    "text": "Cal indicar el nom de l’atribut"
+  },
+  "Attributes": {
+    "source": "Attributes",
+    "status": "machine",
+    "text": "Atributs"
+  },
+  "Available credit: %lld%%": {
+    "source": "Available credit: %lld%%",
+    "status": "machine",
+    "text": "Crèdit disponible: %lld%%"
+  },
+  "Backup": {
+    "source": "Backup",
+    "status": "machine",
+    "text": "Còpia de seguretat"
+  },
+  "Bank": {
+    "source": "Bank",
+    "status": "machine",
+    "text": "Banc"
+  },
+  "Both": {
+    "source": "Both",
+    "status": "machine",
+    "text": "Tots dos"
+  },
+  "Both accounts are required": {
+    "source": "Both accounts are required",
+    "status": "machine",
+    "text": "Cal indicar tots dos comptes"
+  },
+  "Breakdown": {
+    "source": "Breakdown",
+    "status": "machine",
+    "text": "Desglossament"
+  },
+  "Budget By": {
+    "source": "Budget By",
+    "status": "machine",
+    "text": "Pressupost per"
+  },
+  "Budget Title": {
+    "source": "Budget Title",
+    "status": "machine",
+    "text": "Títol del pressupost"
+  },
+  "Budget not found": {
+    "source": "Budget not found",
+    "status": "machine",
+    "text": "No s’ha trobat el pressupost"
+  },
+  "Budget progress: %lld%%": {
+    "source": "Budget progress: %lld%%",
+    "status": "machine",
+    "text": "Progrés del pressupost: %lld%%"
+  },
+  "BudgetFilter.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "Tots"
+  },
+  "Budgets": {
+    "source": "Budgets",
+    "status": "machine",
+    "text": "Pressupostos"
+  },
+  "By Category": {
+    "source": "By Category",
+    "status": "machine",
+    "text": "Per categoria"
+  },
+  "By Location": {
+    "source": "By Location",
+    "status": "machine",
+    "text": "Per ubicació"
+  },
+  "By Payee": {
+    "source": "By Payee",
+    "status": "machine",
+    "text": "Per contrapart"
+  },
+  "By Period": {
+    "source": "By Period",
+    "status": "machine",
+    "text": "Per període"
+  },
+  "By Project": {
+    "source": "By Project",
+    "status": "machine",
+    "text": "Per projecte"
+  },
+  "CSV Export": {
+    "source": "CSV Export",
+    "status": "machine",
+    "text": "Exportació CSV"
+  },
+  "CSV file": {
+    "source": "CSV file",
+    "status": "machine",
+    "text": "Fitxer CSV"
+  },
+  "Camera": {
+    "source": "Camera",
+    "status": "machine",
+    "text": "Càmera"
+  },
+  "Cancel": {
+    "source": "Cancel",
+    "status": "machine",
+    "text": "Cancel·la"
+  },
+  "Cannot Delete": {
+    "source": "Cannot Delete",
+    "status": "machine",
+    "text": "No es pot eliminar"
+  },
+  "Cannot Use This File": {
+    "source": "Cannot Use This File",
+    "status": "machine",
+    "text": "No es pot fer servir aquest fitxer"
+  },
+  "Cannot be imported.": {
+    "source": "Cannot be imported.",
+    "status": "machine",
+    "text": "No es pot importar."
+  },
+  "Cannot transfer to the same account": {
+    "source": "Cannot transfer to the same account",
+    "status": "machine",
+    "text": "No es pot fer un traspàs al mateix compte"
+  },
+  "Card Network": {
+    "source": "Card Network",
+    "status": "machine",
+    "text": "Xarxa de la targeta"
+  },
+  "CardIssuer.default": {
+    "source": "None",
+    "status": "machine",
+    "text": "Cap"
+  },
+  "Cash": {
+    "source": "Cash",
+    "status": "machine",
+    "text": "Efectiu"
+  },
+  "Categories": {
+    "source": "Categories",
+    "status": "machine",
+    "text": "Categories"
+  },
+  "Category": {
+    "source": "Category",
+    "status": "machine",
+    "text": "Categoria"
+  },
+  "Category Name": {
+    "source": "Category Name",
+    "status": "machine",
+    "text": "Nom de la categoria"
+  },
+  "Category name is required": {
+    "source": "Category name is required",
+    "status": "machine",
+    "text": "Cal indicar el nom de la categoria"
+  },
+  "Change Category of All %lld": {
+    "source": {
+      "one": "Change Category of All %lld",
+      "other": "Change Category of All %lld"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Canvia la categoria de tots (%lld)",
+      "one": "Canvia la categoria de tots (%lld)",
+      "other": "Canvia la categoria de tots (%lld)"
+    }
+  },
+  "Changes on this device have waited more than two weeks to sync. Last synced: %@.": {
+    "source": "Changes on this device have waited more than two weeks to sync. Last synced: %@.",
+    "status": "machine",
+    "text": "Els canvis d'aquest dispositiu fa més de dues setmanes que esperen sincronitzar-se. Última sincronització: %@."
+  },
+  "Checkbox": {
+    "source": "Checkbox",
+    "status": "machine",
+    "text": "Casella de selecció"
+  },
+  "Choose Document": {
+    "source": "Choose Document",
+    "status": "machine",
+    "text": "Tria un document"
+  },
+  "Choose File": {
+    "source": "Choose File",
+    "status": "machine",
+    "text": "Tria un fitxer"
+  },
+  "Choose a Document": {
+    "source": "Choose a Document",
+    "status": "machine",
+    "text": "Tria un document"
+  },
+  "Choose a File": {
+    "source": "Choose a File",
+    "status": "machine",
+    "text": "Tria un fitxer"
+  },
+  "Choose a document to import.": {
+    "source": "Choose a document to import.",
+    "status": "machine",
+    "text": "Tria un document per importar."
+  },
+  "Choose the account this statement belongs to.": {
+    "source": "Choose the account this statement belongs to.",
+    "status": "machine",
+    "text": "Tria el compte al qual pertany aquest extracte."
+  },
+  "Choose…": {
+    "source": "Choose…",
+    "status": "machine",
+    "text": "Tria…"
+  },
+  "Cleaning database...": {
+    "source": "Cleaning database...",
+    "status": "machine",
+    "text": "Netejant la base de dades..."
+  },
+  "Clear": {
+    "source": "Clear",
+    "status": "machine",
+    "text": "Marca processades"
+  },
+  "Clear %lld transactions?": {
+    "source": {
+      "one": "Clear %lld transaction?",
+      "other": "Clear %lld transactions?"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Vols marcar %lld transaccions com a processades?",
+      "one": "Vols marcar %lld transacció com a processada?",
+      "other": "Vols marcar %lld transaccions com a processades?"
+    }
+  },
+  "Clear failed: %@": {
+    "source": "Clear failed: %@",
+    "status": "machine",
+    "text": "No s’han pogut marcar com a processades: %@"
+  },
+  "Cleared": {
+    "source": "Cleared",
+    "status": "machine",
+    "text": "Processada"
+  },
+  "Clearing %lld transactions…": {
+    "source": {
+      "one": "Clearing %lld transaction…",
+      "other": "Clearing %lld transactions…"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Marcant %lld transaccions com a processades…",
+      "one": "Marcant %lld transacció com a processada…",
+      "other": "Marcant %lld transaccions com a processades…"
+    }
+  },
+  "Close": {
+    "source": "Close",
+    "status": "machine",
+    "text": "Tanca"
+  },
+  "Closing Day": {
+    "source": "Closing Day",
+    "status": "machine",
+    "text": "Dia de tancament"
+  },
+  "Closing day must be between 1 and 31": {
+    "source": "Closing day must be between 1 and 31",
+    "status": "machine",
+    "text": "El dia de tancament ha de ser entre 1 i 31"
+  },
+  "Collapse": {
+    "source": "Collapse",
+    "status": "machine",
+    "text": "Replega"
+  },
+  "Collapse All": {
+    "source": "Collapse All",
+    "status": "machine",
+    "text": "Replega-ho tot"
+  },
+  "Complete": {
+    "source": "Complete",
+    "status": "machine",
+    "text": "Completat"
+  },
+  "Completed via %@.": {
+    "source": "Completed via %@.",
+    "status": "machine",
+    "text": "Completada mitjançant %@."
+  },
+  "Continue with Google": {
+    "source": "Continue with Google",
+    "status": "machine",
+    "text": "Continua amb Google"
+  },
+  "Could not save budget. Please try again.": {
+    "source": "Could not save budget. Please try again.",
+    "status": "machine",
+    "text": "No s’ha pogut desar el pressupost. Torna-ho a provar."
+  },
+  "Couldn't reach the server for market rates. Check the connection and try again.": {
+    "source": "Couldn't reach the server for market rates. Check the connection and try again.",
+    "status": "machine",
+    "text": "No s’ha pogut connectar amb el servidor de tipus de mercat. Comprova la connexió i torna-ho a provar."
+  },
+  "Create & Edit": {
+    "source": "Create & Edit",
+    "status": "machine",
+    "text": "Crea i edita"
+  },
+  "Create templates from existing transactions using the Save as Template action.": {
+    "source": "Create templates from existing transactions using the Save as Template action.",
+    "status": "machine",
+    "text": "Crea plantilles a partir de transaccions existents amb l’acció Desa com a plantilla."
+  },
+  "Credit Card": {
+    "source": "Credit Card",
+    "status": "machine",
+    "text": "Targeta de crèdit"
+  },
+  "Credit Limit": {
+    "source": "Credit Limit",
+    "status": "machine",
+    "text": "Límit de crèdit"
+  },
+  "Currencies": {
+    "source": "Currencies",
+    "status": "machine",
+    "text": "Monedes"
+  },
+  "Currency": {
+    "source": "Currency",
+    "status": "machine",
+    "text": "Moneda"
+  },
+  "Currency Name": {
+    "source": "Currency Name",
+    "status": "machine",
+    "text": "Nom de la moneda"
+  },
+  "Currency name is required": {
+    "source": "Currency name is required",
+    "status": "machine",
+    "text": "Cal indicar el nom de la moneda"
+  },
+  "Current & Next Month": {
+    "source": "Current & Next Month",
+    "status": "machine",
+    "text": "Mes actual i següent"
+  },
+  "Current & Previous Month": {
+    "source": "Current & Previous Month",
+    "status": "machine",
+    "text": "Mes actual i anterior"
+  },
+  "Current & Previous Week": {
+    "source": "Current & Previous Week",
+    "status": "machine",
+    "text": "Setmana actual i anterior"
+  },
+  "Current Month": {
+    "source": "Current Month",
+    "status": "machine",
+    "text": "Mes actual"
+  },
+  "Current Week": {
+    "source": "Current Week",
+    "status": "machine",
+    "text": "Setmana actual"
+  },
+  "Current Year": {
+    "source": "Current Year",
+    "status": "machine",
+    "text": "Any actual"
+  },
+  "Custom": {
+    "source": "Custom",
+    "status": "machine",
+    "text": "Personalitzat"
+  },
+  "Custom Currency…": {
+    "source": "Custom Currency…",
+    "status": "machine",
+    "text": "Moneda personalitzada…"
+  },
+  "Daily": {
+    "source": "Daily",
+    "status": "machine",
+    "text": "Diari"
+  },
+  "Database repaired successfully.": {
+    "source": "Database repaired successfully.",
+    "status": "machine",
+    "text": "La base de dades s’ha reparat correctament."
+  },
+  "Date": {
+    "source": "Date",
+    "status": "machine",
+    "text": "Data"
+  },
+  "Date Range": {
+    "source": "Date Range",
+    "status": "machine",
+    "text": "Interval de dates"
+  },
+  "Day": {
+    "source": "Day",
+    "status": "machine",
+    "text": "Dia"
+  },
+  "Day of month": {
+    "source": "Day of month",
+    "status": "machine",
+    "text": "Dia del mes"
+  },
+  "Day of week": {
+    "source": "Day of week",
+    "status": "machine",
+    "text": "Dia de la setmana"
+  },
+  "Deactivate": {
+    "source": "Deactivate",
+    "status": "machine",
+    "text": "Desactiva"
+  },
+  "Debit Card": {
+    "source": "Debit Card",
+    "status": "machine",
+    "text": "Targeta de dèbit"
+  },
+  "Decimal Places: %lld": {
+    "source": "Decimal Places: %lld",
+    "status": "machine",
+    "text": "Decimals: %lld"
+  },
+  "Default": {
+    "source": "Default",
+    "status": "machine",
+    "text": "Per defecte"
+  },
+  "Default (Home Currency)": {
+    "source": "Default (Home Currency)",
+    "status": "machine",
+    "text": "Per defecte (moneda principal)"
+  },
+  "Default Currency": {
+    "source": "Default Currency",
+    "status": "machine",
+    "text": "Moneda principal"
+  },
+  "Default Value": {
+    "source": "Default Value",
+    "status": "machine",
+    "text": "Valor per defecte"
+  },
+  "Delete": {
+    "source": "Delete",
+    "status": "machine",
+    "text": "Elimina"
+  },
+  "Delete \"%@\"?": {
+    "source": "Delete \"%@\"?",
+    "status": "machine",
+    "text": "Vols eliminar «%@»?"
+  },
+  "Delete %lld transactions?": {
+    "source": {
+      "one": "Delete %lld transaction?",
+      "other": "Delete %lld transactions?"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Vols eliminar %lld transaccions?",
+      "one": "Vols eliminar %lld transacció?",
+      "other": "Vols eliminar %lld transaccions?"
+    }
+  },
+  "Delete Account": {
+    "source": "Delete Account",
+    "status": "machine",
+    "text": "Elimina el compte"
+  },
+  "Delete Budget": {
+    "source": "Delete Budget",
+    "status": "machine",
+    "text": "Elimina el pressupost"
+  },
+  "Delete Budget?": {
+    "source": "Delete Budget?",
+    "status": "machine",
+    "text": "Vols eliminar el pressupost?"
+  },
+  "Delete Scheduled Transaction": {
+    "source": "Delete Scheduled Transaction",
+    "status": "machine",
+    "text": "Elimina la transacció programada"
+  },
+  "Delete Template": {
+    "source": "Delete Template",
+    "status": "machine",
+    "text": "Elimina la plantilla"
+  },
+  "Delete Transaction": {
+    "source": "Delete Transaction",
+    "status": "machine",
+    "text": "Elimina la transacció"
+  },
+  "Delete attribute?": {
+    "source": "Delete attribute?",
+    "status": "machine",
+    "text": "Vols eliminar l’atribut?"
+  },
+  "Delete category?": {
+    "source": "Delete category?",
+    "status": "machine",
+    "text": "Vols eliminar la categoria?"
+  },
+  "Delete currency?": {
+    "source": "Delete currency?",
+    "status": "machine",
+    "text": "Vols eliminar la moneda?"
+  },
+  "Delete exchange rate?": {
+    "source": "Delete exchange rate?",
+    "status": "machine",
+    "text": "Vols eliminar el tipus de canvi?"
+  },
+  "Delete failed: %@": {
+    "source": "Delete failed: %@",
+    "status": "machine",
+    "text": "No s’ha pogut eliminar: %@"
+  },
+  "Delete location?": {
+    "source": "Delete location?",
+    "status": "machine",
+    "text": "Vols eliminar la ubicació?"
+  },
+  "Delete payee?": {
+    "source": "Delete payee?",
+    "status": "machine",
+    "text": "Vols eliminar la contrapart?"
+  },
+  "Delete project?": {
+    "source": "Delete project?",
+    "status": "machine",
+    "text": "Vols eliminar el projecte?"
+  },
+  "Delete scheduled transaction?": {
+    "source": "Delete scheduled transaction?",
+    "status": "machine",
+    "text": "Vols eliminar la transacció programada?"
+  },
+  "Delete this transaction?": {
+    "source": "Delete this transaction?",
+    "status": "machine",
+    "text": "Vols eliminar aquesta transacció?"
+  },
+  "Delete this transaction? This cannot be undone.": {
+    "source": "Delete this transaction? This cannot be undone.",
+    "status": "machine",
+    "text": "Vols eliminar aquesta transacció? Aquesta acció no es pot desfer."
+  },
+  "Delete your account?": {
+    "source": "Delete your account?",
+    "status": "machine",
+    "text": "Vols eliminar el compte?"
+  },
+  "Deleting %lld transactions…": {
+    "source": {
+      "one": "Deleting %lld transaction…",
+      "other": "Deleting %lld transactions…"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Eliminant %lld transaccions…",
+      "one": "Eliminant %lld transacció…",
+      "other": "Eliminant %lld transaccions…"
+    }
+  },
+  "Deleting account…": {
+    "source": "Deleting account…",
+    "status": "machine",
+    "text": "S’està eliminant el compte…"
+  },
+  "Describe one transaction at a time.": {
+    "source": "Describe one transaction at a time.",
+    "status": "machine",
+    "text": "Descriu una sola transacció cada vegada."
+  },
+  "Deselect All": {
+    "source": "Deselect All",
+    "status": "machine",
+    "text": "Desselecciona-ho tot"
+  },
+  "Discard": {
+    "source": "Discard",
+    "status": "machine",
+    "text": "Descarta"
+  },
+  "Done": {
+    "source": "Done",
+    "status": "machine",
+    "text": "Fet"
+  },
+  "Don’t Allow": {
+    "source": "Don’t Allow",
+    "status": "machine",
+    "text": "No permetis"
+  },
+  "Downloading… %@ rows (%lld%%)": {
+    "source": "Downloading… %1$@ rows (%2$lld%%)",
+    "status": "machine",
+    "text": "Baixant… %1$@ files (%2$lld%%)"
+  },
+  "Duplicate": {
+    "source": "Duplicate",
+    "status": "machine",
+    "text": "Duplica"
+  },
+  "Edit": {
+    "source": "Edit",
+    "status": "machine",
+    "text": "Edita"
+  },
+  "Edit Account": {
+    "source": "Edit Account",
+    "status": "machine",
+    "text": "Edita el compte"
+  },
+  "Edit Attribute": {
+    "source": "Edit Attribute",
+    "status": "machine",
+    "text": "Edita l’atribut"
+  },
+  "Edit Budget": {
+    "source": "Edit Budget",
+    "status": "machine",
+    "text": "Edita el pressupost"
+  },
+  "Edit Category": {
+    "source": "Edit Category",
+    "status": "machine",
+    "text": "Edita la categoria"
+  },
+  "Edit Currency": {
+    "source": "Edit Currency",
+    "status": "machine",
+    "text": "Edita la moneda"
+  },
+  "Edit Exchange Rate": {
+    "source": "Edit Exchange Rate",
+    "status": "machine",
+    "text": "Edita el tipus de canvi"
+  },
+  "Edit Location": {
+    "source": "Edit Location",
+    "status": "machine",
+    "text": "Edita la ubicació"
+  },
+  "Edit Payee": {
+    "source": "Edit Payee",
+    "status": "machine",
+    "text": "Edita la contrapart"
+  },
+  "Edit Project": {
+    "source": "Edit Project",
+    "status": "machine",
+    "text": "Edita el projecte"
+  },
+  "Edit Scheduled": {
+    "source": "Edit Scheduled",
+    "status": "machine",
+    "text": "Edita la transacció programada"
+  },
+  "Edit Template": {
+    "source": "Edit Template",
+    "status": "machine",
+    "text": "Edita la plantilla"
+  },
+  "Edit Templates": {
+    "source": "Edit Templates",
+    "status": "machine",
+    "text": "Edita les plantilles"
+  },
+  "Edit Transaction": {
+    "source": "Edit Transaction",
+    "status": "machine",
+    "text": "Edita la transacció"
+  },
+  "Edit Transfer": {
+    "source": "Edit Transfer",
+    "status": "machine",
+    "text": "Edita el traspàs"
+  },
+  "Electronic": {
+    "source": "Electronic",
+    "status": "machine",
+    "text": "Electrònic"
+  },
+  "End Date": {
+    "source": "End Date",
+    "status": "machine",
+    "text": "Data de finalització"
+  },
+  "Ends": {
+    "source": "Ends",
+    "status": "machine",
+    "text": "Finalització"
+  },
+  "Ensure the receipt is fully visible, well-lit, and text is clear.": {
+    "source": "Ensure the receipt is fully visible, well-lit, and text is clear.",
+    "status": "machine",
+    "text": "Assegura’t que el tiquet es vegi sencer i ben il·luminat, i que el text sigui llegible."
+  },
+  "Enter a debt as a negative balance. When off, this account's transactions are left out of totals and reports.": {
+    "source": "Enter a debt as a negative balance. When off, this account's transactions are left out of totals and reports.",
+    "status": "machine",
+    "text": "Introdueix un deute com a saldo negatiu. Si està desactivat, les transaccions d’aquest compte no es tenen en compte als totals ni als informes."
+  },
+  "Entities": {
+    "source": "Entities",
+    "status": "machine",
+    "text": "Llistes"
+  },
+  "Error": {
+    "source": "Error",
+    "status": "machine",
+    "text": "Error"
+  },
+  "Every %lld days": {
+    "source": {
+      "one": "Every %lld day",
+      "other": "Every %lld days"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Cada %lld dies",
+      "one": "Cada %lld dia",
+      "other": "Cada %lld dies"
+    }
+  },
+  "Every %lld months": {
+    "source": {
+      "one": "Every %lld month",
+      "other": "Every %lld months"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Cada %lld mesos",
+      "one": "Cada %lld mes",
+      "other": "Cada %lld mesos"
+    }
+  },
+  "Every %lld weeks": {
+    "source": {
+      "one": "Every %lld week",
+      "other": "Every %lld weeks"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Cada %lld setmanes",
+      "one": "Cada %lld setmana",
+      "other": "Cada %lld setmanes"
+    }
+  },
+  "Every day": {
+    "source": "Every day",
+    "status": "machine",
+    "text": "Cada dia"
+  },
+  "Every month": {
+    "source": "Every month",
+    "status": "machine",
+    "text": "Cada mes"
+  },
+  "Every week": {
+    "source": "Every week",
+    "status": "machine",
+    "text": "Cada setmana"
+  },
+  "Everything in this account is erased from the server and from this device: accounts, transactions, budgets and Smart Import history. Your other devices are signed out. This can't be undone.": {
+    "source": "Everything in this account is erased from the server and from this device: accounts, transactions, budgets and Smart Import history. Your other devices are signed out. This can't be undone.",
+    "status": "machine",
+    "text": "Tot el que hi ha en aquest compte s’esborra del servidor i d’aquest dispositiu: comptes, transaccions, pressupostos i historial de Smart Import. Es tanca la sessió als altres dispositius. Aquesta acció no es pot desfer."
+  },
+  "Exchange Rate Unavailable": {
+    "source": "Exchange Rate Unavailable",
+    "status": "machine",
+    "text": "Tipus de canvi no disponible"
+  },
+  "Exchange Rates": {
+    "source": "Exchange Rates",
+    "status": "machine",
+    "text": "Tipus de canvi"
+  },
+  "Exchange rate unavailable": {
+    "source": "Exchange rate unavailable",
+    "status": "machine",
+    "text": "Tipus de canvi no disponible"
+  },
+  "Exchange rate unavailable — tap for details": {
+    "source": "Exchange rate unavailable — tap for details",
+    "status": "machine",
+    "text": "Tipus de canvi no disponible — toca per veure’n els detalls"
+  },
+  "Expand": {
+    "source": "Expand",
+    "status": "machine",
+    "text": "Desplega"
+  },
+  "Expand All": {
+    "source": "Expand All",
+    "status": "machine",
+    "text": "Desplega-ho tot"
+  },
+  "Expense": {
+    "source": "Expense",
+    "status": "machine",
+    "text": "Despesa"
+  },
+  "Expenses": {
+    "source": "Expenses",
+    "status": "machine",
+    "text": "Despeses"
+  },
+  "Export Backup": {
+    "source": "Export Backup",
+    "status": "machine",
+    "text": "Exporta una còpia de seguretat"
+  },
+  "Export CSV": {
+    "source": "Export CSV",
+    "status": "machine",
+    "text": "Exporta en CSV"
+  },
+  "Export Failed": {
+    "source": "Export Failed",
+    "status": "machine",
+    "text": "L’exportació ha fallat"
+  },
+  "Export failed: %@": {
+    "source": "Export failed: %@",
+    "status": "machine",
+    "text": "L’exportació ha fallat: %@"
+  },
+  "Exporting...": {
+    "source": "Exporting...",
+    "status": "machine",
+    "text": "Exportant..."
+  },
+  "Failed to archive: %@": {
+    "source": "Failed to archive: %@",
+    "status": "machine",
+    "text": "No s’ha pogut arxivar: %@"
+  },
+  "Failed to create from template: %@": {
+    "source": "Failed to create from template: %@",
+    "status": "machine",
+    "text": "No s’ha pogut crear a partir de la plantilla: %@"
+  },
+  "Failed to delete currency: %@": {
+    "source": "Failed to delete currency: %@",
+    "status": "machine",
+    "text": "No s’ha pogut eliminar la moneda: %@"
+  },
+  "Failed to delete rate: %@": {
+    "source": "Failed to delete rate: %@",
+    "status": "machine",
+    "text": "No s’ha pogut eliminar el tipus de canvi: %@"
+  },
+  "Failed to delete: %@": {
+    "source": "Failed to delete: %@",
+    "status": "machine",
+    "text": "No s’ha pogut eliminar: %@"
+  },
+  "Failed to duplicate: %@": {
+    "source": "Failed to duplicate: %@",
+    "status": "machine",
+    "text": "No s’ha pogut duplicar: %@"
+  },
+  "Failed to load accounts: %@": {
+    "source": "Failed to load accounts: %@",
+    "status": "machine",
+    "text": "No s’han pogut carregar els comptes: %@"
+  },
+  "Failed to load attributes: %@": {
+    "source": "Failed to load attributes: %@",
+    "status": "machine",
+    "text": "No s’han pogut carregar els atributs: %@"
+  },
+  "Failed to load budgets: %@": {
+    "source": "Failed to load budgets: %@",
+    "status": "machine",
+    "text": "No s’han pogut carregar els pressupostos: %@"
+  },
+  "Failed to load categories: %@": {
+    "source": "Failed to load categories: %@",
+    "status": "machine",
+    "text": "No s’han pogut carregar les categories: %@"
+  },
+  "Failed to load currencies: %@": {
+    "source": "Failed to load currencies: %@",
+    "status": "machine",
+    "text": "No s’han pogut carregar les monedes: %@"
+  },
+  "Failed to load currency: %@": {
+    "source": "Failed to load currency: %@",
+    "status": "machine",
+    "text": "No s’ha pogut carregar la moneda: %@"
+  },
+  "Failed to load locations: %@": {
+    "source": "Failed to load locations: %@",
+    "status": "machine",
+    "text": "No s’han pogut carregar les ubicacions: %@"
+  },
+  "Failed to load payees: %@": {
+    "source": "Failed to load payees: %@",
+    "status": "machine",
+    "text": "No s’han pogut carregar les contraparts: %@"
+  },
+  "Failed to load projects: %@": {
+    "source": "Failed to load projects: %@",
+    "status": "machine",
+    "text": "No s’han pogut carregar els projectes: %@"
+  },
+  "Failed to load rates: %@": {
+    "source": "Failed to load rates: %@",
+    "status": "machine",
+    "text": "No s’han pogut carregar els tipus de canvi: %@"
+  },
+  "Failed to load report.": {
+    "source": "Failed to load report.",
+    "status": "machine",
+    "text": "No s’ha pogut carregar l’informe."
+  },
+  "Failed to load templates: %@": {
+    "source": "Failed to load templates: %@",
+    "status": "machine",
+    "text": "No s’han pogut carregar les plantilles: %@"
+  },
+  "Failed to load transactions: %@": {
+    "source": "Failed to load transactions: %@",
+    "status": "machine",
+    "text": "No s’han pogut carregar les transaccions: %@"
+  },
+  "Failed to save as template: %@": {
+    "source": "Failed to save as template: %@",
+    "status": "machine",
+    "text": "No s’ha pogut desar com a plantilla: %@"
+  },
+  "Failed to save rate: %@": {
+    "source": "Failed to save rate: %@",
+    "status": "machine",
+    "text": "No s’ha pogut desar el tipus de canvi: %@"
+  },
+  "Failed to save transfer: %@": {
+    "source": "Failed to save transfer: %@",
+    "status": "machine",
+    "text": "No s’ha pogut desar el traspàs: %@"
+  },
+  "Failed to save: %@": {
+    "source": "Failed to save: %@",
+    "status": "machine",
+    "text": "No s’ha pogut desar: %@"
+  },
+  "Failed to set default: %@": {
+    "source": "Failed to set default: %@",
+    "status": "machine",
+    "text": "No s’ha pogut definir la moneda principal: %@"
+  },
+  "Failed to write CSV file: %@": {
+    "source": "Failed to write CSV file: %@",
+    "status": "machine",
+    "text": "No s’ha pogut escriure el fitxer CSV: %@"
+  },
+  "Failed to write export file: %@": {
+    "source": "Failed to write export file: %@",
+    "status": "machine",
+    "text": "No s’ha pogut escriure el fitxer d’exportació: %@"
+  },
+  "Files": {
+    "source": "Files",
+    "status": "machine",
+    "text": "Fitxers"
+  },
+  "Filter Transactions": {
+    "source": "Filter Transactions",
+    "status": "machine",
+    "text": "Filtra les transaccions"
+  },
+  "Filter.account.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "Tots"
+  },
+  "Filter.category.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "Totes"
+  },
+  "Filter.clearRow": {
+    "source": "Clear",
+    "status": "machine",
+    "text": "Esborra"
+  },
+  "Filter.currency.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "Totes"
+  },
+  "Filter.location.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "Totes"
+  },
+  "Filter.payee.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "Totes"
+  },
+  "Filter.period.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "Tots"
+  },
+  "Filter.project.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "Tots"
+  },
+  "Filter.status.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "Tots"
+  },
+  "Financisto Can't Open": {
+    "source": "Financisto Can't Open",
+    "status": "machine",
+    "text": "No es pot obrir el Financisto"
+  },
+  "Financisto can't open this file.": {
+    "source": "Financisto can't open this file.",
+    "status": "machine",
+    "text": "El Financisto no pot obrir aquest fitxer."
+  },
+  "Financisto has no access to the camera. Allow it in Settings, or choose a photo or a file instead.": {
+    "source": "Financisto has no access to the camera. Allow it in Settings, or choose a photo or a file instead.",
+    "status": "machine",
+    "text": "Financisto no té accés a la càmera. Dona-li permís a Configuració, o bé tria una foto o un fitxer."
+  },
+  "Finishing…": {
+    "source": "Finishing…",
+    "status": "machine",
+    "text": "Acabant…"
+  },
+  "Flash Off": {
+    "source": "Flash Off",
+    "status": "machine",
+    "text": "Flaix desactivat"
+  },
+  "Flash On": {
+    "source": "Flash On",
+    "status": "machine",
+    "text": "Flaix activat"
+  },
+  "For example: “Milk, 8 pounds, from Revolut”, or “Lunch with Anna yesterday, 24.50 on my credit card, Mason's project”.": {
+    "source": "For example: “Milk, 8 pounds, from Revolut”, or “Lunch with Anna yesterday, 24.50 on my credit card, Mason's project”.",
+    "status": "machine",
+    "text": "Per exemple: «Llet, 8 euros, de Revolut» o «Dinar amb l’Anna ahir, 24,50 amb la targeta de crèdit, projecte Mason»."
+  },
+  "Frequency": {
+    "source": "Frequency",
+    "status": "machine",
+    "text": "Freqüència"
+  },
+  "From": {
+    "source": "From",
+    "status": "machine",
+    "text": "Des de"
+  },
+  "From Account": {
+    "source": "From Account",
+    "status": "machine",
+    "text": "Compte d’origen"
+  },
+  "From Currency": {
+    "source": "From Currency",
+    "status": "machine",
+    "text": "Moneda d’origen"
+  },
+  "From Document…": {
+    "source": "From Document…",
+    "status": "machine",
+    "text": "Des d’un document…"
+  },
+  "From and To currencies must be different.": {
+    "source": "From and To currencies must be different.",
+    "status": "machine",
+    "text": "Les monedes d’origen i de destinació han de ser diferents."
+  },
+  "Get Market Rate": {
+    "source": "Get Market Rate",
+    "status": "machine",
+    "text": "Obtén el tipus de mercat"
+  },
+  "Getting speech recognition ready…": {
+    "source": "Getting speech recognition ready…",
+    "status": "machine",
+    "text": "S’està preparant el reconeixement de veu…"
+  },
+  "Got It": {
+    "source": "Got It",
+    "status": "machine",
+    "text": "Entesos"
+  },
+  "Help Improve Financisto": {
+    "source": "Help Improve Financisto",
+    "status": "machine",
+    "text": "Ajuda a millorar el Financisto"
+  },
+  "Hide Tip": {
+    "source": "Hide Tip",
+    "status": "machine",
+    "text": "Amaga el consell"
+  },
+  "Import": {
+    "source": "Import",
+    "status": "machine",
+    "text": "Importa"
+  },
+  "Import %lld Photos": {
+    "source": {
+      "one": "Import Photo",
+      "other": "Import %lld Photos"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Importa %lld fotos",
+      "one": "Importa %lld foto",
+      "other": "Importa %lld fotos"
+    }
+  },
+  "Import Another Document": {
+    "source": "Import Another Document",
+    "status": "machine",
+    "text": "Importa un altre document"
+  },
+  "Import Backup": {
+    "source": "Import Backup",
+    "status": "machine",
+    "text": "Importa una còpia de seguretat"
+  },
+  "Import Complete": {
+    "source": "Import Complete",
+    "status": "machine",
+    "text": "Importació completada"
+  },
+  "Import Failed": {
+    "source": "Import Failed",
+    "status": "machine",
+    "text": "La importació ha fallat"
+  },
+  "Import backup? It replaces the data on this device and on the server.": {
+    "source": "Import backup? It replaces the data on this device and on the server.",
+    "status": "machine",
+    "text": "Vols importar la còpia de seguretat? Substituirà les dades d’aquest dispositiu i del servidor."
+  },
+  "Imported.": {
+    "source": "Imported.",
+    "status": "machine",
+    "text": "Importat."
+  },
+  "Inactive.attribute": {
+    "source": "Inactive",
+    "status": "machine",
+    "text": "Inactiu"
+  },
+  "Inactive.category": {
+    "source": "Inactive",
+    "status": "machine",
+    "text": "Inactiva"
+  },
+  "Inactive.payee": {
+    "source": "Inactive",
+    "status": "machine",
+    "text": "Inactiva"
+  },
+  "Inactive.project": {
+    "source": "Inactive",
+    "status": "machine",
+    "text": "Inactiu"
+  },
+  "Include Income and Refunds": {
+    "source": "Include Income and Refunds",
+    "status": "machine",
+    "text": "Inclou ingressos i reemborsaments"
+  },
+  "Include Subcategories": {
+    "source": "Include Subcategories",
+    "status": "machine",
+    "text": "Inclou les subcategories"
+  },
+  "Include in Totals": {
+    "source": "Include in Totals",
+    "status": "machine",
+    "text": "Inclou als totals"
+  },
+  "Income": {
+    "source": "Income",
+    "status": "machine",
+    "text": "Ingressos"
+  },
+  "Indefinitely": {
+    "source": "Indefinitely",
+    "status": "machine",
+    "text": "Indefinidament"
+  },
+  "Integrity Fix": {
+    "source": "Integrity Fix",
+    "status": "machine",
+    "text": "Reparació de dades"
+  },
+  "Integrity Fix Complete": {
+    "source": "Integrity Fix Complete",
+    "status": "machine",
+    "text": "Reparació de dades completada"
+  },
+  "Integrity Fix Failed": {
+    "source": "Integrity Fix Failed",
+    "status": "machine",
+    "text": "La reparació de dades ha fallat"
+  },
+  "Interval": {
+    "source": "Interval",
+    "status": "machine",
+    "text": "Interval"
+  },
+  "Invalid response": {
+    "source": "Invalid response",
+    "status": "machine",
+    "text": "Resposta no vàlida"
+  },
+  "Items by Category": {
+    "source": "Items by Category",
+    "status": "machine",
+    "text": "Elements per categoria"
+  },
+  "Last 4 Digits": {
+    "source": "Last 4 Digits",
+    "status": "machine",
+    "text": "Últims 4 dígits"
+  },
+  "Left": {
+    "source": "Left",
+    "status": "machine",
+    "text": "Esquerra"
+  },
+  "Left with space": {
+    "source": "Left with space",
+    "status": "machine",
+    "text": "Esquerra amb espai"
+  },
+  "Liabilities": {
+    "source": "Liabilities",
+    "status": "machine",
+    "text": "Passius"
+  },
+  "Liability": {
+    "source": "Liability",
+    "status": "machine",
+    "text": "Passiu"
+  },
+  "List": {
+    "source": "List",
+    "status": "machine",
+    "text": "Llista"
+  },
+  "Listening… Tap to stop.": {
+    "source": "Listening… Tap to stop.",
+    "status": "machine",
+    "text": "Escoltant… Toca per aturar."
+  },
+  "Loading all selected transactions…": {
+    "source": "Loading all selected transactions…",
+    "status": "machine",
+    "text": "Carregant totes les transaccions seleccionades…"
+  },
+  "Location": {
+    "source": "Location",
+    "status": "machine",
+    "text": "Ubicació"
+  },
+  "Location Name": {
+    "source": "Location Name",
+    "status": "machine",
+    "text": "Nom de la ubicació"
+  },
+  "Location name is required": {
+    "source": "Location name is required",
+    "status": "machine",
+    "text": "Cal indicar el nom de la ubicació"
+  },
+  "Locations": {
+    "source": "Locations",
+    "status": "machine",
+    "text": "Ubicacions"
+  },
+  "Log Out": {
+    "source": "Log Out",
+    "status": "machine",
+    "text": "Tanca la sessió"
+  },
+  "Log Out Anyway": {
+    "source": "Log Out Anyway",
+    "status": "machine",
+    "text": "Tanca la sessió igualment"
+  },
+  "Log out? This erases the data on this device. Your data stays on the server.": {
+    "source": "Log out? This erases the data on this device. Your data stays on the server.",
+    "status": "machine",
+    "text": "Vols tancar la sessió? S’esborraran les dades d’aquest dispositiu. Les teves dades es mantenen al servidor."
+  },
+  "Logging in…": {
+    "source": "Logging in…",
+    "status": "machine",
+    "text": "Iniciant la sessió…"
+  },
+  "Logging out…": {
+    "source": "Logging out…",
+    "status": "machine",
+    "text": "Tancant la sessió…"
+  },
+  "Market rates don't go back that far: add a rate in Settings → Exchange Rates.": {
+    "source": "Market rates don't go back that far: add a rate in Settings → Exchange Rates.",
+    "status": "machine",
+    "text": "Els tipus de mercat no arriben tan enrere: afegeix un tipus a Configuració → Tipus de canvi."
+  },
+  "Market rates will arrive with the next connection to the server.": {
+    "source": "Market rates will arrive with the next connection to the server.",
+    "status": "machine",
+    "text": "Els tipus de mercat arribaran amb la propera connexió al servidor."
+  },
+  "Matching with your transactions…": {
+    "source": "Matching with your transactions…",
+    "status": "machine",
+    "text": "Comparant amb les teves transaccions…"
+  },
+  "Microphone access is off. Allow it in Settings, or type instead.": {
+    "source": "Microphone access is off. Allow it in Settings, or type instead.",
+    "status": "machine",
+    "text": "L’accés al micròfon està desactivat. Permet-lo a Configuració o escriu el text."
+  },
+  "Mode": {
+    "source": "Mode",
+    "status": "machine",
+    "text": "Mode"
+  },
+  "Month": {
+    "source": "Month",
+    "status": "machine",
+    "text": "Mes"
+  },
+  "Monthly": {
+    "source": "Monthly",
+    "status": "machine",
+    "text": "Mensual"
+  },
+  "Monthly Pattern": {
+    "source": "Monthly Pattern",
+    "status": "machine",
+    "text": "Patró mensual"
+  },
+  "Move To…": {
+    "source": "Move To…",
+    "status": "machine",
+    "text": "Mou a…"
+  },
+  "Multiplier: %lld": {
+    "source": "Multiplier: %lld",
+    "status": "machine",
+    "text": "Multiplicador: %lld"
+  },
+  "N/A": {
+    "source": "N/A",
+    "status": "machine",
+    "text": "N/D"
+  },
+  "Name": {
+    "source": "Name",
+    "status": "machine",
+    "text": "Nom"
+  },
+  "Net Worth": {
+    "source": "Net Worth",
+    "status": "machine",
+    "text": "Patrimoni net"
+  },
+  "Net Worth: %@, Assets: %@, Liabilities: %@": {
+    "source": "Net Worth: %1$@, Assets: %2$@, Liabilities: %3$@",
+    "status": "machine",
+    "text": "Patrimoni net: %1$@, actius: %2$@, passius: %3$@"
+  },
+  "New Account": {
+    "source": "New Account",
+    "status": "machine",
+    "text": "Compte nou"
+  },
+  "New Attribute": {
+    "source": "New Attribute",
+    "status": "machine",
+    "text": "Atribut nou"
+  },
+  "New Budget": {
+    "source": "New Budget",
+    "status": "machine",
+    "text": "Pressupost nou"
+  },
+  "New Category": {
+    "source": "New Category",
+    "status": "machine",
+    "text": "Categoria nova"
+  },
+  "New Currency": {
+    "source": "New Currency",
+    "status": "machine",
+    "text": "Moneda nova"
+  },
+  "New Exchange Rate": {
+    "source": "New Exchange Rate",
+    "status": "machine",
+    "text": "Tipus de canvi nou"
+  },
+  "New Location": {
+    "source": "New Location",
+    "status": "machine",
+    "text": "Ubicació nova"
+  },
+  "New Payee": {
+    "source": "New Payee",
+    "status": "machine",
+    "text": "Contrapart nova"
+  },
+  "New Project": {
+    "source": "New Project",
+    "status": "machine",
+    "text": "Projecte nou"
+  },
+  "New Scheduled": {
+    "source": "New Scheduled",
+    "status": "machine",
+    "text": "Transacció programada nova"
+  },
+  "New Template": {
+    "source": "New Template",
+    "status": "machine",
+    "text": "Plantilla nova"
+  },
+  "New Transaction": {
+    "source": "New Transaction",
+    "status": "machine",
+    "text": "Transacció nova"
+  },
+  "New Transfer": {
+    "source": "New Transfer",
+    "status": "machine",
+    "text": "Traspàs nou"
+  },
+  "New payee": {
+    "source": "New payee",
+    "status": "machine",
+    "text": "Contrapart nova"
+  },
+  "Newest First": {
+    "source": "Newest First",
+    "status": "machine",
+    "text": "Més recents primer"
+  },
+  "Next 3 Months": {
+    "source": "Next 3 Months",
+    "status": "machine",
+    "text": "Pròxims 3 mesos"
+  },
+  "Next Month": {
+    "source": "Next Month",
+    "status": "machine",
+    "text": "Mes que ve"
+  },
+  "Next Week": {
+    "source": "Next Week",
+    "status": "machine",
+    "text": "Setmana que ve"
+  },
+  "No": {
+    "source": "No",
+    "status": "machine",
+    "text": "No"
+  },
+  "No Accounts": {
+    "source": "No Accounts",
+    "status": "machine",
+    "text": "Cap compte"
+  },
+  "No Attributes": {
+    "source": "No Attributes",
+    "status": "machine",
+    "text": "Cap atribut"
+  },
+  "No Budgets": {
+    "source": "No Budgets",
+    "status": "machine",
+    "text": "Cap pressupost"
+  },
+  "No Camera": {
+    "source": "No Camera",
+    "status": "machine",
+    "text": "No hi ha càmera"
+  },
+  "No Camera Access": {
+    "source": "No Camera Access",
+    "status": "machine",
+    "text": "Sense accés a la càmera"
+  },
+  "No Categories": {
+    "source": "No Categories",
+    "status": "machine",
+    "text": "Cap categoria"
+  },
+  "No Category": {
+    "source": "No Category",
+    "status": "machine",
+    "text": "Sense categoria"
+  },
+  "No Currencies": {
+    "source": "No Currencies",
+    "status": "machine",
+    "text": "Cap moneda"
+  },
+  "No Data": {
+    "source": "No Data",
+    "status": "machine",
+    "text": "Sense dades"
+  },
+  "No Exchange Rates": {
+    "source": "No Exchange Rates",
+    "status": "machine",
+    "text": "Cap tipus de canvi"
+  },
+  "No Location": {
+    "source": "No Location",
+    "status": "machine",
+    "text": "Sense ubicació"
+  },
+  "No Locations": {
+    "source": "No Locations",
+    "status": "machine",
+    "text": "Cap ubicació"
+  },
+  "No Matching Transactions": {
+    "source": "No Matching Transactions",
+    "status": "machine",
+    "text": "Cap transacció coincident"
+  },
+  "No Parent (root category)": {
+    "source": "No Parent (root category)",
+    "status": "machine",
+    "text": "Sense categoria superior (categoria arrel)"
+  },
+  "No Payee": {
+    "source": "No Payee",
+    "status": "machine",
+    "text": "Sense contrapart"
+  },
+  "No Payees": {
+    "source": "No Payees",
+    "status": "machine",
+    "text": "Cap contrapart"
+  },
+  "No Project": {
+    "source": "No Project",
+    "status": "machine",
+    "text": "Sense projecte"
+  },
+  "No Projects": {
+    "source": "No Projects",
+    "status": "machine",
+    "text": "Cap projecte"
+  },
+  "No Recurrence": {
+    "source": "No Recurrence",
+    "status": "machine",
+    "text": "Sense repetició"
+  },
+  "No Scheduled Transactions": {
+    "source": "No Scheduled Transactions",
+    "status": "machine",
+    "text": "Cap transacció programada"
+  },
+  "No Templates": {
+    "source": "No Templates",
+    "status": "machine",
+    "text": "Cap plantilla"
+  },
+  "No Transactions": {
+    "source": "No Transactions",
+    "status": "machine",
+    "text": "Cap transacció"
+  },
+  "No accounts to display.": {
+    "source": "No accounts to display.",
+    "status": "machine",
+    "text": "No hi ha comptes per mostrar."
+  },
+  "No active payees found.": {
+    "source": "No active payees found.",
+    "status": "machine",
+    "text": "No s’ha trobat cap contrapart activa."
+  },
+  "No active projects found.": {
+    "source": "No active projects found.",
+    "status": "machine",
+    "text": "No s’ha trobat cap projecte actiu."
+  },
+  "No amount was read.": {
+    "source": "No amount was read.",
+    "status": "machine",
+    "text": "No s’ha llegit cap import."
+  },
+  "No attributes defined": {
+    "source": "No attributes defined",
+    "status": "machine",
+    "text": "No hi ha atributs definits"
+  },
+  "No budgets for this period.": {
+    "source": "No budgets for this period.",
+    "status": "machine",
+    "text": "No hi ha pressupostos per a aquest període."
+  },
+  "No camera is available. Choose a photo or a file instead.": {
+    "source": "No camera is available. Choose a photo or a file instead.",
+    "status": "machine",
+    "text": "No hi ha cap càmera disponible. Tria una foto o un fitxer."
+  },
+  "No categories found.": {
+    "source": "No categories found.",
+    "status": "machine",
+    "text": "No s’ha trobat cap categoria."
+  },
+  "No connection to the server.": {
+    "source": "No connection to the server.",
+    "status": "machine",
+    "text": "No hi ha connexió amb el servidor."
+  },
+  "No date was read.": {
+    "source": "No date was read.",
+    "status": "machine",
+    "text": "No s’ha llegit cap data."
+  },
+  "No exchange rate on %@ to convert %@ to %@.": {
+    "source": "No exchange rate on %1$@ to convert %2$@ to %3$@.",
+    "status": "machine",
+    "text": "No hi ha cap tipus de canvi en data %1$@ per convertir %2$@ a %3$@."
+  },
+  "No locations found.": {
+    "source": "No locations found.",
+    "status": "machine",
+    "text": "No s’ha trobat cap ubicació."
+  },
+  "No payee": {
+    "source": "No payee",
+    "status": "machine",
+    "text": "Sense contrapart"
+  },
+  "No payees found.": {
+    "source": "No payees found.",
+    "status": "machine",
+    "text": "No s’ha trobat cap contrapart."
+  },
+  "No recurrence": {
+    "source": "No recurrence",
+    "status": "machine",
+    "text": "Sense repetició"
+  },
+  "No transactions for this period.": {
+    "source": "No transactions for this period.",
+    "status": "machine",
+    "text": "No hi ha transaccions en aquest període."
+  },
+  "No transactions found for the selected filters.": {
+    "source": "No transactions found for the selected filters.",
+    "status": "machine",
+    "text": "No s’ha trobat cap transacció amb els filtres seleccionats."
+  },
+  "None": {
+    "source": "None",
+    "status": "machine",
+    "text": "Cap"
+  },
+  "Not Synced": {
+    "source": "Not Synced",
+    "status": "machine",
+    "text": "No sincronitzat"
+  },
+  "Not a Transfer": {
+    "source": "Not a Transfer",
+    "status": "machine",
+    "text": "No és un traspàs"
+  },
+  "Not selected": {
+    "source": "Not selected",
+    "status": "machine",
+    "text": "No seleccionada"
+  },
+  "Not synced yet": {
+    "source": "Not synced yet",
+    "status": "machine",
+    "text": "Encara no s'ha sincronitzat"
+  },
+  "Not synced: no connection": {
+    "source": "Not synced: no connection",
+    "status": "machine",
+    "text": "No sincronitzat: no hi ha connexió"
+  },
+  "Not synced: the server didn't accept a change": {
+    "source": "Not synced: the server didn't accept a change",
+    "status": "machine",
+    "text": "No sincronitzat: el servidor no ha acceptat un canvi"
+  },
+  "Not synced: will try again": {
+    "source": "Not synced: will try again",
+    "status": "machine",
+    "text": "No sincronitzat: es tornarà a provar"
+  },
+  "Note": {
+    "source": "Note",
+    "status": "machine",
+    "text": "Nota"
+  },
+  "Nothing was imported.": {
+    "source": "Nothing was imported.",
+    "status": "machine",
+    "text": "No s’ha importat res."
+  },
+  "Number": {
+    "source": "Number",
+    "status": "machine",
+    "text": "Número"
+  },
+  "OK": {
+    "source": "OK",
+    "status": "machine",
+    "text": "D’acord"
+  },
+  "Oldest First": {
+    "source": "Oldest First",
+    "status": "machine",
+    "text": "Més antigues primer"
+  },
+  "On Date": {
+    "source": "On Date",
+    "status": "machine",
+    "text": "En una data"
+  },
+  "On day %lld": {
+    "source": "On day %lld",
+    "status": "machine",
+    "text": "El dia %lld"
+  },
+  "On the statement": {
+    "source": "On the statement",
+    "status": "machine",
+    "text": "A l’extracte"
+  },
+  "Open Settings": {
+    "source": "Open Settings",
+    "status": "machine",
+    "text": "Obre Configuració"
+  },
+  "Opening Balance": {
+    "source": "Opening Balance",
+    "status": "machine",
+    "text": "Saldo inicial"
+  },
+  "Opening amount (%@)": {
+    "source": "Opening amount (%@)",
+    "status": "machine",
+    "text": "Import inicial (%@)"
+  },
+  "Operation": {
+    "source": "Operation",
+    "status": "machine",
+    "text": "Operació"
+  },
+  "Ordinal": {
+    "source": "Ordinal",
+    "status": "machine",
+    "text": "Ordinal"
+  },
+  "Other": {
+    "source": "Other",
+    "status": "machine",
+    "text": "Altre"
+  },
+  "PDF document": {
+    "source": "PDF document",
+    "status": "machine",
+    "text": "Document PDF"
+  },
+  "Paid with": {
+    "source": "Paid with",
+    "status": "machine",
+    "text": "Pagat amb"
+  },
+  "Parent": {
+    "source": "Parent",
+    "status": "machine",
+    "text": "Categoria superior"
+  },
+  "Parsing backup...": {
+    "source": "Parsing backup...",
+    "status": "machine",
+    "text": "Analitzant la còpia de seguretat..."
+  },
+  "Partly selected": {
+    "source": "Partly selected",
+    "status": "machine",
+    "text": "Seleccionada en part"
+  },
+  "Payee": {
+    "source": "Payee",
+    "status": "machine",
+    "text": "Contrapart"
+  },
+  "Payee Name": {
+    "source": "Payee Name",
+    "status": "machine",
+    "text": "Nom de la contrapart"
+  },
+  "Payee name is required": {
+    "source": "Payee name is required",
+    "status": "machine",
+    "text": "Cal indicar el nom de la contrapart"
+  },
+  "Payees": {
+    "source": "Payees",
+    "status": "machine",
+    "text": "Contraparts"
+  },
+  "Payment Day": {
+    "source": "Payment Day",
+    "status": "machine",
+    "text": "Dia de pagament"
+  },
+  "Payment Type": {
+    "source": "Payment Type",
+    "status": "machine",
+    "text": "Servei de pagament"
+  },
+  "Payment day must be between 1 and 31": {
+    "source": "Payment day must be between 1 and 31",
+    "status": "machine",
+    "text": "El dia de pagament ha de ser entre 1 i 31"
+  },
+  "Pending": {
+    "source": "Pending",
+    "status": "machine",
+    "text": "Pendent"
+  },
+  "Pending changes": {
+    "source": "Pending changes",
+    "status": "machine",
+    "text": "Canvis pendents"
+  },
+  "Period": {
+    "source": "Period",
+    "status": "machine",
+    "text": "Període"
+  },
+  "Photo": {
+    "source": "Photo",
+    "status": "machine",
+    "text": "Foto"
+  },
+  "Photos": {
+    "source": "Photos",
+    "status": "machine",
+    "text": "Fotos"
+  },
+  "Please select a currency.": {
+    "source": "Please select a currency.",
+    "status": "machine",
+    "text": "Selecciona una moneda."
+  },
+  "Previous Month": {
+    "source": "Previous Month",
+    "status": "machine",
+    "text": "Mes anterior"
+  },
+  "Previous Week": {
+    "source": "Previous Week",
+    "status": "machine",
+    "text": "Setmana anterior"
+  },
+  "Previous Year": {
+    "source": "Previous Year",
+    "status": "machine",
+    "text": "Any anterior"
+  },
+  "Privacy Policy": {
+    "source": "Privacy Policy",
+    "status": "machine",
+    "text": "Política de privadesa"
+  },
+  "Probably already entered": {
+    "source": "Probably already entered",
+    "status": "machine",
+    "text": "Probablement ja registrada"
+  },
+  "Project": {
+    "source": "Project",
+    "status": "machine",
+    "text": "Projecte"
+  },
+  "Project Name": {
+    "source": "Project Name",
+    "status": "machine",
+    "text": "Nom del projecte"
+  },
+  "Project name is required": {
+    "source": "Project name is required",
+    "status": "machine",
+    "text": "Cal indicar el nom del projecte"
+  },
+  "Projects": {
+    "source": "Projects",
+    "status": "machine",
+    "text": "Projectes"
+  },
+  "QIF file": {
+    "source": "QIF file",
+    "status": "machine",
+    "text": "Fitxer QIF"
+  },
+  "Rate": {
+    "source": "Rate",
+    "status": "machine",
+    "text": "Tipus de canvi"
+  },
+  "Rate must be a positive number.": {
+    "source": "Rate must be a positive number.",
+    "status": "machine",
+    "text": "El tipus de canvi ha de ser un nombre positiu."
+  },
+  "Reading documents is unavailable right now. Try again in a few minutes.": {
+    "source": "Reading documents is unavailable right now. Try again in a few minutes.",
+    "status": "machine",
+    "text": "Ara mateix no es poden llegir documents. Torna-ho a provar d’aquí a uns minuts."
+  },
+  "Reading the document…": {
+    "source": "Reading the document…",
+    "status": "machine",
+    "text": "Llegint el document…"
+  },
+  "Ready to review.": {
+    "source": "Ready to review.",
+    "status": "machine",
+    "text": "A punt per revisar."
+  },
+  "Rebuilding balances...": {
+    "source": "Rebuilding balances...",
+    "status": "machine",
+    "text": "Recalculant els saldos..."
+  },
+  "Receipt": {
+    "source": "Receipt",
+    "status": "machine",
+    "text": "Tiquet"
+  },
+  "Receipt in %lld Photos": {
+    "source": {
+      "one": "Receipt in %lld Photo",
+      "other": "Receipt in %lld Photos"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Tiquet en %lld fotos",
+      "one": "Tiquet en %lld foto",
+      "other": "Tiquet en %lld fotos"
+    }
+  },
+  "Reconcile": {
+    "source": "Reconcile",
+    "status": "machine",
+    "text": "Concilia"
+  },
+  "Reconcile %lld transactions?": {
+    "source": {
+      "one": "Reconcile %lld transaction?",
+      "other": "Reconcile %lld transactions?"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Vols conciliar %lld transaccions?",
+      "one": "Vols conciliar %lld transacció?",
+      "other": "Vols conciliar %lld transaccions?"
+    }
+  },
+  "Reconcile failed: %@": {
+    "source": "Reconcile failed: %@",
+    "status": "machine",
+    "text": "No s’ha pogut conciliar: %@"
+  },
+  "Reconciled": {
+    "source": "Reconciled",
+    "status": "machine",
+    "text": "Conciliada"
+  },
+  "Reconciling %lld transactions…": {
+    "source": {
+      "one": "Reconciling %lld transaction…",
+      "other": "Reconciling %lld transactions…"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Conciliant %lld transaccions…",
+      "one": "Conciliant %lld transacció…",
+      "other": "Conciliant %lld transaccions…"
+    }
+  },
+  "Reconstructing categories...": {
+    "source": "Reconstructing categories...",
+    "status": "machine",
+    "text": "Reconstruint les categories..."
+  },
+  "Recurrence": {
+    "source": "Recurrence",
+    "status": "machine",
+    "text": "Repetició"
+  },
+  "Reference Currency": {
+    "source": "Reference Currency",
+    "status": "machine",
+    "text": "Moneda de referència"
+  },
+  "Refreshing…": {
+    "source": "Refreshing…",
+    "status": "machine",
+    "text": "Actualitzant…"
+  },
+  "Remember Last Account": {
+    "source": "Remember Last Account",
+    "status": "machine",
+    "text": "Recorda l’últim compte"
+  },
+  "Remove Photo %lld": {
+    "source": "Remove Photo %lld",
+    "status": "machine",
+    "text": "Elimina la foto %lld"
+  },
+  "Repeat %lld times": {
+    "source": {
+      "one": "Repeat %lld time",
+      "other": "Repeat %lld times"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Repeteix %lld vegades",
+      "one": "Repeteix %lld vegada",
+      "other": "Repeteix %lld vegades"
+    }
+  },
+  "Repeat On": {
+    "source": "Repeat On",
+    "status": "machine",
+    "text": "Repeteix el"
+  },
+  "Report Filter": {
+    "source": "Report Filter",
+    "status": "machine",
+    "text": "Filtre de l’informe"
+  },
+  "Report Preferences": {
+    "source": "Report Preferences",
+    "status": "machine",
+    "text": "Preferències de l’informe"
+  },
+  "Reports": {
+    "source": "Reports",
+    "status": "machine",
+    "text": "Informes"
+  },
+  "Reset": {
+    "source": "Reset",
+    "status": "machine",
+    "text": "Restableix"
+  },
+  "Restore": {
+    "source": "Restore",
+    "status": "machine",
+    "text": "Restaura"
+  },
+  "Restored": {
+    "source": "Restored",
+    "status": "machine",
+    "text": "Restaurada"
+  },
+  "Restoring %@… %lld rows processed": {
+    "source": {
+      "one": "Restoring %1$@… %2$lld row processed",
+      "other": "Restoring %1$@… %2$lld rows processed"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Restaurant %1$@… %2$lld files processades",
+      "one": "Restaurant %1$@… %2$lld fila processada",
+      "other": "Restaurant %1$@… %2$lld files processades"
+    }
+  },
+  "Restoring system entities...": {
+    "source": "Restoring system entities...",
+    "status": "machine",
+    "text": "Restaurant els elements del sistema..."
+  },
+  "Review and Save": {
+    "source": "Review and Save",
+    "status": "machine",
+    "text": "Revisa i desa"
+  },
+  "Right": {
+    "source": "Right",
+    "status": "machine",
+    "text": "Dreta"
+  },
+  "Right with space": {
+    "source": "Right with space",
+    "status": "machine",
+    "text": "Dreta amb espai"
+  },
+  "Run": {
+    "source": "Run",
+    "status": "machine",
+    "text": "Repara"
+  },
+  "Run Integrity Fix?": {
+    "source": "Run Integrity Fix?",
+    "status": "machine",
+    "text": "Vols executar la reparació de dades?"
+  },
+  "Running restore scripts...": {
+    "source": "Running restore scripts...",
+    "status": "machine",
+    "text": "Executant els scripts de restauració..."
+  },
+  "Save": {
+    "source": "Save",
+    "status": "machine",
+    "text": "Desa"
+  },
+  "Save %lld Transactions": {
+    "source": {
+      "one": "Save 1 Transaction",
+      "other": "Save %lld Transactions"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Desa %lld transaccions",
+      "one": "Desa %lld transacció",
+      "other": "Desa %lld transaccions"
+    }
+  },
+  "Save & New": {
+    "source": "Save & New",
+    "status": "machine",
+    "text": "Desa & Nova"
+  },
+  "Save as Template": {
+    "source": "Save as Template",
+    "status": "machine",
+    "text": "Desa com a plantilla"
+  },
+  "Saved.": {
+    "source": "Saved.",
+    "status": "machine",
+    "text": "S’ha desat."
+  },
+  "Saving Mode": {
+    "source": "Saving Mode",
+    "status": "machine",
+    "text": "Mode d’estalvi"
+  },
+  "Saving to device… %@ of %@ rows": {
+    "source": "Saving to device… %1$@ of %2$@ rows",
+    "status": "machine",
+    "text": "Desant al dispositiu… %1$@ de %2$@ files"
+  },
+  "Say It": {
+    "source": "Say It",
+    "status": "machine",
+    "text": "Digues-ho"
+  },
+  "Say It…": {
+    "source": "Say It…",
+    "status": "machine",
+    "text": "Digues-ho…"
+  },
+  "Scheduled Transactions": {
+    "source": "Scheduled Transactions",
+    "status": "machine",
+    "text": "Transaccions programades"
+  },
+  "Search Categories": {
+    "source": "Search Categories",
+    "status": "machine",
+    "text": "Cerca categories"
+  },
+  "Search notes": {
+    "source": "Search notes",
+    "status": "machine",
+    "text": "Cerca a les notes"
+  },
+  "Search payees": {
+    "source": "Search payees",
+    "status": "machine",
+    "text": "Cerca contraparts"
+  },
+  "Search templates": {
+    "source": "Search templates",
+    "status": "machine",
+    "text": "Cerca plantilles"
+  },
+  "Select Account": {
+    "source": "Select Account",
+    "status": "machine",
+    "text": "Selecciona un compte"
+  },
+  "Select All": {
+    "source": "Select All",
+    "status": "machine",
+    "text": "Selecciona-ho tot"
+  },
+  "Select Categories": {
+    "source": "Select Categories",
+    "status": "machine",
+    "text": "Selecciona categories"
+  },
+  "Select Category": {
+    "source": "Select Category",
+    "status": "machine",
+    "text": "Selecciona una categoria"
+  },
+  "Select Currency": {
+    "source": "Select Currency",
+    "status": "machine",
+    "text": "Selecciona una moneda"
+  },
+  "Select Locations": {
+    "source": "Select Locations",
+    "status": "machine",
+    "text": "Selecciona ubicacions"
+  },
+  "Select Parent": {
+    "source": "Select Parent",
+    "status": "machine",
+    "text": "Selecciona la categoria superior"
+  },
+  "Select Payee": {
+    "source": "Select Payee",
+    "status": "machine",
+    "text": "Selecciona una contrapart"
+  },
+  "Select Payees": {
+    "source": "Select Payees",
+    "status": "machine",
+    "text": "Selecciona contraparts"
+  },
+  "Select Projects": {
+    "source": "Select Projects",
+    "status": "machine",
+    "text": "Selecciona projectes"
+  },
+  "Select Template": {
+    "source": "Select Template",
+    "status": "machine",
+    "text": "Selecciona una plantilla"
+  },
+  "Select Transactions": {
+    "source": "Select Transactions",
+    "status": "machine",
+    "text": "Selecciona transaccions"
+  },
+  "Selected": {
+    "source": "Selected",
+    "status": "machine",
+    "text": "Seleccionada"
+  },
+  "Selected account has no currency.": {
+    "source": "Selected account has no currency.",
+    "status": "machine",
+    "text": "El compte seleccionat no té moneda."
+  },
+  "Server retrying %@… %lld rows processed": {
+    "source": {
+      "one": "Server retrying %1$@… %2$lld row processed",
+      "other": "Server retrying %1$@… %2$lld rows processed"
+    },
+    "status": "machine",
+    "text": {
+      "many": "El servidor torna a intentar %1$@… %2$lld files processades",
+      "one": "El servidor torna a intentar %1$@… %2$lld fila processada",
+      "other": "El servidor torna a intentar %1$@… %2$lld files processades"
+    }
+  },
+  "Server retrying restore…": {
+    "source": "Server retrying restore…",
+    "status": "machine",
+    "text": "El servidor torna a intentar la restauració…"
+  },
+  "Set Recurrence": {
+    "source": "Set Recurrence",
+    "status": "machine",
+    "text": "Defineix la repetició"
+  },
+  "Set as Default": {
+    "source": "Set as Default",
+    "status": "machine",
+    "text": "Defineix com a principal"
+  },
+  "Set home currency": {
+    "source": "Set home currency",
+    "status": "machine",
+    "text": "Defineix la moneda principal"
+  },
+  "Setting up…": {
+    "source": "Setting up…",
+    "status": "machine",
+    "text": "S’està configurant…"
+  },
+  "Settings": {
+    "source": "Settings",
+    "status": "machine",
+    "text": "Configuració"
+  },
+  "Setup couldn't be finished.": {
+    "source": "Setup couldn't be finished.",
+    "status": "machine",
+    "text": "No s’ha pogut completar la configuració."
+  },
+  "Share Analytics": {
+    "source": "Share Analytics",
+    "status": "machine",
+    "text": "Comparteix analítiques"
+  },
+  "Share usage data and crash reports to help improve Financisto": {
+    "source": "Share usage data and crash reports to help improve Financisto",
+    "status": "machine",
+    "text": "Comparteix dades d’ús i informes d’errors per ajudar a millorar el Financisto"
+  },
+  "Short Code": {
+    "source": "Short Code",
+    "status": "machine",
+    "text": "Codi curt"
+  },
+  "Show Category in Transfers": {
+    "source": "Show Category in Transfers",
+    "status": "machine",
+    "text": "Mostra la categoria als traspassos"
+  },
+  "Show Location": {
+    "source": "Show Location",
+    "status": "machine",
+    "text": "Mostra la ubicació"
+  },
+  "Show Payee": {
+    "source": "Show Payee",
+    "status": "machine",
+    "text": "Mostra la contrapart"
+  },
+  "Show Tip": {
+    "source": "Show Tip",
+    "status": "machine",
+    "text": "Mostra el consell"
+  },
+  "Sign in again to import documents.": {
+    "source": "Sign in again to import documents.",
+    "status": "machine",
+    "text": "Torna a iniciar la sessió per importar documents."
+  },
+  "Sign in before syncing.": {
+    "source": "Sign in before syncing.",
+    "status": "machine",
+    "text": "Inicia la sessió abans de sincronitzar."
+  },
+  "Sign-in failed (%lld): %@": {
+    "source": "Sign-in failed (%1$lld): %2$@",
+    "status": "machine",
+    "text": "No s’ha pogut iniciar la sessió (%1$lld): %2$@"
+  },
+  "Signing out failed.": {
+    "source": "Signing out failed.",
+    "status": "machine",
+    "text": "No s’ha pogut tancar la sessió."
+  },
+  "Some changes on this device haven't reached the server. Log out anyway and lose them?": {
+    "source": "Some changes on this device haven't reached the server. Log out anyway and lose them?",
+    "status": "machine",
+    "text": "Alguns canvis d’aquest dispositiu no han arribat al servidor. Vols tancar la sessió igualment i perdre’ls?"
+  },
+  "Sort": {
+    "source": "Sort",
+    "status": "machine",
+    "text": "Ordena"
+  },
+  "Sort Alphabetically": {
+    "source": "Sort Alphabetically",
+    "status": "machine",
+    "text": "Ordena alfabèticament"
+  },
+  "Sort Order": {
+    "source": "Sort Order",
+    "status": "machine",
+    "text": "Ordre"
+  },
+  "Sort Subcategories A–Z": {
+    "source": "Sort Subcategories A–Z",
+    "status": "machine",
+    "text": "Ordena les subcategories alfabèticament"
+  },
+  "Source": {
+    "source": "Source",
+    "status": "machine",
+    "text": "Origen"
+  },
+  "Speak": {
+    "source": "Speak",
+    "status": "machine",
+    "text": "Parla"
+  },
+  "Speech recognition isn't available for this language on this iPhone. Type instead.": {
+    "source": "Speech recognition isn't available for this language on this iPhone. Type instead.",
+    "status": "machine",
+    "text": "El reconeixement de veu no està disponible per a aquest idioma en aquest iPhone. Escriu el text."
+  },
+  "Speech recognition stopped. Tap to try again, or type.": {
+    "source": "Speech recognition stopped. Tap to try again, or type.",
+    "status": "machine",
+    "text": "El reconeixement de veu s’ha aturat. Toca per tornar-ho a provar o escriu el text."
+  },
+  "Split": {
+    "source": "Split",
+    "status": "machine",
+    "text": "Divisió"
+  },
+  "Splits must equal the transaction amount": {
+    "source": "Splits must equal the transaction amount",
+    "status": "machine",
+    "text": "La suma de les divisions ha de ser igual a l’import de la transacció"
+  },
+  "Spoken Language": {
+    "source": "Spoken Language",
+    "status": "machine",
+    "text": "Idioma parlat"
+  },
+  "Start Date": {
+    "source": "Start Date",
+    "status": "machine",
+    "text": "Data d’inici"
+  },
+  "Statement": {
+    "source": "Statement",
+    "status": "machine",
+    "text": "Extracte"
+  },
+  "Status": {
+    "source": "Status",
+    "status": "machine",
+    "text": "Estat"
+  },
+  "Stop Listening": {
+    "source": "Stop Listening",
+    "status": "machine",
+    "text": "Deixa d’escoltar"
+  },
+  "Stopped.": {
+    "source": "Stopped.",
+    "status": "machine",
+    "text": "Aturat."
+  },
+  "Stops on date": {
+    "source": "Stops on date",
+    "status": "machine",
+    "text": "S’atura en una data"
+  },
+  "Summary": {
+    "source": "Summary",
+    "status": "machine",
+    "text": "Resum"
+  },
+  "Support": {
+    "source": "Support",
+    "status": "machine",
+    "text": "Assistència"
+  },
+  "Symbol": {
+    "source": "Symbol",
+    "status": "machine",
+    "text": "Símbol"
+  },
+  "Symbol Format": {
+    "source": "Symbol Format",
+    "status": "machine",
+    "text": "Format del símbol"
+  },
+  "Sync Complete": {
+    "source": "Sync Complete",
+    "status": "machine",
+    "text": "Sincronització completada"
+  },
+  "Sync Failed": {
+    "source": "Sync Failed",
+    "status": "machine",
+    "text": "La sincronització ha fallat"
+  },
+  "Sync Now": {
+    "source": "Sync Now",
+    "status": "machine",
+    "text": "Sincronitza ara"
+  },
+  "Sync failed, so the document cannot be matched to your accounts. %@": {
+    "source": "Sync failed, so the document cannot be matched to your accounts. %@",
+    "status": "machine",
+    "text": "La sincronització ha fallat, així que el document no es pot relacionar amb els teus comptes. %@"
+  },
+  "Sync failed, so the transaction cannot be matched to your accounts. %@": {
+    "source": "Sync failed, so the transaction cannot be matched to your accounts. %@",
+    "status": "machine",
+    "text": "La sincronització ha fallat i la transacció no es pot associar als teus comptes. %@"
+  },
+  "Synced %@": {
+    "source": "Synced %@",
+    "status": "machine",
+    "text": "Sincronitzat %@"
+  },
+  "Synced just now": {
+    "source": "Synced just now",
+    "status": "machine",
+    "text": "Sincronitzat ara mateix"
+  },
+  "Syncing your data…": {
+    "source": "Syncing your data…",
+    "status": "machine",
+    "text": "Sincronitzant les teves dades…"
+  },
+  "Syncing…": {
+    "source": "Syncing…",
+    "status": "machine",
+    "text": "Sincronitzant…"
+  },
+  "TOTAL IN HOME CURRENCY": {
+    "source": "TOTAL IN HOME CURRENCY",
+    "status": "machine",
+    "text": "TOTAL EN MONEDA PRINCIPAL"
+  },
+  "Take Next Photo": {
+    "source": "Take Next Photo",
+    "status": "machine",
+    "text": "Fes la foto següent"
+  },
+  "Take Photo": {
+    "source": "Take Photo",
+    "status": "machine",
+    "text": "Fes una foto"
+  },
+  "Tap + to add your first attribute.": {
+    "source": "Tap + to add your first attribute.",
+    "status": "machine",
+    "text": "Toca + per afegir el teu primer atribut."
+  },
+  "Tap + to add your first category.": {
+    "source": "Tap + to add your first category.",
+    "status": "machine",
+    "text": "Toca + per afegir la teva primera categoria."
+  },
+  "Tap + to add your first currency.": {
+    "source": "Tap + to add your first currency.",
+    "status": "machine",
+    "text": "Toca + per afegir la teva primera moneda."
+  },
+  "Tap + to add your first location.": {
+    "source": "Tap + to add your first location.",
+    "status": "machine",
+    "text": "Toca + per afegir la teva primera ubicació."
+  },
+  "Tap + to add your first payee.": {
+    "source": "Tap + to add your first payee.",
+    "status": "machine",
+    "text": "Toca + per afegir la teva primera contrapart."
+  },
+  "Tap + to add your first project.": {
+    "source": "Tap + to add your first project.",
+    "status": "machine",
+    "text": "Toca + per afegir el teu primer projecte."
+  },
+  "Tap + to create a new template, or save an existing transaction as a template from the Transactions tab.": {
+    "source": "Tap + to create a new template, or save an existing transaction as a template from the Transactions tab.",
+    "status": "machine",
+    "text": "Toca + per crear una plantilla nova, o desa com a plantilla una transacció existent des de la pestanya Transaccions."
+  },
+  "Tap + to create a recurring transaction template.": {
+    "source": "Tap + to create a recurring transaction template.",
+    "status": "machine",
+    "text": "Toca + per crear una plantilla de transacció periòdica."
+  },
+  "Tap + to create your first budget.": {
+    "source": "Tap + to create your first budget.",
+    "status": "machine",
+    "text": "Toca + per crear el teu primer pressupost."
+  },
+  "Tap + to record your first transaction.": {
+    "source": "Tap + to record your first transaction.",
+    "status": "machine",
+    "text": "Toca + per registrar la teva primera transacció."
+  },
+  "Tap to speak, or tap the text to type.": {
+    "source": "Tap to speak, or tap the text to type.",
+    "status": "machine",
+    "text": "Toca per parlar o toca el text per escriure."
+  },
+  "Template Name": {
+    "source": "Template Name",
+    "status": "machine",
+    "text": "Nom de la plantilla"
+  },
+  "Template Saved": {
+    "source": "Template Saved",
+    "status": "machine",
+    "text": "Plantilla desada"
+  },
+  "Templates": {
+    "source": "Templates",
+    "status": "machine",
+    "text": "Plantilles"
+  },
+  "Terms of Use": {
+    "source": "Terms of Use",
+    "status": "machine",
+    "text": "Termes d’ús"
+  },
+  "Text": {
+    "source": "Text",
+    "status": "machine",
+    "text": "Text"
+  },
+  "The account was not deleted. Check the connection and try again.": {
+    "source": "The account was not deleted. Check the connection and try again.",
+    "status": "machine",
+    "text": "No s’ha eliminat el compte. Comprova la connexió i torna-ho a provar."
+  },
+  "The connection was interrupted. Try again.": {
+    "source": "The connection was interrupted. Try again.",
+    "status": "machine",
+    "text": "La connexió s’ha interromput. Torna-ho a provar."
+  },
+  "The database couldn't be updated for this version of the app. To keep your data safe, the app stays closed and nothing is synced.": {
+    "source": "The database couldn't be updated for this version of the app. To keep your data safe, the app stays closed and nothing is synced.",
+    "status": "machine",
+    "text": "No s’ha pogut actualitzar la base de dades per a aquesta versió de l’app. Per protegir les teves dades, l’app es queda tancada i no se sincronitza res."
+  },
+  "The document could not be read.": {
+    "source": "The document could not be read.",
+    "status": "machine",
+    "text": "No s’ha pogut llegir el document."
+  },
+  "The import failed. Try again.": {
+    "source": "The import failed. Try again.",
+    "status": "machine",
+    "text": "La importació ha fallat. Torna-ho a provar."
+  },
+  "The operations do not match the statement's balances; some may be missing or misread.": {
+    "source": "The operations do not match the statement's balances; some may be missing or misread.",
+    "status": "machine",
+    "text": "Les operacions no quadren amb els saldos de l’extracte; pot ser que en faltin algunes o que s’hagin llegit malament."
+  },
+  "The operations match the statement's balances.": {
+    "source": "The operations match the statement's balances.",
+    "status": "machine",
+    "text": "Les operacions quadren amb els saldos de l’extracte."
+  },
+  "The photo could not be taken. Try again.": {
+    "source": "The photo could not be taken. Try again.",
+    "status": "machine",
+    "text": "No s’ha pogut fer la foto. Torna-ho a provar."
+  },
+  "The photos don't look like one receipt. Import each receipt on its own.": {
+    "source": "The photos don't look like one receipt. Import each receipt on its own.",
+    "status": "machine",
+    "text": "Les fotos no semblen d’un sol tiquet. Importa cada tiquet per separat."
+  },
+  "The secure sign-in window could not be opened.": {
+    "source": "The secure sign-in window could not be opened.",
+    "status": "machine",
+    "text": "No s’ha pogut obrir la finestra d’inici de sessió segur."
+  },
+  "The server address in Settings → Sync is not valid.": {
+    "source": "The server address in Settings → Sync is not valid.",
+    "status": "machine",
+    "text": "L’adreça del servidor a Configuració → Sincronització no és vàlida."
+  },
+  "The server could not import this device's data: %@": {
+    "source": "The server could not import this device's data: %@",
+    "status": "machine",
+    "text": "El servidor no ha pogut importar les dades d’aquest dispositiu: %@"
+  },
+  "The server did not accept the sign-in. Sign in again.": {
+    "source": "The server did not accept the sign-in. Sign in again.",
+    "status": "machine",
+    "text": "El servidor no ha acceptat l’inici de sessió. Torna a iniciar la sessió."
+  },
+  "The server did not finish importing this device's data in time.": {
+    "source": "The server did not finish importing this device's data in time.",
+    "status": "machine",
+    "text": "El servidor no ha acabat d’importar a temps les dades d’aquest dispositiu."
+  },
+  "The server didn't accept a change made on this device. Last synced: %@.": {
+    "source": "The server didn't accept a change made on this device. Last synced: %@.",
+    "status": "machine",
+    "text": "El servidor no ha acceptat un canvi fet en aquest dispositiu. Última sincronització: %@."
+  },
+  "The server failed (HTTP %lld). Try again later.": {
+    "source": "The server failed (HTTP %lld). Try again later.",
+    "status": "machine",
+    "text": "Error del servidor (HTTP %lld). Torna-ho a provar més tard."
+  },
+  "The server rejected the request (HTTP %lld).": {
+    "source": "The server rejected the request (HTTP %lld).",
+    "status": "machine",
+    "text": "El servidor ha rebutjat la sol·licitud (HTTP %lld)."
+  },
+  "The server rejected the request (HTTP %lld): %@": {
+    "source": "The server rejected the request (HTTP %1$lld): %2$@",
+    "status": "machine",
+    "text": "El servidor ha rebutjat la sol·licitud (HTTP %1$lld): %2$@"
+  },
+  "The server sent a response the app could not read.": {
+    "source": "The server sent a response the app could not read.",
+    "status": "machine",
+    "text": "El servidor ha enviat una resposta que l’app no pot llegir."
+  },
+  "The session could not be saved securely (Keychain error %d).": {
+    "source": "The session could not be saved securely (Keychain error %d).",
+    "status": "machine",
+    "text": "No s’ha pogut desar la sessió de manera segura (error del clauer %d)."
+  },
+  "The sign-in response did not match this request. Please try again.": {
+    "source": "The sign-in response did not match this request. Please try again.",
+    "status": "machine",
+    "text": "La resposta d’inici de sessió no correspon a aquesta sol·licitud. Torna-ho a provar."
+  },
+  "The sign-in response was not valid. Please try again.": {
+    "source": "The sign-in response was not valid. Please try again.",
+    "status": "machine",
+    "text": "La resposta d’inici de sessió no és vàlida. Torna-ho a provar."
+  },
+  "The sign-in response was not valid: %@.": {
+    "source": "The sign-in response was not valid: %@.",
+    "status": "machine",
+    "text": "La resposta d’inici de sessió no és vàlida: %@."
+  },
+  "The statement closes on the closing day; the payment is due on the payment day.": {
+    "source": "The statement closes on the closing day; the payment is due on the payment day.",
+    "status": "machine",
+    "text": "L'extracte es tanca el dia de tancament; el pagament venç el dia de pagament."
+  },
+  "The sync server could not be reached.": {
+    "source": "The sync server could not be reached.",
+    "status": "machine",
+    "text": "No s’ha pogut connectar amb el servidor de sincronització."
+  },
+  "The sync tables are missing: the database migration has not run.": {
+    "source": "The sync tables are missing: the database migration has not run.",
+    "status": "machine",
+    "text": "Falten les taules de sincronització: no s’ha executat la migració de la base de dades."
+  },
+  "The transaction is saved on this device and synced as usual.": {
+    "source": "The transaction is saved on this device and synced as usual.",
+    "status": "machine",
+    "text": "La transacció s’ha desat en aquest dispositiu i se sincronitza com sempre."
+  },
+  "The transactions are saved on this device and synced as usual.": {
+    "source": "The transactions are saved on this device and synced as usual.",
+    "status": "machine",
+    "text": "Les transaccions s’han desat en aquest dispositiu i se sincronitzen com sempre."
+  },
+  "The upload did not finish. Try again.": {
+    "source": "The upload did not finish. Try again.",
+    "status": "machine",
+    "text": "La pujada no s’ha completat. Torna-ho a provar."
+  },
+  "The upload failed. Try again.": {
+    "source": "The upload failed. Try again.",
+    "status": "machine",
+    "text": "La pujada ha fallat. Torna-ho a provar."
+  },
+  "There are no market rates for this currency: add a rate in Settings → Exchange Rates.": {
+    "source": "There are no market rates for this currency: add a rate in Settings → Exchange Rates.",
+    "status": "machine",
+    "text": "No hi ha tipus de mercat per a aquesta moneda: afegeix un tipus a Configuració → Tipus de canvi."
+  },
+  "There are no market rates for this pair.": {
+    "source": "There are no market rates for this pair.",
+    "status": "machine",
+    "text": "No hi ha tipus de mercat per a aquest parell."
+  },
+  "There is no market rate for this date.": {
+    "source": "There is no market rate for this date.",
+    "status": "machine",
+    "text": "No hi ha tipus de mercat per a aquesta data."
+  },
+  "These photos don't look like parts of one receipt or one statement. Try again with clearer photos.": {
+    "source": "These photos don't look like parts of one receipt or one statement. Try again with clearer photos.",
+    "status": "machine",
+    "text": "Les fotos no semblen parts d’un sol tiquet o d’un sol extracte. Torna-ho a provar amb fotos més clares."
+  },
+  "These screenshots are from different accounts. Import each account on its own.": {
+    "source": "These screenshots are from different accounts. Import each account on its own.",
+    "status": "machine",
+    "text": "Aquestes captures de pantalla són de comptes diferents. Importa cada compte per separat."
+  },
+  "These words don't describe a transaction. Say what you paid or received, how much, and from which account.": {
+    "source": "These words don't describe a transaction. Say what you paid or received, how much, and from which account.",
+    "status": "machine",
+    "text": "Aquestes paraules no descriuen cap transacció. Digues què has pagat o cobrat, quant i de quin compte."
+  },
+  "This CSV file is larger than 10 MB.": {
+    "source": "This CSV file is larger than 10 MB.",
+    "status": "machine",
+    "text": "Aquest fitxer CSV ocupa més de 10 MB."
+  },
+  "This Entry": {
+    "source": "This Entry",
+    "status": "machine",
+    "text": "Aquest període"
+  },
+  "This PDF is larger than 50 MB.": {
+    "source": "This PDF is larger than 50 MB.",
+    "status": "machine",
+    "text": "Aquest PDF ocupa més de 50 MB."
+  },
+  "This QIF file is larger than 10 MB.": {
+    "source": "This QIF file is larger than 10 MB.",
+    "status": "machine",
+    "text": "Aquest fitxer QIF ocupa més de 10 MB."
+  },
+  "This account has been deleted.": {
+    "source": "This account has been deleted.",
+    "status": "machine",
+    "text": "Aquest compte s’ha eliminat."
+  },
+  "This attribute is used by categories or transactions. Remove it from those first.": {
+    "source": "This attribute is used by categories or transactions. Remove it from those first.",
+    "status": "machine",
+    "text": "Aquest atribut s’utilitza en categories o transaccions. Primer treu-lo d’allà."
+  },
+  "This cannot be undone.": {
+    "source": "This cannot be undone.",
+    "status": "machine",
+    "text": "Aquesta acció no es pot desfer."
+  },
+  "This cannot be undone. Running balances will be recalculated.": {
+    "source": "This cannot be undone. Running balances will be recalculated.",
+    "status": "machine",
+    "text": "Aquesta acció no es pot desfer. Es recalcularan els saldos acumulats."
+  },
+  "This category has subcategories. Delete them first.": {
+    "source": "This category has subcategories. Delete them first.",
+    "status": "machine",
+    "text": "Aquesta categoria té subcategories. Primer elimina-les."
+  },
+  "This category is used by transactions.": {
+    "source": "This category is used by transactions.",
+    "status": "machine",
+    "text": "Aquesta categoria s’utilitza en transaccions."
+  },
+  "This currency is used by %lld accounts. Remove the currency from those accounts first.": {
+    "source": {
+      "one": "This currency is used by %lld account. Remove the currency from that account first.",
+      "other": "This currency is used by %lld accounts. Remove the currency from those accounts first."
+    },
+    "status": "machine",
+    "text": {
+      "many": "Aquesta moneda s’utilitza en %lld comptes. Primer treu la moneda d’aquests comptes.",
+      "one": "Aquesta moneda s’utilitza en %lld compte. Primer treu la moneda d’aquest compte.",
+      "other": "Aquesta moneda s’utilitza en %lld comptes. Primer treu la moneda d’aquests comptes."
+    }
+  },
+  "This document can't be imported yet.": {
+    "source": "This document can't be imported yet.",
+    "status": "machine",
+    "text": "Aquest document encara no es pot importar."
+  },
+  "This document is too long to import at once: at most 20 pages, or about 150 statement lines.": {
+    "source": "This document is too long to import at once: at most 20 pages, or about 150 statement lines.",
+    "status": "machine",
+    "text": "Aquest document és massa llarg per importar-lo d’un cop: com a màxim 20 pàgines o unes 150 línies d’extracte."
+  },
+  "This doesn't look like a receipt or a statement.": {
+    "source": "This doesn't look like a receipt or a statement.",
+    "status": "machine",
+    "text": "Això no sembla un tiquet ni un extracte."
+  },
+  "This file could not be read.": {
+    "source": "This file could not be read.",
+    "status": "machine",
+    "text": "No s’ha pogut llegir aquest fitxer."
+  },
+  "This file has several accounts. Import each account on its own.": {
+    "source": "This file has several accounts. Import each account on its own.",
+    "status": "machine",
+    "text": "Aquest fitxer conté diversos comptes. Importa cada compte per separat."
+  },
+  "This image could not be read.": {
+    "source": "This image could not be read.",
+    "status": "machine",
+    "text": "No s’ha pogut llegir aquesta imatge."
+  },
+  "This kind of file cannot be imported.": {
+    "source": "This kind of file cannot be imported.",
+    "status": "machine",
+    "text": "Aquest tipus de fitxer no es pot importar."
+  },
+  "This payee is used by transactions. Remove it from those transactions first.": {
+    "source": "This payee is used by transactions. Remove it from those transactions first.",
+    "status": "machine",
+    "text": "Aquesta contrapart s’utilitza en transaccions. Primer treu-la d’aquestes transaccions."
+  },
+  "This project is used by transactions. Remove it from those transactions first.": {
+    "source": "This project is used by transactions. Remove it from those transactions first.",
+    "status": "machine",
+    "text": "Aquest projecte s’utilitza en transaccions. Primer treu-lo d’aquestes transaccions."
+  },
+  "This statement has too many operations to import at once: %lld. The limit is %lld.": {
+    "source": "This statement has too many operations to import at once: %1$lld. The limit is %2$lld.",
+    "status": "machine",
+    "text": "Aquest extracte té massa operacions per importar-lo d’un cop: %lld. El límit és %lld."
+  },
+  "This will mark the selected transactions as cleared.": {
+    "source": "This will mark the selected transactions as cleared.",
+    "status": "machine",
+    "text": "Les transaccions seleccionades es marcaran com a processades."
+  },
+  "This will mark the selected transactions as reconciled.": {
+    "source": "This will mark the selected transactions as reconciled.",
+    "status": "machine",
+    "text": "Les transaccions seleccionades es marcaran com a conciliades."
+  },
+  "This will permanently delete this scheduled transaction template.": {
+    "source": "This will permanently delete this scheduled transaction template.",
+    "status": "machine",
+    "text": "S’eliminarà permanentment aquesta plantilla de transacció programada."
+  },
+  "This will permanently delete this template.": {
+    "source": "This will permanently delete this template.",
+    "status": "machine",
+    "text": "S’eliminarà permanentment aquesta plantilla."
+  },
+  "This will repair account balances and system entities.": {
+    "source": "This will repair account balances and system entities.",
+    "status": "machine",
+    "text": "Es repararan els saldos dels comptes i els elements del sistema."
+  },
+  "To": {
+    "source": "To",
+    "status": "machine",
+    "text": "Fins a"
+  },
+  "To Account": {
+    "source": "To Account",
+    "status": "machine",
+    "text": "Compte de destinació"
+  },
+  "To Currency": {
+    "source": "To Currency",
+    "status": "machine",
+    "text": "Moneda de destinació"
+  },
+  "Today": {
+    "source": "Today",
+    "status": "machine",
+    "text": "Avui"
+  },
+  "Tomorrow": {
+    "source": "Tomorrow",
+    "status": "machine",
+    "text": "Demà"
+  },
+  "Total": {
+    "source": "Total",
+    "status": "machine",
+    "text": "Total"
+  },
+  "Totals use market rates automatically. Tap + to use your own rates for a pair.": {
+    "source": "Totals use market rates automatically. Tap + to use your own rates for a pair.",
+    "status": "machine",
+    "text": "Els totals fan servir tipus de mercat automàticament. Toca + per fer servir els teus propis tipus en un parell."
+  },
+  "Transaction": {
+    "source": "Transaction",
+    "status": "machine",
+    "text": "Transacció"
+  },
+  "Transaction Form": {
+    "source": "Transaction Form",
+    "status": "machine",
+    "text": "Formulari de la transacció"
+  },
+  "Transaction Total": {
+    "source": "Transaction Total",
+    "status": "machine",
+    "text": "Total de les transaccions"
+  },
+  "Transaction Total: %@": {
+    "source": "Transaction Total: %@",
+    "status": "machine",
+    "text": "Total de les transaccions: %@"
+  },
+  "Transaction Total: Set home currency": {
+    "source": "Transaction Total: Set home currency",
+    "status": "machine",
+    "text": "Total de les transaccions: defineix la moneda principal"
+  },
+  "Transaction saved as a reusable template.": {
+    "source": "Transaction saved as a reusable template.",
+    "status": "machine",
+    "text": "La transacció s’ha desat com a plantilla reutilitzable."
+  },
+  "Transactions": {
+    "source": "Transactions",
+    "status": "machine",
+    "text": "Transaccions"
+  },
+  "Transfer": {
+    "source": "Transfer",
+    "status": "machine",
+    "text": "Traspàs"
+  },
+  "Transfer from %@": {
+    "source": "Transfer from %@",
+    "status": "machine",
+    "text": "Traspàs des de %@"
+  },
+  "Transfer to %@": {
+    "source": "Transfer to %@",
+    "status": "machine",
+    "text": "Traspàs a %@"
+  },
+  "Try Again": {
+    "source": "Try Again",
+    "status": "machine",
+    "text": "Torna-ho a provar"
+  },
+  "Try Another Document": {
+    "source": "Try Another Document",
+    "status": "machine",
+    "text": "Prova un altre document"
+  },
+  "Try adjusting your filters.": {
+    "source": "Try adjusting your filters.",
+    "status": "machine",
+    "text": "Prova d’ajustar els filtres."
+  },
+  "Type": {
+    "source": "Type",
+    "status": "machine",
+    "text": "Tipus"
+  },
+  "Type cannot be changed while attribute is in use.": {
+    "source": "Type cannot be changed while attribute is in use.",
+    "status": "machine",
+    "text": "No es pot canviar el tipus mentre l’atribut estigui en ús."
+  },
+  "Unable to save category. Try again.": {
+    "source": "Unable to save category. Try again.",
+    "status": "machine",
+    "text": "No s’ha pogut desar la categoria. Torna-ho a provar."
+  },
+  "Unchecked operations are not saved. Operations that look like transactions you already have start unchecked.": {
+    "source": "Unchecked operations are not saved. Operations that look like transactions you already have start unchecked.",
+    "status": "machine",
+    "text": "Les operacions no marcades no es desen. Les operacions que semblen transaccions que ja tens apareixen desmarcades."
+  },
+  "Understanding your words…": {
+    "source": "Understanding your words…",
+    "status": "machine",
+    "text": "S’estan interpretant les teves paraules…"
+  },
+  "Unknown": {
+    "source": "Unknown",
+    "status": "machine",
+    "text": "Desconegut"
+  },
+  "Unknown error": {
+    "source": "Unknown error",
+    "status": "machine",
+    "text": "Error desconegut"
+  },
+  "Unreconciled": {
+    "source": "Unreconciled",
+    "status": "machine",
+    "text": "No conciliada"
+  },
+  "Unsplit": {
+    "source": "Unsplit",
+    "status": "machine",
+    "text": "Sense assignar"
+  },
+  "Update This Transaction": {
+    "source": "Update This Transaction",
+    "status": "machine",
+    "text": "Actualitza aquesta transacció"
+  },
+  "Uploading…": {
+    "source": "Uploading…",
+    "status": "machine",
+    "text": "Pujant…"
+  },
+  "Values": {
+    "source": "Values",
+    "status": "machine",
+    "text": "Valors"
+  },
+  "Waiting for server restore…": {
+    "source": "Waiting for server restore…",
+    "status": "machine",
+    "text": "Esperant la restauració del servidor…"
+  },
+  "Waiting to be read…": {
+    "source": "Waiting to be read…",
+    "status": "machine",
+    "text": "Pendent de lectura…"
+  },
+  "Week": {
+    "source": "Week",
+    "status": "machine",
+    "text": "Setmana"
+  },
+  "Weekly": {
+    "source": "Weekly",
+    "status": "machine",
+    "text": "Setmanal"
+  },
+  "When off, this account's transactions are left out of totals and reports.": {
+    "source": "When off, this account's transactions are left out of totals and reports.",
+    "status": "machine",
+    "text": "Si està desactivat, les transaccions d’aquest compte no es tenen en compte als totals ni als informes."
+  },
+  "Working…": {
+    "source": "Working…",
+    "status": "machine",
+    "text": "Treballant…"
+  },
+  "Year": {
+    "source": "Year",
+    "status": "machine",
+    "text": "Any"
+  },
+  "Yes": {
+    "source": "Yes",
+    "status": "machine",
+    "text": "Sí"
+  },
+  "Yesterday": {
+    "source": "Yesterday",
+    "status": "machine",
+    "text": "Ahir"
+  },
+  "You manage the pairs below: totals use only your rates for them, never market rates. Delete a pair's rates to use market rates again.": {
+    "source": "You manage the pairs below: totals use only your rates for them, never market rates. Delete a pair's rates to use market rates again.",
+    "status": "machine",
+    "text": "Gestiones tu els parells de sota: els totals només fan servir els teus tipus per a ells, mai els de mercat. Elimina els tipus d’un parell per tornar a fer servir els de mercat."
+  },
+  "You manage this pair's rates: add one on or before that date in Settings → Exchange Rates.": {
+    "source": "You manage this pair's rates: add one on or before that date in Settings → Exchange Rates.",
+    "status": "machine",
+    "text": "Gestiones tu els tipus d’aquest parell: afegeix-ne un en aquesta data o abans a Configuració → Tipus de canvi."
+  },
+  "You've reached this month's limit for importing documents. Try again next month.": {
+    "source": "You've reached this month's limit for importing documents. Try again next month.",
+    "status": "machine",
+    "text": "Has arribat al límit mensual d’importació de documents. Torna-ho a provar el mes que ve."
+  },
+  "You've reached today's limit for Say It. Try again tomorrow.": {
+    "source": "You've reached today's limit for Say It. Try again tomorrow.",
+    "status": "machine",
+    "text": "Has arribat al límit d’avui de Digues-ho. Torna-ho a provar demà."
+  },
+  "You've reached today's limit for importing documents. Try again tomorrow.": {
+    "source": "You've reached today's limit for importing documents. Try again tomorrow.",
+    "status": "machine",
+    "text": "Has arribat al límit diari d’importació de documents. Torna-ho a provar demà."
+  },
+  "Your data has been imported successfully.": {
+    "source": "Your data has been imported successfully.",
+    "status": "machine",
+    "text": "Les teves dades s’han importat correctament."
+  },
+  "[Custom: %@]": {
+    "source": "[Custom: %@]",
+    "status": "machine",
+    "text": "[Personalitzat: %@]"
+  },
+  "category.alcohol": {
+    "source": "Alcohol & Tobacco",
+    "status": "machine",
+    "text": "Alcohol i tabac"
+  },
+  "category.alcohol.alcohol": {
+    "source": "Alcohol",
+    "status": "machine",
+    "text": "Alcohol"
+  },
+  "category.alcohol.tobacco": {
+    "source": "Tobacco",
+    "status": "machine",
+    "text": "Tabac"
+  },
+  "category.education": {
+    "source": "Education",
+    "status": "machine",
+    "text": "Educació"
+  },
+  "category.education.supplies": {
+    "source": "Books & Supplies",
+    "status": "machine",
+    "text": "Llibres i material"
+  },
+  "category.education.tuition": {
+    "source": "Tuition & Courses",
+    "status": "machine",
+    "text": "Matrícula i cursos"
+  },
+  "category.entertainment": {
+    "source": "Entertainment",
+    "status": "machine",
+    "text": "Oci"
+  },
+  "category.entertainment.events": {
+    "source": "Events & Tickets",
+    "status": "machine",
+    "text": "Esdeveniments i entrades"
+  },
+  "category.entertainment.hobbies": {
+    "source": "Hobbies",
+    "status": "machine",
+    "text": "Aficions"
+  },
+  "category.entertainment.subscriptions": {
+    "source": "Subscriptions",
+    "status": "machine",
+    "text": "Subscripcions"
+  },
+  "category.family": {
+    "source": "Family & Pets",
+    "status": "machine",
+    "text": "Família i mascotes"
+  },
+  "category.family.childcare": {
+    "source": "Childcare",
+    "status": "machine",
+    "text": "Cura d'infants"
+  },
+  "category.family.kids": {
+    "source": "Kids' Activities",
+    "status": "machine",
+    "text": "Activitats infantils"
+  },
+  "category.family.pets": {
+    "source": "Pets",
+    "status": "machine",
+    "text": "Mascotes"
+  },
+  "category.finance": {
+    "source": "Finance",
+    "status": "machine",
+    "text": "Finances"
+  },
+  "category.finance.fees": {
+    "source": "Bank Fees & Interest",
+    "status": "machine",
+    "text": "Comissions i interessos"
+  },
+  "category.finance.fines": {
+    "source": "Fines",
+    "status": "machine",
+    "text": "Multes"
+  },
+  "category.finance.insurance": {
+    "source": "Insurance",
+    "status": "machine",
+    "text": "Assegurances"
+  },
+  "category.finance.taxes": {
+    "source": "Taxes",
+    "status": "machine",
+    "text": "Impostos"
+  },
+  "category.food": {
+    "source": "Food",
+    "status": "machine",
+    "text": "Alimentació"
+  },
+  "category.food.groceries": {
+    "source": "Groceries",
+    "status": "machine",
+    "text": "Supermercat"
+  },
+  "category.food.restaurants": {
+    "source": "Restaurants & Cafés",
+    "status": "machine",
+    "text": "Restaurants i cafès"
+  },
+  "category.food.takeaway": {
+    "source": "Takeaway & Delivery",
+    "status": "machine",
+    "text": "Per emportar i a domicili"
+  },
+  "category.gifts": {
+    "source": "Gifts & Donations",
+    "status": "machine",
+    "text": "Regals i donacions"
+  },
+  "category.gifts.charity": {
+    "source": "Charity",
+    "status": "machine",
+    "text": "Beneficència"
+  },
+  "category.gifts.gifts": {
+    "source": "Gifts",
+    "status": "machine",
+    "text": "Regals"
+  },
+  "category.health": {
+    "source": "Health & Personal Care",
+    "status": "machine",
+    "text": "Salut i cura personal"
+  },
+  "category.health.beauty": {
+    "source": "Hair & Beauty",
+    "status": "machine",
+    "text": "Perruqueria i bellesa"
+  },
+  "category.health.fitness": {
+    "source": "Sport & Fitness",
+    "status": "machine",
+    "text": "Esport i gimnàs"
+  },
+  "category.health.medical": {
+    "source": "Medical",
+    "status": "machine",
+    "text": "Despeses mèdiques"
+  },
+  "category.health.pharmacy": {
+    "source": "Pharmacy",
+    "status": "machine",
+    "text": "Farmàcia"
+  },
+  "category.housing": {
+    "source": "Housing",
+    "status": "machine",
+    "text": "Habitatge"
+  },
+  "category.housing.household": {
+    "source": "Repairs & Household",
+    "status": "machine",
+    "text": "Llar i reparacions"
+  },
+  "category.housing.internet": {
+    "source": "Internet & Phone",
+    "status": "machine",
+    "text": "Internet i telèfon"
+  },
+  "category.housing.mortgage": {
+    "source": "Mortgage",
+    "status": "machine",
+    "text": "Hipoteca"
+  },
+  "category.housing.rent": {
+    "source": "Rent",
+    "status": "machine",
+    "text": "Lloguer"
+  },
+  "category.housing.utilities": {
+    "source": "Utilities",
+    "status": "machine",
+    "text": "Subministraments"
+  },
+  "category.income": {
+    "source": "Income",
+    "status": "machine",
+    "text": "Ingressos"
+  },
+  "category.income.bonus": {
+    "source": "Bonus",
+    "status": "machine",
+    "text": "Bonus"
+  },
+  "category.income.freelance": {
+    "source": "Freelance & Business",
+    "status": "machine",
+    "text": "Autònom i negoci"
+  },
+  "category.income.gifts": {
+    "source": "Gifts Received",
+    "status": "machine",
+    "text": "Regals rebuts"
+  },
+  "category.income.investments": {
+    "source": "Interest & Dividends",
+    "status": "machine",
+    "text": "Interessos i dividends"
+  },
+  "category.income.refunds": {
+    "source": "Refunds",
+    "status": "machine",
+    "text": "Reemborsaments"
+  },
+  "category.income.rental": {
+    "source": "Rental Income",
+    "status": "machine",
+    "text": "Ingressos per lloguer"
+  },
+  "category.income.salary": {
+    "source": "Salary",
+    "status": "machine",
+    "text": "Sou"
+  },
+  "category.shopping": {
+    "source": "Shopping",
+    "status": "machine",
+    "text": "Compres"
+  },
+  "category.shopping.clothing": {
+    "source": "Clothing & Shoes",
+    "status": "machine",
+    "text": "Roba i calçat"
+  },
+  "category.shopping.electronics": {
+    "source": "Electronics",
+    "status": "machine",
+    "text": "Electrònica"
+  },
+  "category.transport": {
+    "source": "Transport",
+    "status": "machine",
+    "text": "Transport"
+  },
+  "category.transport.car": {
+    "source": "Car Service & Repairs",
+    "status": "machine",
+    "text": "Taller i reparacions"
+  },
+  "category.transport.fuel": {
+    "source": "Fuel",
+    "status": "machine",
+    "text": "Combustible"
+  },
+  "category.transport.parking": {
+    "source": "Parking & Tolls",
+    "status": "machine",
+    "text": "Aparcament i peatges"
+  },
+  "category.transport.public": {
+    "source": "Public Transport & Taxi",
+    "status": "machine",
+    "text": "Transport públic i taxi"
+  },
+  "category.travel": {
+    "source": "Travel",
+    "status": "machine",
+    "text": "Viatges"
+  },
+  "category.travel.bookings": {
+    "source": "Tickets & Bookings",
+    "status": "machine",
+    "text": "Bitllets i reserves"
+  },
+  "category.travel.holiday": {
+    "source": "Holiday Spending",
+    "status": "machine",
+    "text": "Despeses de vacances"
+  },
+  "day": {
+    "source": "day",
+    "status": "machine",
+    "text": "dia"
+  },
+  "first": {
+    "source": "first",
+    "status": "machine",
+    "text": "primer"
+  },
+  "fourth": {
+    "source": "fourth",
+    "status": "machine",
+    "text": "quart"
+  },
+  "home currency": {
+    "source": "home currency",
+    "status": "machine",
+    "text": "moneda principal"
+  },
+  "last": {
+    "source": "last",
+    "status": "machine",
+    "text": "últim"
+  },
+  "never": {
+    "source": "never",
+    "status": "machine",
+    "text": "mai"
+  },
+  "on the first Friday": {
+    "source": "on the first Friday",
+    "status": "machine",
+    "text": "el primer divendres"
+  },
+  "on the first Monday": {
+    "source": "on the first Monday",
+    "status": "machine",
+    "text": "el primer dilluns"
+  },
+  "on the first Saturday": {
+    "source": "on the first Saturday",
+    "status": "machine",
+    "text": "el primer dissabte"
+  },
+  "on the first Sunday": {
+    "source": "on the first Sunday",
+    "status": "machine",
+    "text": "el primer diumenge"
+  },
+  "on the first Thursday": {
+    "source": "on the first Thursday",
+    "status": "machine",
+    "text": "el primer dijous"
+  },
+  "on the first Tuesday": {
+    "source": "on the first Tuesday",
+    "status": "machine",
+    "text": "el primer dimarts"
+  },
+  "on the first Wednesday": {
+    "source": "on the first Wednesday",
+    "status": "machine",
+    "text": "el primer dimecres"
+  },
+  "on the first day": {
+    "source": "on the first day",
+    "status": "machine",
+    "text": "el primer dia"
+  },
+  "on the first weekday": {
+    "source": "on the first weekday",
+    "status": "machine",
+    "text": "el primer dia feiner"
+  },
+  "on the first weekend day": {
+    "source": "on the first weekend day",
+    "status": "machine",
+    "text": "el primer dia del cap de setmana"
+  },
+  "on the fourth Friday": {
+    "source": "on the fourth Friday",
+    "status": "machine",
+    "text": "el quart divendres"
+  },
+  "on the fourth Monday": {
+    "source": "on the fourth Monday",
+    "status": "machine",
+    "text": "el quart dilluns"
+  },
+  "on the fourth Saturday": {
+    "source": "on the fourth Saturday",
+    "status": "machine",
+    "text": "el quart dissabte"
+  },
+  "on the fourth Sunday": {
+    "source": "on the fourth Sunday",
+    "status": "machine",
+    "text": "el quart diumenge"
+  },
+  "on the fourth Thursday": {
+    "source": "on the fourth Thursday",
+    "status": "machine",
+    "text": "el quart dijous"
+  },
+  "on the fourth Tuesday": {
+    "source": "on the fourth Tuesday",
+    "status": "machine",
+    "text": "el quart dimarts"
+  },
+  "on the fourth Wednesday": {
+    "source": "on the fourth Wednesday",
+    "status": "machine",
+    "text": "el quart dimecres"
+  },
+  "on the fourth day": {
+    "source": "on the fourth day",
+    "status": "machine",
+    "text": "el quart dia"
+  },
+  "on the fourth weekday": {
+    "source": "on the fourth weekday",
+    "status": "machine",
+    "text": "el quart dia feiner"
+  },
+  "on the fourth weekend day": {
+    "source": "on the fourth weekend day",
+    "status": "machine",
+    "text": "el quart dia del cap de setmana"
+  },
+  "on the last Friday": {
+    "source": "on the last Friday",
+    "status": "machine",
+    "text": "l’últim divendres"
+  },
+  "on the last Monday": {
+    "source": "on the last Monday",
+    "status": "machine",
+    "text": "l’últim dilluns"
+  },
+  "on the last Saturday": {
+    "source": "on the last Saturday",
+    "status": "machine",
+    "text": "l’últim dissabte"
+  },
+  "on the last Sunday": {
+    "source": "on the last Sunday",
+    "status": "machine",
+    "text": "l’últim diumenge"
+  },
+  "on the last Thursday": {
+    "source": "on the last Thursday",
+    "status": "machine",
+    "text": "l’últim dijous"
+  },
+  "on the last Tuesday": {
+    "source": "on the last Tuesday",
+    "status": "machine",
+    "text": "l’últim dimarts"
+  },
+  "on the last Wednesday": {
+    "source": "on the last Wednesday",
+    "status": "machine",
+    "text": "l’últim dimecres"
+  },
+  "on the last day": {
+    "source": "on the last day",
+    "status": "machine",
+    "text": "l’últim dia"
+  },
+  "on the last weekday": {
+    "source": "on the last weekday",
+    "status": "machine",
+    "text": "l’últim dia feiner"
+  },
+  "on the last weekend day": {
+    "source": "on the last weekend day",
+    "status": "machine",
+    "text": "l’últim dia del cap de setmana"
+  },
+  "on the second Friday": {
+    "source": "on the second Friday",
+    "status": "machine",
+    "text": "el segon divendres"
+  },
+  "on the second Monday": {
+    "source": "on the second Monday",
+    "status": "machine",
+    "text": "el segon dilluns"
+  },
+  "on the second Saturday": {
+    "source": "on the second Saturday",
+    "status": "machine",
+    "text": "el segon dissabte"
+  },
+  "on the second Sunday": {
+    "source": "on the second Sunday",
+    "status": "machine",
+    "text": "el segon diumenge"
+  },
+  "on the second Thursday": {
+    "source": "on the second Thursday",
+    "status": "machine",
+    "text": "el segon dijous"
+  },
+  "on the second Tuesday": {
+    "source": "on the second Tuesday",
+    "status": "machine",
+    "text": "el segon dimarts"
+  },
+  "on the second Wednesday": {
+    "source": "on the second Wednesday",
+    "status": "machine",
+    "text": "el segon dimecres"
+  },
+  "on the second day": {
+    "source": "on the second day",
+    "status": "machine",
+    "text": "el segon dia"
+  },
+  "on the second weekday": {
+    "source": "on the second weekday",
+    "status": "machine",
+    "text": "el segon dia feiner"
+  },
+  "on the second weekend day": {
+    "source": "on the second weekend day",
+    "status": "machine",
+    "text": "el segon dia del cap de setmana"
+  },
+  "on the third Friday": {
+    "source": "on the third Friday",
+    "status": "machine",
+    "text": "el tercer divendres"
+  },
+  "on the third Monday": {
+    "source": "on the third Monday",
+    "status": "machine",
+    "text": "el tercer dilluns"
+  },
+  "on the third Saturday": {
+    "source": "on the third Saturday",
+    "status": "machine",
+    "text": "el tercer dissabte"
+  },
+  "on the third Sunday": {
+    "source": "on the third Sunday",
+    "status": "machine",
+    "text": "el tercer diumenge"
+  },
+  "on the third Thursday": {
+    "source": "on the third Thursday",
+    "status": "machine",
+    "text": "el tercer dijous"
+  },
+  "on the third Tuesday": {
+    "source": "on the third Tuesday",
+    "status": "machine",
+    "text": "el tercer dimarts"
+  },
+  "on the third Wednesday": {
+    "source": "on the third Wednesday",
+    "status": "machine",
+    "text": "el tercer dimecres"
+  },
+  "on the third day": {
+    "source": "on the third day",
+    "status": "machine",
+    "text": "el tercer dia"
+  },
+  "on the third weekday": {
+    "source": "on the third weekday",
+    "status": "machine",
+    "text": "el tercer dia feiner"
+  },
+  "on the third weekend day": {
+    "source": "on the third weekend day",
+    "status": "machine",
+    "text": "el tercer dia del cap de setmana"
+  },
+  "recurrence.monthlyOnDay": {
+    "source": "%1$@ %2$@",
+    "status": "machine",
+    "text": "%1$@ %2$@"
+  },
+  "second": {
+    "source": "second",
+    "status": "machine",
+    "text": "segon"
+  },
+  "third": {
+    "source": "third",
+    "status": "machine",
+    "text": "tercer"
+  },
+  "unknown date": {
+    "source": "unknown date",
+    "status": "machine",
+    "text": "data desconeguda"
+  },
+  "via %@": {
+    "source": "via %@",
+    "status": "machine",
+    "text": "a través de %@"
+  },
+  "weekday": {
+    "source": "weekday",
+    "status": "machine",
+    "text": "dia feiner"
+  },
+  "weekend day": {
+    "source": "weekend day",
+    "status": "machine",
+    "text": "dia del cap de setmana"
+  }
+}

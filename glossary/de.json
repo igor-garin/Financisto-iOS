@@ -1,0 +1,150 @@
+{
+  "style": "Informal du, as in Apple's German. Buttons use the infinitive (Sichern). Write compounds as one word or with a hyphen, as German usage expects, and prefer the shorter word where a label has little room.",
+  "terms": {
+    "account": {
+      "note": "A place money is kept: bank account, card, cash, and so on",
+      "translation": "Konto"
+    },
+    "assets": {
+      "translation": "Vermögenswerte"
+    },
+    "attribute": {
+      "note": "A custom field the user adds to a category",
+      "translation": "Attribut"
+    },
+    "backup": {
+      "note": "Noun: a saved copy of the user's data",
+      "translation": "Backup"
+    },
+    "balance": {
+      "note": "The amount in an account",
+      "translation": "Kontostand"
+    },
+    "budget": {
+      "note": "A spending limit for a period",
+      "translation": "Budget"
+    },
+    "card issuer": {
+      "note": "The card's brand, such as Visa or Mastercard",
+      "translation": "Kartenaussteller"
+    },
+    "cash": {
+      "translation": "Bargeld"
+    },
+    "category": {
+      "note": "Spending or income group, may be nested",
+      "translation": "Kategorie"
+    },
+    "cleared": {
+      "note": "Transaction status: the bank has processed it",
+      "translation": "verbucht"
+    },
+    "credit card": {
+      "translation": "Kreditkarte"
+    },
+    "credit limit": {
+      "translation": "Kreditlimit"
+    },
+    "currency": {
+      "translation": "Währung"
+    },
+    "debit card": {
+      "translation": "Debitkarte"
+    },
+    "exchange rate": {
+      "translation": "Wechselkurs"
+    },
+    "expense": {
+      "translation": "Ausgabe"
+    },
+    "filter": {
+      "translation": "Filter"
+    },
+    "income": {
+      "translation": "Einnahme"
+    },
+    "liabilities": {
+      "translation": "Verbindlichkeiten"
+    },
+    "location": {
+      "note": "Where a transaction happened",
+      "translation": "Ort"
+    },
+    "net worth": {
+      "note": "Assets minus liabilities",
+      "translation": "Nettovermögen"
+    },
+    "opening balance": {
+      "note": "The amount an account starts with",
+      "translation": "Anfangssaldo"
+    },
+    "payee": {
+      "note": "Who was paid, or who paid the user",
+      "translation": "Zahlungspartner"
+    },
+    "pending": {
+      "note": "Transaction status: not yet processed",
+      "translation": "ausstehend"
+    },
+    "project": {
+      "note": "A user-defined tag that groups transactions across categories",
+      "translation": "Projekt"
+    },
+    "receipt": {
+      "note": "Proof of a purchase, from a shop",
+      "translation": "Beleg"
+    },
+    "reconcile": {
+      "note": "Verb: confirm a transaction against the bank's statement",
+      "translation": "abstimmen"
+    },
+    "reconciled": {
+      "note": "Transaction status: confirmed against a statement",
+      "translation": "abgestimmt"
+    },
+    "recurring": {
+      "note": "Adjective: repeating on a schedule",
+      "translation": "wiederkehrend"
+    },
+    "report": {
+      "note": "A chart or summary of spending",
+      "translation": "Bericht"
+    },
+    "restore": {
+      "note": "Verb: bring data back from a backup",
+      "translation": "wiederherstellen"
+    },
+    "scheduled": {
+      "note": "Adjective: a transaction set to happen at a future date",
+      "translation": "geplant"
+    },
+    "split": {
+      "note": "Noun: one transaction divided across several categories",
+      "translation": "Aufteilung"
+    },
+    "statement": {
+      "note": "A document from the bank listing transactions",
+      "translation": "Kontoauszug"
+    },
+    "sync": {
+      "note": "Keeping data the same across the user's devices",
+      "translation": "Synchronisierung"
+    },
+    "template": {
+      "note": "A saved transaction to reuse",
+      "translation": "Vorlage"
+    },
+    "transaction": {
+      "note": "One recorded money movement",
+      "translation": "Buchung"
+    },
+    "transfer": {
+      "note": "Noun: money moved between two of the user's own accounts",
+      "translation": "Umbuchung"
+    },
+    "unreconciled": {
+      "note": "Transaction status: not yet confirmed",
+      "translation": "nicht abgestimmt"
+    }
+  }
+}

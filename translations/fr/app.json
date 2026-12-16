@@ -1,0 +1,4191 @@
+{
+  "%@ (Active)": {
+    "source": "%@ (Active)",
+    "status": "machine",
+    "text": "%@ (actif)"
+  },
+  "%@ and %lld more": {
+    "source": {
+      "one": "%1$@ and %2$lld more",
+      "other": "%1$@ and %2$lld more"
+    },
+    "status": "machine",
+    "text": {
+      "many": "%1$@ et %2$lld autres",
+      "one": "%1$@ et %2$lld autre",
+      "other": "%1$@ et %2$lld autres"
+    }
+  },
+  "%@ for %lld times": {
+    "source": {
+      "one": "%1$@ for %2$lld time",
+      "other": "%1$@ for %2$lld times"
+    },
+    "status": "machine",
+    "text": {
+      "many": "%1$@, %2$lld occurrences au total",
+      "one": "%1$@, %2$lld occurrence au total",
+      "other": "%1$@, %2$lld occurrences au total"
+    }
+  },
+  "%@ is in another currency.": {
+    "source": "%@ is in another currency.",
+    "status": "machine",
+    "text": "%@ est dans une autre devise."
+  },
+  "%@ is not one of your accounts.": {
+    "source": "%@ is not one of your accounts.",
+    "status": "machine",
+    "text": "%@ ne fait pas partie de vos comptes."
+  },
+  "%@ on %@": {
+    "source": "%1$@ on %2$@",
+    "status": "machine",
+    "text": "%1$@ : %2$@"
+  },
+  "%@ on day %lld": {
+    "source": "%1$@ on day %2$lld",
+    "status": "machine",
+    "text": "%1$@, le %2$lld"
+  },
+  "%@ until %@": {
+    "source": "%1$@ until %2$@",
+    "status": "machine",
+    "text": "%1$@ jusqu’au %2$@"
+  },
+  "%@. The backup file may be corrupted or from an incompatible version.": {
+    "source": "%@. The backup file may be corrupted or from an incompatible version.",
+    "status": "machine",
+    "text": "%@. Le fichier de sauvegarde est peut-être endommagé ou provient d’une version incompatible."
+  },
+  "%lld items": {
+    "source": {
+      "one": "%lld item",
+      "other": "%lld items"
+    },
+    "status": "machine",
+    "text": {
+      "many": "%lld éléments",
+      "one": "%lld élément",
+      "other": "%lld éléments"
+    }
+  },
+  "%lld of %lld Selected": {
+    "source": "%1$lld of %2$lld Selected",
+    "status": "machine",
+    "text": "%1$lld sur %2$lld sélectionnées"
+  },
+  "%lld of %lld entities": {
+    "source": "%1$lld of %2$lld entities",
+    "status": "machine",
+    "text": "%1$lld éléments sur %2$lld"
+  },
+  "%lld selected": {
+    "source": {
+      "one": "%lld selected",
+      "other": "%lld selected"
+    },
+    "status": "machine",
+    "text": {
+      "many": "%lld sélectionnées",
+      "one": "%lld sélectionnée",
+      "other": "%lld sélectionnées"
+    }
+  },
+  "A photo could not be read.": {
+    "source": "A photo could not be read.",
+    "status": "machine",
+    "text": "Une photo n’a pas pu être lue."
+  },
+  "A queued change names a table that does not sync: %@.": {
+    "source": "A queued change names a table that does not sync: %@.",
+    "status": "machine",
+    "text": "Une modification en attente concerne une table non synchronisée : %@."
+  },
+  "A receipt or a statement from Files: PDF, CSV, QIF, JPEG, PNG or HEIC.": {
+    "source": "A receipt or a statement from Files: PDF, CSV, QIF, JPEG, PNG or HEIC.",
+    "status": "machine",
+    "text": "Un reçu ou un relevé depuis Fichiers : PDF, CSV, QIF, JPEG, PNG ou HEIC."
+  },
+  "A statement can't be imported from several photos. Import it as one PDF or one screenshot.": {
+    "source": "A statement can't be imported from several photos. Import it as one PDF or one screenshot.",
+    "status": "machine",
+    "text": "Un relevé ne peut pas être importé à partir de plusieurs photos. Importez-le en un seul PDF ou une seule capture d’écran."
+  },
+  "A subcategory has its parent's type.": {
+    "source": "A subcategory has its parent's type.",
+    "status": "machine",
+    "text": "Une sous-catégorie a le type de sa catégorie parente."
+  },
+  "A transaction with the same amount is already entered. Updating it gives it this receipt's account, payee, date and categories; its amount stays.": {
+    "source": "A transaction with the same amount is already entered. Updating it gives it this receipt's account, payee, date and categories; its amount stays.",
+    "status": "machine",
+    "text": "Une transaction du même montant est déjà saisie. La mettre à jour lui donne le compte, le tiers, la date et les catégories de ce reçu ; son montant ne change pas."
+  },
+  "A transfer needs another account.": {
+    "source": "A transfer needs another account.",
+    "status": "machine",
+    "text": "Un virement nécessite un autre compte."
+  },
+  "ALL %@ ACCOUNTS": {
+    "source": "ALL %@ ACCOUNTS",
+    "status": "machine",
+    "text": "TOUS LES COMPTES EN %@"
+  },
+  "ALL %@ TRANSACTIONS": {
+    "source": "ALL %@ TRANSACTIONS",
+    "status": "machine",
+    "text": "TOUTES LES TRANSACTIONS EN %@"
+  },
+  "Account": {
+    "source": "Account",
+    "status": "machine",
+    "text": "Compte"
+  },
+  "Account Currency": {
+    "source": "Account Currency",
+    "status": "machine",
+    "text": "Devise du compte"
+  },
+  "Account Name": {
+    "source": "Account Name",
+    "status": "machine",
+    "text": "Nom du compte"
+  },
+  "Account Type": {
+    "source": "Account Type",
+    "status": "machine",
+    "text": "Type de compte"
+  },
+  "Account name is required": {
+    "source": "Account name is required",
+    "status": "machine",
+    "text": "Le nom du compte est obligatoire"
+  },
+  "Account type: %@": {
+    "source": "Account type: %@",
+    "status": "machine",
+    "text": "Type de compte : %@"
+  },
+  "Accounts": {
+    "source": "Accounts",
+    "status": "machine",
+    "text": "Comptes"
+  },
+  "Activate": {
+    "source": "Activate",
+    "status": "machine",
+    "text": "Activer"
+  },
+  "Active": {
+    "source": "Active",
+    "status": "machine",
+    "text": "Active"
+  },
+  "Add Account": {
+    "source": "Add Account",
+    "status": "machine",
+    "text": "Ajouter un compte"
+  },
+  "Add Attribute": {
+    "source": "Add Attribute",
+    "status": "machine",
+    "text": "Ajouter un attribut"
+  },
+  "Add Budget": {
+    "source": "Add Budget",
+    "status": "machine",
+    "text": "Ajouter un budget"
+  },
+  "Add Category": {
+    "source": "Add Category",
+    "status": "machine",
+    "text": "Ajouter une catégorie"
+  },
+  "Add Currency": {
+    "source": "Add Currency",
+    "status": "machine",
+    "text": "Ajouter une devise"
+  },
+  "Add Exchange Rate": {
+    "source": "Add Exchange Rate",
+    "status": "machine",
+    "text": "Ajouter un taux de change"
+  },
+  "Add Location": {
+    "source": "Add Location",
+    "status": "machine",
+    "text": "Ajouter un lieu"
+  },
+  "Add Payee": {
+    "source": "Add Payee",
+    "status": "machine",
+    "text": "Ajouter un tiers"
+  },
+  "Add Project": {
+    "source": "Add Project",
+    "status": "machine",
+    "text": "Ajouter un projet"
+  },
+  "Add Split": {
+    "source": "Add Split",
+    "status": "machine",
+    "text": "Ajouter une ventilation"
+  },
+  "Add Subcategory": {
+    "source": "Add Subcategory",
+    "status": "machine",
+    "text": "Ajouter une sous-catégorie"
+  },
+  "Add Template": {
+    "source": "Add Template",
+    "status": "machine",
+    "text": "Ajouter un modèle"
+  },
+  "Add Transaction": {
+    "source": "Add Transaction",
+    "status": "machine",
+    "text": "Ajouter une transaction"
+  },
+  "Add as New": {
+    "source": "Add as New",
+    "status": "machine",
+    "text": "Ajouter comme nouvelle"
+  },
+  "Add value": {
+    "source": "Add value",
+    "status": "machine",
+    "text": "Ajouter une valeur"
+  },
+  "Add…": {
+    "source": "Add…",
+    "status": "machine",
+    "text": "Ajouter…"
+  },
+  "Adjust": {
+    "source": "Adjust",
+    "status": "machine",
+    "text": "Ajuster"
+  },
+  "Adjust Amount": {
+    "source": "Adjust Amount",
+    "status": "machine",
+    "text": "Ajuster le montant"
+  },
+  "Adjust Evenly": {
+    "source": "Adjust Evenly",
+    "status": "machine",
+    "text": "Ajuster uniformément"
+  },
+  "Adjust Last": {
+    "source": "Adjust Last",
+    "status": "machine",
+    "text": "Ajuster la dernière"
+  },
+  "After %lld times": {
+    "source": {
+      "one": "After %lld time",
+      "other": "After %lld times"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Après %lld occurrences",
+      "one": "Après %lld occurrence",
+      "other": "Après %lld occurrences"
+    }
+  },
+  "After N Times": {
+    "source": "After N Times",
+    "status": "machine",
+    "text": "Après N occurrences"
+  },
+  "After N times": {
+    "source": "After N times",
+    "status": "machine",
+    "text": "Après N occurrences"
+  },
+  "All Categories": {
+    "source": "All Categories",
+    "status": "machine",
+    "text": "Toutes les catégories"
+  },
+  "All Entries": {
+    "source": "All Entries",
+    "status": "machine",
+    "text": "Toutes les périodes"
+  },
+  "All Projects": {
+    "source": "All Projects",
+    "status": "machine",
+    "text": "Tous les projets"
+  },
+  "Allow": {
+    "source": "Allow",
+    "status": "machine",
+    "text": "Autoriser"
+  },
+  "Already Entered?": {
+    "source": "Already Entered?",
+    "status": "machine",
+    "text": "Déjà saisie ?"
+  },
+  "Already entered: %@": {
+    "source": "Already entered: %@",
+    "status": "machine",
+    "text": "Déjà saisie : %@"
+  },
+  "Amount": {
+    "source": "Amount",
+    "status": "machine",
+    "text": "Montant"
+  },
+  "An account needs a currency. Add one first.": {
+    "source": "An account needs a currency. Add one first.",
+    "status": "machine",
+    "text": "Un compte a besoin d’une devise. Ajoutez-en une d’abord."
+  },
+  "Apply": {
+    "source": "Apply",
+    "status": "machine",
+    "text": "Appliquer"
+  },
+  "Archive": {
+    "source": "Archive",
+    "status": "machine",
+    "text": "Archiver"
+  },
+  "Asset": {
+    "source": "Asset",
+    "status": "machine",
+    "text": "Actif"
+  },
+  "Assets": {
+    "source": "Assets",
+    "status": "machine",
+    "text": "Actifs"
+  },
+  "Attribute Name": {
+    "source": "Attribute Name",
+    "status": "machine",
+    "text": "Nom de l’attribut"
+  },
+  "Attribute name is required": {
+    "source": "Attribute name is required",
+    "status": "machine",
+    "text": "Le nom de l’attribut est obligatoire"
+  },
+  "Attributes": {
+    "source": "Attributes",
+    "status": "machine",
+    "text": "Attributs"
+  },
+  "Available credit: %lld%%": {
+    "source": "Available credit: %lld%%",
+    "status": "machine",
+    "text": "Crédit disponible : %lld %%"
+  },
+  "Backup": {
+    "source": "Backup",
+    "status": "machine",
+    "text": "Sauvegarde"
+  },
+  "Bank": {
+    "source": "Bank",
+    "status": "machine",
+    "text": "Banque"
+  },
+  "Both": {
+    "source": "Both",
+    "status": "machine",
+    "text": "Les deux"
+  },
+  "Both accounts are required": {
+    "source": "Both accounts are required",
+    "status": "machine",
+    "text": "Les deux comptes sont obligatoires"
+  },
+  "Breakdown": {
+    "source": "Breakdown",
+    "status": "machine",
+    "text": "Détail par devise"
+  },
+  "Budget By": {
+    "source": "Budget By",
+    "status": "machine",
+    "text": "Budget par"
+  },
+  "Budget Title": {
+    "source": "Budget Title",
+    "status": "machine",
+    "text": "Titre du budget"
+  },
+  "Budget not found": {
+    "source": "Budget not found",
+    "status": "machine",
+    "text": "Budget introuvable"
+  },
+  "Budget progress: %lld%%": {
+    "source": "Budget progress: %lld%%",
+    "status": "machine",
+    "text": "Progression du budget : %lld %%"
+  },
+  "BudgetFilter.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "Tous"
+  },
+  "Budgets": {
+    "source": "Budgets",
+    "status": "machine",
+    "text": "Budgets"
+  },
+  "By Category": {
+    "source": "By Category",
+    "status": "machine",
+    "text": "Par catégorie"
+  },
+  "By Location": {
+    "source": "By Location",
+    "status": "machine",
+    "text": "Par lieu"
+  },
+  "By Payee": {
+    "source": "By Payee",
+    "status": "machine",
+    "text": "Par tiers"
+  },
+  "By Period": {
+    "source": "By Period",
+    "status": "machine",
+    "text": "Par période"
+  },
+  "By Project": {
+    "source": "By Project",
+    "status": "machine",
+    "text": "Par projet"
+  },
+  "CSV Export": {
+    "source": "CSV Export",
+    "status": "machine",
+    "text": "Exportation CSV"
+  },
+  "CSV file": {
+    "source": "CSV file",
+    "status": "machine",
+    "text": "Fichier CSV"
+  },
+  "Camera": {
+    "source": "Camera",
+    "status": "machine",
+    "text": "Appareil photo"
+  },
+  "Cancel": {
+    "source": "Cancel",
+    "status": "machine",
+    "text": "Annuler"
+  },
+  "Cannot Delete": {
+    "source": "Cannot Delete",
+    "status": "machine",
+    "text": "Suppression impossible"
+  },
+  "Cannot Use This File": {
+    "source": "Cannot Use This File",
+    "status": "machine",
+    "text": "Impossible d’utiliser ce fichier"
+  },
+  "Cannot be imported.": {
+    "source": "Cannot be imported.",
+    "status": "machine",
+    "text": "Importation impossible."
+  },
+  "Cannot transfer to the same account": {
+    "source": "Cannot transfer to the same account",
+    "status": "machine",
+    "text": "Impossible d’effectuer un virement vers le même compte"
+  },
+  "Card Network": {
+    "source": "Card Network",
+    "status": "machine",
+    "text": "Réseau de la carte"
+  },
+  "CardIssuer.default": {
+    "source": "None",
+    "status": "machine",
+    "text": "Aucun"
+  },
+  "Cash": {
+    "source": "Cash",
+    "status": "machine",
+    "text": "Espèces"
+  },
+  "Categories": {
+    "source": "Categories",
+    "status": "machine",
+    "text": "Catégories"
+  },
+  "Category": {
+    "source": "Category",
+    "status": "machine",
+    "text": "Catégorie"
+  },
+  "Category Name": {
+    "source": "Category Name",
+    "status": "machine",
+    "text": "Nom de la catégorie"
+  },
+  "Category name is required": {
+    "source": "Category name is required",
+    "status": "machine",
+    "text": "Le nom de la catégorie est obligatoire"
+  },
+  "Change Category of All %lld": {
+    "source": {
+      "one": "Change Category of All %lld",
+      "other": "Change Category of All %lld"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Changer la catégorie des %lld opérations",
+      "one": "Changer la catégorie de %lld opération",
+      "other": "Changer la catégorie des %lld opérations"
+    }
+  },
+  "Changes on this device have waited more than two weeks to sync. Last synced: %@.": {
+    "source": "Changes on this device have waited more than two weeks to sync. Last synced: %@.",
+    "status": "machine",
+    "text": "Les modifications de cet appareil attendent d’être synchronisées depuis plus de deux semaines. Dernière synchronisation : %@."
+  },
+  "Checkbox": {
+    "source": "Checkbox",
+    "status": "machine",
+    "text": "Case à cocher"
+  },
+  "Choose Document": {
+    "source": "Choose Document",
+    "status": "machine",
+    "text": "Choisir un document"
+  },
+  "Choose File": {
+    "source": "Choose File",
+    "status": "machine",
+    "text": "Choisir un fichier"
+  },
+  "Choose a Document": {
+    "source": "Choose a Document",
+    "status": "machine",
+    "text": "Choisir un document"
+  },
+  "Choose a File": {
+    "source": "Choose a File",
+    "status": "machine",
+    "text": "Choisir un fichier"
+  },
+  "Choose a document to import.": {
+    "source": "Choose a document to import.",
+    "status": "machine",
+    "text": "Choisissez un document à importer."
+  },
+  "Choose the account this statement belongs to.": {
+    "source": "Choose the account this statement belongs to.",
+    "status": "machine",
+    "text": "Choisissez le compte auquel appartient ce relevé."
+  },
+  "Choose…": {
+    "source": "Choose…",
+    "status": "machine",
+    "text": "Choisir…"
+  },
+  "Cleaning database...": {
+    "source": "Cleaning database...",
+    "status": "machine",
+    "text": "Nettoyage de la base de données..."
+  },
+  "Clear": {
+    "source": "Clear",
+    "status": "machine",
+    "text": "Marquer comme comptabilisé"
+  },
+  "Clear %lld transactions?": {
+    "source": {
+      "one": "Clear %lld transaction?",
+      "other": "Clear %lld transactions?"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Marquer %lld transactions comme comptabilisées ?",
+      "one": "Marquer %lld transaction comme comptabilisée ?",
+      "other": "Marquer %lld transactions comme comptabilisées ?"
+    }
+  },
+  "Clear failed: %@": {
+    "source": "Clear failed: %@",
+    "status": "machine",
+    "text": "Échec du marquage comme comptabilisé : %@"
+  },
+  "Cleared": {
+    "source": "Cleared",
+    "status": "machine",
+    "text": "Comptabilisé"
+  },
+  "Clearing %lld transactions…": {
+    "source": {
+      "one": "Clearing %lld transaction…",
+      "other": "Clearing %lld transactions…"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Marquage de %lld transactions comme comptabilisées…",
+      "one": "Marquage de %lld transaction comme comptabilisée…",
+      "other": "Marquage de %lld transactions comme comptabilisées…"
+    }
+  },
+  "Close": {
+    "source": "Close",
+    "status": "machine",
+    "text": "Fermer"
+  },
+  "Closing Day": {
+    "source": "Closing Day",
+    "status": "machine",
+    "text": "Jour d’arrêté"
+  },
+  "Closing day must be between 1 and 31": {
+    "source": "Closing day must be between 1 and 31",
+    "status": "machine",
+    "text": "Le jour d’arrêté doit être compris entre 1 et 31"
+  },
+  "Collapse": {
+    "source": "Collapse",
+    "status": "machine",
+    "text": "Replier"
+  },
+  "Collapse All": {
+    "source": "Collapse All",
+    "status": "machine",
+    "text": "Tout replier"
+  },
+  "Complete": {
+    "source": "Complete",
+    "status": "machine",
+    "text": "Terminé"
+  },
+  "Completed via %@.": {
+    "source": "Completed via %@.",
+    "status": "machine",
+    "text": "Terminé via %@."
+  },
+  "Continue with Google": {
+    "source": "Continue with Google",
+    "status": "machine",
+    "text": "Continuer avec Google"
+  },
+  "Could not save budget. Please try again.": {
+    "source": "Could not save budget. Please try again.",
+    "status": "machine",
+    "text": "Impossible d’enregistrer le budget. Veuillez réessayer."
+  },
+  "Couldn't reach the server for market rates. Check the connection and try again.": {
+    "source": "Couldn't reach the server for market rates. Check the connection and try again.",
+    "status": "machine",
+    "text": "Impossible de joindre le serveur des taux du marché. Vérifiez la connexion et réessayez."
+  },
+  "Create & Edit": {
+    "source": "Create & Edit",
+    "status": "machine",
+    "text": "Créer et modifier"
+  },
+  "Create templates from existing transactions using the Save as Template action.": {
+    "source": "Create templates from existing transactions using the Save as Template action.",
+    "status": "machine",
+    "text": "Créez des modèles à partir de transactions existantes avec l’action Enregistrer comme modèle."
+  },
+  "Credit Card": {
+    "source": "Credit Card",
+    "status": "machine",
+    "text": "Carte de crédit"
+  },
+  "Credit Limit": {
+    "source": "Credit Limit",
+    "status": "machine",
+    "text": "Plafond de crédit"
+  },
+  "Currencies": {
+    "source": "Currencies",
+    "status": "machine",
+    "text": "Devises"
+  },
+  "Currency": {
+    "source": "Currency",
+    "status": "machine",
+    "text": "Devise"
+  },
+  "Currency Name": {
+    "source": "Currency Name",
+    "status": "machine",
+    "text": "Nom de la devise"
+  },
+  "Currency name is required": {
+    "source": "Currency name is required",
+    "status": "machine",
+    "text": "Le nom de la devise est obligatoire"
+  },
+  "Current & Next Month": {
+    "source": "Current & Next Month",
+    "status": "machine",
+    "text": "Mois en cours et suivant"
+  },
+  "Current & Previous Month": {
+    "source": "Current & Previous Month",
+    "status": "machine",
+    "text": "Mois en cours et précédent"
+  },
+  "Current & Previous Week": {
+    "source": "Current & Previous Week",
+    "status": "machine",
+    "text": "Semaine en cours et précédente"
+  },
+  "Current Month": {
+    "source": "Current Month",
+    "status": "machine",
+    "text": "Mois en cours"
+  },
+  "Current Week": {
+    "source": "Current Week",
+    "status": "machine",
+    "text": "Semaine en cours"
+  },
+  "Current Year": {
+    "source": "Current Year",
+    "status": "machine",
+    "text": "Année en cours"
+  },
+  "Custom": {
+    "source": "Custom",
+    "status": "machine",
+    "text": "Personnalisée"
+  },
+  "Custom Currency…": {
+    "source": "Custom Currency…",
+    "status": "machine",
+    "text": "Devise personnalisée…"
+  },
+  "Daily": {
+    "source": "Daily",
+    "status": "machine",
+    "text": "Quotidien"
+  },
+  "Database repaired successfully.": {
+    "source": "Database repaired successfully.",
+    "status": "machine",
+    "text": "La base de données a été réparée."
+  },
+  "Date": {
+    "source": "Date",
+    "status": "machine",
+    "text": "Date"
+  },
+  "Date Range": {
+    "source": "Date Range",
+    "status": "machine",
+    "text": "Plage de dates"
+  },
+  "Day": {
+    "source": "Day",
+    "status": "machine",
+    "text": "Jour"
+  },
+  "Day of month": {
+    "source": "Day of month",
+    "status": "machine",
+    "text": "Jour du mois"
+  },
+  "Day of week": {
+    "source": "Day of week",
+    "status": "machine",
+    "text": "Jour de la semaine"
+  },
+  "Deactivate": {
+    "source": "Deactivate",
+    "status": "machine",
+    "text": "Désactiver"
+  },
+  "Debit Card": {
+    "source": "Debit Card",
+    "status": "machine",
+    "text": "Carte de débit"
+  },
+  "Decimal Places: %lld": {
+    "source": "Decimal Places: %lld",
+    "status": "machine",
+    "text": "Décimales : %lld"
+  },
+  "Default": {
+    "source": "Default",
+    "status": "machine",
+    "text": "Par défaut"
+  },
+  "Default (Home Currency)": {
+    "source": "Default (Home Currency)",
+    "status": "machine",
+    "text": "Par défaut (devise principale)"
+  },
+  "Default Currency": {
+    "source": "Default Currency",
+    "status": "machine",
+    "text": "Devise par défaut"
+  },
+  "Default Value": {
+    "source": "Default Value",
+    "status": "machine",
+    "text": "Valeur par défaut"
+  },
+  "Delete": {
+    "source": "Delete",
+    "status": "machine",
+    "text": "Supprimer"
+  },
+  "Delete \"%@\"?": {
+    "source": "Delete \"%@\"?",
+    "status": "machine",
+    "text": "Supprimer « %@ » ?"
+  },
+  "Delete %lld transactions?": {
+    "source": {
+      "one": "Delete %lld transaction?",
+      "other": "Delete %lld transactions?"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Supprimer %lld transactions ?",
+      "one": "Supprimer %lld transaction ?",
+      "other": "Supprimer %lld transactions ?"
+    }
+  },
+  "Delete Account": {
+    "source": "Delete Account",
+    "status": "machine",
+    "text": "Supprimer le compte"
+  },
+  "Delete Budget": {
+    "source": "Delete Budget",
+    "status": "machine",
+    "text": "Supprimer le budget"
+  },
+  "Delete Budget?": {
+    "source": "Delete Budget?",
+    "status": "machine",
+    "text": "Supprimer le budget ?"
+  },
+  "Delete Scheduled Transaction": {
+    "source": "Delete Scheduled Transaction",
+    "status": "machine",
+    "text": "Supprimer la transaction planifiée"
+  },
+  "Delete Template": {
+    "source": "Delete Template",
+    "status": "machine",
+    "text": "Supprimer le modèle"
+  },
+  "Delete Transaction": {
+    "source": "Delete Transaction",
+    "status": "machine",
+    "text": "Supprimer la transaction"
+  },
+  "Delete attribute?": {
+    "source": "Delete attribute?",
+    "status": "machine",
+    "text": "Supprimer l’attribut ?"
+  },
+  "Delete category?": {
+    "source": "Delete category?",
+    "status": "machine",
+    "text": "Supprimer la catégorie ?"
+  },
+  "Delete currency?": {
+    "source": "Delete currency?",
+    "status": "machine",
+    "text": "Supprimer la devise ?"
+  },
+  "Delete exchange rate?": {
+    "source": "Delete exchange rate?",
+    "status": "machine",
+    "text": "Supprimer le taux de change ?"
+  },
+  "Delete failed: %@": {
+    "source": "Delete failed: %@",
+    "status": "machine",
+    "text": "Échec de la suppression : %@"
+  },
+  "Delete location?": {
+    "source": "Delete location?",
+    "status": "machine",
+    "text": "Supprimer le lieu ?"
+  },
+  "Delete payee?": {
+    "source": "Delete payee?",
+    "status": "machine",
+    "text": "Supprimer le tiers ?"
+  },
+  "Delete project?": {
+    "source": "Delete project?",
+    "status": "machine",
+    "text": "Supprimer le projet ?"
+  },
+  "Delete scheduled transaction?": {
+    "source": "Delete scheduled transaction?",
+    "status": "machine",
+    "text": "Supprimer la transaction planifiée ?"
+  },
+  "Delete this transaction?": {
+    "source": "Delete this transaction?",
+    "status": "machine",
+    "text": "Supprimer cette transaction ?"
+  },
+  "Delete this transaction? This cannot be undone.": {
+    "source": "Delete this transaction? This cannot be undone.",
+    "status": "machine",
+    "text": "Supprimer cette transaction ? Cette action est irréversible."
+  },
+  "Delete your account?": {
+    "source": "Delete your account?",
+    "status": "machine",
+    "text": "Supprimer votre compte ?"
+  },
+  "Deleting %lld transactions…": {
+    "source": {
+      "one": "Deleting %lld transaction…",
+      "other": "Deleting %lld transactions…"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Suppression de %lld transactions…",
+      "one": "Suppression de %lld transaction…",
+      "other": "Suppression de %lld transactions…"
+    }
+  },
+  "Deleting account…": {
+    "source": "Deleting account…",
+    "status": "machine",
+    "text": "Suppression du compte…"
+  },
+  "Describe one transaction at a time.": {
+    "source": "Describe one transaction at a time.",
+    "status": "machine",
+    "text": "Décrivez une seule transaction à la fois."
+  },
+  "Deselect All": {
+    "source": "Deselect All",
+    "status": "machine",
+    "text": "Tout désélectionner"
+  },
+  "Discard": {
+    "source": "Discard",
+    "status": "machine",
+    "text": "Ignorer"
+  },
+  "Done": {
+    "source": "Done",
+    "status": "machine",
+    "text": "Terminé"
+  },
+  "Don’t Allow": {
+    "source": "Don’t Allow",
+    "status": "machine",
+    "text": "Ne pas autoriser"
+  },
+  "Downloading… %@ rows (%lld%%)": {
+    "source": "Downloading… %1$@ rows (%2$lld%%)",
+    "status": "machine",
+    "text": "Téléchargement… %1$@ lignes (%2$lld %%)"
+  },
+  "Duplicate": {
+    "source": "Duplicate",
+    "status": "machine",
+    "text": "Dupliquer"
+  },
+  "Edit": {
+    "source": "Edit",
+    "status": "machine",
+    "text": "Modifier"
+  },
+  "Edit Account": {
+    "source": "Edit Account",
+    "status": "machine",
+    "text": "Modifier le compte"
+  },
+  "Edit Attribute": {
+    "source": "Edit Attribute",
+    "status": "machine",
+    "text": "Modifier l’attribut"
+  },
+  "Edit Budget": {
+    "source": "Edit Budget",
+    "status": "machine",
+    "text": "Modifier le budget"
+  },
+  "Edit Category": {
+    "source": "Edit Category",
+    "status": "machine",
+    "text": "Modifier la catégorie"
+  },
+  "Edit Currency": {
+    "source": "Edit Currency",
+    "status": "machine",
+    "text": "Modifier la devise"
+  },
+  "Edit Exchange Rate": {
+    "source": "Edit Exchange Rate",
+    "status": "machine",
+    "text": "Modifier le taux de change"
+  },
+  "Edit Location": {
+    "source": "Edit Location",
+    "status": "machine",
+    "text": "Modifier le lieu"
+  },
+  "Edit Payee": {
+    "source": "Edit Payee",
+    "status": "machine",
+    "text": "Modifier le tiers"
+  },
+  "Edit Project": {
+    "source": "Edit Project",
+    "status": "machine",
+    "text": "Modifier le projet"
+  },
+  "Edit Scheduled": {
+    "source": "Edit Scheduled",
+    "status": "machine",
+    "text": "Modifier la transaction planifiée"
+  },
+  "Edit Template": {
+    "source": "Edit Template",
+    "status": "machine",
+    "text": "Modifier le modèle"
+  },
+  "Edit Templates": {
+    "source": "Edit Templates",
+    "status": "machine",
+    "text": "Modifier les modèles"
+  },
+  "Edit Transaction": {
+    "source": "Edit Transaction",
+    "status": "machine",
+    "text": "Modifier la transaction"
+  },
+  "Edit Transfer": {
+    "source": "Edit Transfer",
+    "status": "machine",
+    "text": "Modifier le virement"
+  },
+  "Electronic": {
+    "source": "Electronic",
+    "status": "machine",
+    "text": "Monnaie électronique"
+  },
+  "End Date": {
+    "source": "End Date",
+    "status": "machine",
+    "text": "Date de fin"
+  },
+  "Ends": {
+    "source": "Ends",
+    "status": "machine",
+    "text": "Fin"
+  },
+  "Ensure the receipt is fully visible, well-lit, and text is clear.": {
+    "source": "Ensure the receipt is fully visible, well-lit, and text is clear.",
+    "status": "machine",
+    "text": "Vérifiez que le reçu est entièrement visible, bien éclairé et que le texte est net."
+  },
+  "Enter a debt as a negative balance. When off, this account's transactions are left out of totals and reports.": {
+    "source": "Enter a debt as a negative balance. When off, this account's transactions are left out of totals and reports.",
+    "status": "machine",
+    "text": "Saisissez une dette comme un solde négatif. Désactivé, les opérations de ce compte ne comptent ni dans les totaux ni dans les rapports."
+  },
+  "Entities": {
+    "source": "Entities",
+    "status": "machine",
+    "text": "Données de base"
+  },
+  "Error": {
+    "source": "Error",
+    "status": "machine",
+    "text": "Erreur"
+  },
+  "Every %lld days": {
+    "source": {
+      "one": "Every %lld day",
+      "other": "Every %lld days"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Tous les %lld jours",
+      "one": "Tous les %lld jours",
+      "other": "Tous les %lld jours"
+    }
+  },
+  "Every %lld months": {
+    "source": {
+      "one": "Every %lld month",
+      "other": "Every %lld months"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Tous les %lld mois",
+      "one": "Tous les %lld mois",
+      "other": "Tous les %lld mois"
+    }
+  },
+  "Every %lld weeks": {
+    "source": {
+      "one": "Every %lld week",
+      "other": "Every %lld weeks"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Toutes les %lld semaines",
+      "one": "Toutes les %lld semaines",
+      "other": "Toutes les %lld semaines"
+    }
+  },
+  "Every day": {
+    "source": "Every day",
+    "status": "machine",
+    "text": "Tous les jours"
+  },
+  "Every month": {
+    "source": "Every month",
+    "status": "machine",
+    "text": "Tous les mois"
+  },
+  "Every week": {
+    "source": "Every week",
+    "status": "machine",
+    "text": "Toutes les semaines"
+  },
+  "Everything in this account is erased from the server and from this device: accounts, transactions, budgets and Smart Import history. Your other devices are signed out. This can't be undone.": {
+    "source": "Everything in this account is erased from the server and from this device: accounts, transactions, budgets and Smart Import history. Your other devices are signed out. This can't be undone.",
+    "status": "machine",
+    "text": "Tout le contenu de ce compte est effacé du serveur et de cet appareil : comptes, transactions, budgets et historique de Smart Import. Vos autres appareils sont déconnectés. Cette action est irréversible."
+  },
+  "Exchange Rate Unavailable": {
+    "source": "Exchange Rate Unavailable",
+    "status": "machine",
+    "text": "Taux de change indisponible"
+  },
+  "Exchange Rates": {
+    "source": "Exchange Rates",
+    "status": "machine",
+    "text": "Taux de change"
+  },
+  "Exchange rate unavailable": {
+    "source": "Exchange rate unavailable",
+    "status": "machine",
+    "text": "Taux de change indisponible"
+  },
+  "Exchange rate unavailable — tap for details": {
+    "source": "Exchange rate unavailable — tap for details",
+    "status": "machine",
+    "text": "Taux de change indisponible — touchez pour en savoir plus"
+  },
+  "Expand": {
+    "source": "Expand",
+    "status": "machine",
+    "text": "Déplier"
+  },
+  "Expand All": {
+    "source": "Expand All",
+    "status": "machine",
+    "text": "Tout déplier"
+  },
+  "Expense": {
+    "source": "Expense",
+    "status": "machine",
+    "text": "Dépense"
+  },
+  "Expenses": {
+    "source": "Expenses",
+    "status": "machine",
+    "text": "Dépenses"
+  },
+  "Export Backup": {
+    "source": "Export Backup",
+    "status": "machine",
+    "text": "Exporter une sauvegarde"
+  },
+  "Export CSV": {
+    "source": "Export CSV",
+    "status": "machine",
+    "text": "Exporter en CSV"
+  },
+  "Export Failed": {
+    "source": "Export Failed",
+    "status": "machine",
+    "text": "Échec de l’exportation"
+  },
+  "Export failed: %@": {
+    "source": "Export failed: %@",
+    "status": "machine",
+    "text": "Échec de l’exportation : %@"
+  },
+  "Exporting...": {
+    "source": "Exporting...",
+    "status": "machine",
+    "text": "Exportation..."
+  },
+  "Failed to archive: %@": {
+    "source": "Failed to archive: %@",
+    "status": "machine",
+    "text": "Échec de l’archivage : %@"
+  },
+  "Failed to create from template: %@": {
+    "source": "Failed to create from template: %@",
+    "status": "machine",
+    "text": "Échec de la création à partir du modèle : %@"
+  },
+  "Failed to delete currency: %@": {
+    "source": "Failed to delete currency: %@",
+    "status": "machine",
+    "text": "Échec de la suppression de la devise : %@"
+  },
+  "Failed to delete rate: %@": {
+    "source": "Failed to delete rate: %@",
+    "status": "machine",
+    "text": "Échec de la suppression du taux : %@"
+  },
+  "Failed to delete: %@": {
+    "source": "Failed to delete: %@",
+    "status": "machine",
+    "text": "Échec de la suppression : %@"
+  },
+  "Failed to duplicate: %@": {
+    "source": "Failed to duplicate: %@",
+    "status": "machine",
+    "text": "Échec de la duplication : %@"
+  },
+  "Failed to load accounts: %@": {
+    "source": "Failed to load accounts: %@",
+    "status": "machine",
+    "text": "Échec du chargement des comptes : %@"
+  },
+  "Failed to load attributes: %@": {
+    "source": "Failed to load attributes: %@",
+    "status": "machine",
+    "text": "Échec du chargement des attributs : %@"
+  },
+  "Failed to load budgets: %@": {
+    "source": "Failed to load budgets: %@",
+    "status": "machine",
+    "text": "Échec du chargement des budgets : %@"
+  },
+  "Failed to load categories: %@": {
+    "source": "Failed to load categories: %@",
+    "status": "machine",
+    "text": "Échec du chargement des catégories : %@"
+  },
+  "Failed to load currencies: %@": {
+    "source": "Failed to load currencies: %@",
+    "status": "machine",
+    "text": "Échec du chargement des devises : %@"
+  },
+  "Failed to load currency: %@": {
+    "source": "Failed to load currency: %@",
+    "status": "machine",
+    "text": "Échec du chargement de la devise : %@"
+  },
+  "Failed to load locations: %@": {
+    "source": "Failed to load locations: %@",
+    "status": "machine",
+    "text": "Échec du chargement des lieux : %@"
+  },
+  "Failed to load payees: %@": {
+    "source": "Failed to load payees: %@",
+    "status": "machine",
+    "text": "Échec du chargement des tiers : %@"
+  },
+  "Failed to load projects: %@": {
+    "source": "Failed to load projects: %@",
+    "status": "machine",
+    "text": "Échec du chargement des projets : %@"
+  },
+  "Failed to load rates: %@": {
+    "source": "Failed to load rates: %@",
+    "status": "machine",
+    "text": "Échec du chargement des taux : %@"
+  },
+  "Failed to load report.": {
+    "source": "Failed to load report.",
+    "status": "machine",
+    "text": "Échec du chargement du rapport."
+  },
+  "Failed to load templates: %@": {
+    "source": "Failed to load templates: %@",
+    "status": "machine",
+    "text": "Échec du chargement des modèles : %@"
+  },
+  "Failed to load transactions: %@": {
+    "source": "Failed to load transactions: %@",
+    "status": "machine",
+    "text": "Échec du chargement des transactions : %@"
+  },
+  "Failed to save as template: %@": {
+    "source": "Failed to save as template: %@",
+    "status": "machine",
+    "text": "Échec de l’enregistrement comme modèle : %@"
+  },
+  "Failed to save rate: %@": {
+    "source": "Failed to save rate: %@",
+    "status": "machine",
+    "text": "Échec de l’enregistrement du taux : %@"
+  },
+  "Failed to save transfer: %@": {
+    "source": "Failed to save transfer: %@",
+    "status": "machine",
+    "text": "Échec de l’enregistrement du virement : %@"
+  },
+  "Failed to save: %@": {
+    "source": "Failed to save: %@",
+    "status": "machine",
+    "text": "Échec de l’enregistrement : %@"
+  },
+  "Failed to set default: %@": {
+    "source": "Failed to set default: %@",
+    "status": "machine",
+    "text": "Impossible de définir par défaut : %@"
+  },
+  "Failed to write CSV file: %@": {
+    "source": "Failed to write CSV file: %@",
+    "status": "machine",
+    "text": "Échec de l’écriture du fichier CSV : %@"
+  },
+  "Failed to write export file: %@": {
+    "source": "Failed to write export file: %@",
+    "status": "machine",
+    "text": "Échec de l’écriture du fichier d’exportation : %@"
+  },
+  "Files": {
+    "source": "Files",
+    "status": "machine",
+    "text": "Fichiers"
+  },
+  "Filter Transactions": {
+    "source": "Filter Transactions",
+    "status": "machine",
+    "text": "Filtrer les transactions"
+  },
+  "Filter.account.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "Tous"
+  },
+  "Filter.category.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "Toutes"
+  },
+  "Filter.clearRow": {
+    "source": "Clear",
+    "status": "machine",
+    "text": "Effacer"
+  },
+  "Filter.currency.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "Toutes"
+  },
+  "Filter.location.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "Tous"
+  },
+  "Filter.payee.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "Tous"
+  },
+  "Filter.period.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "Toutes"
+  },
+  "Filter.project.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "Tous"
+  },
+  "Filter.status.all": {
+    "source": "All",
+    "status": "machine",
+    "text": "Tous"
+  },
+  "Financisto Can't Open": {
+    "source": "Financisto Can't Open",
+    "status": "machine",
+    "text": "Impossible d’ouvrir Financisto"
+  },
+  "Financisto can't open this file.": {
+    "source": "Financisto can't open this file.",
+    "status": "machine",
+    "text": "Financisto ne peut pas ouvrir ce fichier."
+  },
+  "Financisto has no access to the camera. Allow it in Settings, or choose a photo or a file instead.": {
+    "source": "Financisto has no access to the camera. Allow it in Settings, or choose a photo or a file instead.",
+    "status": "machine",
+    "text": "Financisto n’a pas accès à l’appareil photo. Autorisez-le dans Réglages, ou choisissez plutôt une photo ou un fichier."
+  },
+  "Finishing…": {
+    "source": "Finishing…",
+    "status": "machine",
+    "text": "Finalisation…"
+  },
+  "Flash Off": {
+    "source": "Flash Off",
+    "status": "machine",
+    "text": "Flash désactivé"
+  },
+  "Flash On": {
+    "source": "Flash On",
+    "status": "machine",
+    "text": "Flash activé"
+  },
+  "For example: “Milk, 8 pounds, from Revolut”, or “Lunch with Anna yesterday, 24.50 on my credit card, Mason's project”.": {
+    "source": "For example: “Milk, 8 pounds, from Revolut”, or “Lunch with Anna yesterday, 24.50 on my credit card, Mason's project”.",
+    "status": "machine",
+    "text": "Par exemple : « Lait, 8 euros, depuis Revolut » ou « Déjeuner avec Anna hier, 24,50 avec ma carte de crédit, projet Mason »."
+  },
+  "Frequency": {
+    "source": "Frequency",
+    "status": "machine",
+    "text": "Fréquence"
+  },
+  "From": {
+    "source": "From",
+    "status": "machine",
+    "text": "Du"
+  },
+  "From Account": {
+    "source": "From Account",
+    "status": "machine",
+    "text": "Compte source"
+  },
+  "From Currency": {
+    "source": "From Currency",
+    "status": "machine",
+    "text": "Devise source"
+  },
+  "From Document…": {
+    "source": "From Document…",
+    "status": "machine",
+    "text": "Depuis un document…"
+  },
+  "From and To currencies must be different.": {
+    "source": "From and To currencies must be different.",
+    "status": "machine",
+    "text": "Les devises source et cible doivent être différentes."
+  },
+  "Get Market Rate": {
+    "source": "Get Market Rate",
+    "status": "machine",
+    "text": "Obtenir le taux du marché"
+  },
+  "Getting speech recognition ready…": {
+    "source": "Getting speech recognition ready…",
+    "status": "machine",
+    "text": "Préparation de la reconnaissance vocale…"
+  },
+  "Got It": {
+    "source": "Got It",
+    "status": "machine",
+    "text": "J’ai compris"
+  },
+  "Help Improve Financisto": {
+    "source": "Help Improve Financisto",
+    "status": "machine",
+    "text": "Aidez à améliorer Financisto"
+  },
+  "Hide Tip": {
+    "source": "Hide Tip",
+    "status": "machine",
+    "text": "Masquer l’astuce"
+  },
+  "Import": {
+    "source": "Import",
+    "status": "machine",
+    "text": "Importer"
+  },
+  "Import %lld Photos": {
+    "source": {
+      "one": "Import Photo",
+      "other": "Import %lld Photos"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Importer %lld photos",
+      "one": "Importer %lld photo",
+      "other": "Importer %lld photos"
+    }
+  },
+  "Import Another Document": {
+    "source": "Import Another Document",
+    "status": "machine",
+    "text": "Importer un autre document"
+  },
+  "Import Backup": {
+    "source": "Import Backup",
+    "status": "machine",
+    "text": "Importer une sauvegarde"
+  },
+  "Import Complete": {
+    "source": "Import Complete",
+    "status": "machine",
+    "text": "Importation terminée"
+  },
+  "Import Failed": {
+    "source": "Import Failed",
+    "status": "machine",
+    "text": "Échec de l’importation"
+  },
+  "Import backup? It replaces the data on this device and on the server.": {
+    "source": "Import backup? It replaces the data on this device and on the server.",
+    "status": "machine",
+    "text": "Importer la sauvegarde ? Elle remplacera les données de cet appareil et du serveur."
+  },
+  "Imported.": {
+    "source": "Imported.",
+    "status": "machine",
+    "text": "Importé."
+  },
+  "Inactive.attribute": {
+    "source": "Inactive",
+    "status": "machine",
+    "text": "Inactif"
+  },
+  "Inactive.category": {
+    "source": "Inactive",
+    "status": "machine",
+    "text": "Inactive"
+  },
+  "Inactive.payee": {
+    "source": "Inactive",
+    "status": "machine",
+    "text": "Inactif"
+  },
+  "Inactive.project": {
+    "source": "Inactive",
+    "status": "machine",
+    "text": "Inactif"
+  },
+  "Include Income and Refunds": {
+    "source": "Include Income and Refunds",
+    "status": "machine",
+    "text": "Inclure revenus et remboursements"
+  },
+  "Include Subcategories": {
+    "source": "Include Subcategories",
+    "status": "machine",
+    "text": "Inclure les sous-catégories"
+  },
+  "Include in Totals": {
+    "source": "Include in Totals",
+    "status": "machine",
+    "text": "Inclure dans les totaux"
+  },
+  "Income": {
+    "source": "Income",
+    "status": "machine",
+    "text": "Revenu"
+  },
+  "Indefinitely": {
+    "source": "Indefinitely",
+    "status": "machine",
+    "text": "Indéfiniment"
+  },
+  "Integrity Fix": {
+    "source": "Integrity Fix",
+    "status": "machine",
+    "text": "Réparation des données"
+  },
+  "Integrity Fix Complete": {
+    "source": "Integrity Fix Complete",
+    "status": "machine",
+    "text": "Réparation des données terminée"
+  },
+  "Integrity Fix Failed": {
+    "source": "Integrity Fix Failed",
+    "status": "machine",
+    "text": "Échec de la réparation des données"
+  },
+  "Interval": {
+    "source": "Interval",
+    "status": "machine",
+    "text": "Intervalle"
+  },
+  "Invalid response": {
+    "source": "Invalid response",
+    "status": "machine",
+    "text": "Réponse non valide"
+  },
+  "Items by Category": {
+    "source": "Items by Category",
+    "status": "machine",
+    "text": "Éléments par catégorie"
+  },
+  "Last 4 Digits": {
+    "source": "Last 4 Digits",
+    "status": "machine",
+    "text": "4 derniers chiffres"
+  },
+  "Left": {
+    "source": "Left",
+    "status": "machine",
+    "text": "À gauche"
+  },
+  "Left with space": {
+    "source": "Left with space",
+    "status": "machine",
+    "text": "À gauche avec espace"
+  },
+  "Liabilities": {
+    "source": "Liabilities",
+    "status": "machine",
+    "text": "Passifs"
+  },
+  "Liability": {
+    "source": "Liability",
+    "status": "machine",
+    "text": "Passif"
+  },
+  "List": {
+    "source": "List",
+    "status": "machine",
+    "text": "Liste"
+  },
+  "Listening… Tap to stop.": {
+    "source": "Listening… Tap to stop.",
+    "status": "machine",
+    "text": "Écoute en cours… Touchez pour arrêter."
+  },
+  "Loading all selected transactions…": {
+    "source": "Loading all selected transactions…",
+    "status": "machine",
+    "text": "Chargement de toutes les transactions sélectionnées…"
+  },
+  "Location": {
+    "source": "Location",
+    "status": "machine",
+    "text": "Lieu"
+  },
+  "Location Name": {
+    "source": "Location Name",
+    "status": "machine",
+    "text": "Nom du lieu"
+  },
+  "Location name is required": {
+    "source": "Location name is required",
+    "status": "machine",
+    "text": "Le nom du lieu est obligatoire"
+  },
+  "Locations": {
+    "source": "Locations",
+    "status": "machine",
+    "text": "Lieux"
+  },
+  "Log Out": {
+    "source": "Log Out",
+    "status": "machine",
+    "text": "Se déconnecter"
+  },
+  "Log Out Anyway": {
+    "source": "Log Out Anyway",
+    "status": "machine",
+    "text": "Se déconnecter quand même"
+  },
+  "Log out? This erases the data on this device. Your data stays on the server.": {
+    "source": "Log out? This erases the data on this device. Your data stays on the server.",
+    "status": "machine",
+    "text": "Se déconnecter ? Les données de cet appareil seront effacées. Vos données restent sur le serveur."
+  },
+  "Logging in…": {
+    "source": "Logging in…",
+    "status": "machine",
+    "text": "Connexion…"
+  },
+  "Logging out…": {
+    "source": "Logging out…",
+    "status": "machine",
+    "text": "Déconnexion…"
+  },
+  "Market rates don't go back that far: add a rate in Settings → Exchange Rates.": {
+    "source": "Market rates don't go back that far: add a rate in Settings → Exchange Rates.",
+    "status": "machine",
+    "text": "Les taux du marché ne remontent pas aussi loin : ajoutez un taux dans Réglages → Taux de change."
+  },
+  "Market rates will arrive with the next connection to the server.": {
+    "source": "Market rates will arrive with the next connection to the server.",
+    "status": "machine",
+    "text": "Les taux du marché arriveront lors de la prochaine connexion au serveur."
+  },
+  "Matching with your transactions…": {
+    "source": "Matching with your transactions…",
+    "status": "machine",
+    "text": "Recherche des correspondances avec vos transactions…"
+  },
+  "Microphone access is off. Allow it in Settings, or type instead.": {
+    "source": "Microphone access is off. Allow it in Settings, or type instead.",
+    "status": "machine",
+    "text": "L’accès au micro est désactivé. Autorisez-le dans Réglages ou saisissez le texte."
+  },
+  "Mode": {
+    "source": "Mode",
+    "status": "machine",
+    "text": "Mode"
+  },
+  "Month": {
+    "source": "Month",
+    "status": "machine",
+    "text": "Mois"
+  },
+  "Monthly": {
+    "source": "Monthly",
+    "status": "machine",
+    "text": "Mensuel"
+  },
+  "Monthly Pattern": {
+    "source": "Monthly Pattern",
+    "status": "machine",
+    "text": "Récurrence mensuelle"
+  },
+  "Move To…": {
+    "source": "Move To…",
+    "status": "machine",
+    "text": "Déplacer vers…"
+  },
+  "Multiplier: %lld": {
+    "source": "Multiplier: %lld",
+    "status": "machine",
+    "text": "Multiplicateur : %lld"
+  },
+  "N/A": {
+    "source": "N/A",
+    "status": "machine",
+    "text": "N/D"
+  },
+  "Name": {
+    "source": "Name",
+    "status": "machine",
+    "text": "Nom"
+  },
+  "Net Worth": {
+    "source": "Net Worth",
+    "status": "machine",
+    "text": "Patrimoine net"
+  },
+  "Net Worth: %@, Assets: %@, Liabilities: %@": {
+    "source": "Net Worth: %1$@, Assets: %2$@, Liabilities: %3$@",
+    "status": "machine",
+    "text": "Patrimoine net : %1$@, actifs : %2$@, passifs : %3$@"
+  },
+  "New Account": {
+    "source": "New Account",
+    "status": "machine",
+    "text": "Nouveau compte"
+  },
+  "New Attribute": {
+    "source": "New Attribute",
+    "status": "machine",
+    "text": "Nouvel attribut"
+  },
+  "New Budget": {
+    "source": "New Budget",
+    "status": "machine",
+    "text": "Nouveau budget"
+  },
+  "New Category": {
+    "source": "New Category",
+    "status": "machine",
+    "text": "Nouvelle catégorie"
+  },
+  "New Currency": {
+    "source": "New Currency",
+    "status": "machine",
+    "text": "Nouvelle devise"
+  },
+  "New Exchange Rate": {
+    "source": "New Exchange Rate",
+    "status": "machine",
+    "text": "Nouveau taux de change"
+  },
+  "New Location": {
+    "source": "New Location",
+    "status": "machine",
+    "text": "Nouveau lieu"
+  },
+  "New Payee": {
+    "source": "New Payee",
+    "status": "machine",
+    "text": "Nouveau tiers"
+  },
+  "New Project": {
+    "source": "New Project",
+    "status": "machine",
+    "text": "Nouveau projet"
+  },
+  "New Scheduled": {
+    "source": "New Scheduled",
+    "status": "machine",
+    "text": "Nouvelle transaction planifiée"
+  },
+  "New Template": {
+    "source": "New Template",
+    "status": "machine",
+    "text": "Nouveau modèle"
+  },
+  "New Transaction": {
+    "source": "New Transaction",
+    "status": "machine",
+    "text": "Nouvelle transaction"
+  },
+  "New Transfer": {
+    "source": "New Transfer",
+    "status": "machine",
+    "text": "Nouveau virement"
+  },
+  "New payee": {
+    "source": "New payee",
+    "status": "machine",
+    "text": "Nouveau tiers"
+  },
+  "Newest First": {
+    "source": "Newest First",
+    "status": "machine",
+    "text": "Plus récentes d’abord"
+  },
+  "Next 3 Months": {
+    "source": "Next 3 Months",
+    "status": "machine",
+    "text": "3 prochains mois"
+  },
+  "Next Month": {
+    "source": "Next Month",
+    "status": "machine",
+    "text": "Mois prochain"
+  },
+  "Next Week": {
+    "source": "Next Week",
+    "status": "machine",
+    "text": "Semaine prochaine"
+  },
+  "No": {
+    "source": "No",
+    "status": "machine",
+    "text": "Non"
+  },
+  "No Accounts": {
+    "source": "No Accounts",
+    "status": "machine",
+    "text": "Aucun compte"
+  },
+  "No Attributes": {
+    "source": "No Attributes",
+    "status": "machine",
+    "text": "Aucun attribut"
+  },
+  "No Budgets": {
+    "source": "No Budgets",
+    "status": "machine",
+    "text": "Aucun budget"
+  },
+  "No Camera": {
+    "source": "No Camera",
+    "status": "machine",
+    "text": "Aucun appareil photo"
+  },
+  "No Camera Access": {
+    "source": "No Camera Access",
+    "status": "machine",
+    "text": "Pas d’accès à l’appareil photo"
+  },
+  "No Categories": {
+    "source": "No Categories",
+    "status": "machine",
+    "text": "Aucune catégorie"
+  },
+  "No Category": {
+    "source": "No Category",
+    "status": "machine",
+    "text": "Aucune catégorie"
+  },
+  "No Currencies": {
+    "source": "No Currencies",
+    "status": "machine",
+    "text": "Aucune devise"
+  },
+  "No Data": {
+    "source": "No Data",
+    "status": "machine",
+    "text": "Aucune donnée"
+  },
+  "No Exchange Rates": {
+    "source": "No Exchange Rates",
+    "status": "machine",
+    "text": "Aucun taux de change"
+  },
+  "No Location": {
+    "source": "No Location",
+    "status": "machine",
+    "text": "Aucun lieu"
+  },
+  "No Locations": {
+    "source": "No Locations",
+    "status": "machine",
+    "text": "Aucun lieu"
+  },
+  "No Matching Transactions": {
+    "source": "No Matching Transactions",
+    "status": "machine",
+    "text": "Aucune transaction correspondante"
+  },
+  "No Parent (root category)": {
+    "source": "No Parent (root category)",
+    "status": "machine",
+    "text": "Aucune catégorie parente (racine)"
+  },
+  "No Payee": {
+    "source": "No Payee",
+    "status": "machine",
+    "text": "Aucun tiers"
+  },
+  "No Payees": {
+    "source": "No Payees",
+    "status": "machine",
+    "text": "Aucun tiers"
+  },
+  "No Project": {
+    "source": "No Project",
+    "status": "machine",
+    "text": "Aucun projet"
+  },
+  "No Projects": {
+    "source": "No Projects",
+    "status": "machine",
+    "text": "Aucun projet"
+  },
+  "No Recurrence": {
+    "source": "No Recurrence",
+    "status": "machine",
+    "text": "Aucune récurrence"
+  },
+  "No Scheduled Transactions": {
+    "source": "No Scheduled Transactions",
+    "status": "machine",
+    "text": "Aucune transaction planifiée"
+  },
+  "No Templates": {
+    "source": "No Templates",
+    "status": "machine",
+    "text": "Aucun modèle"
+  },
+  "No Transactions": {
+    "source": "No Transactions",
+    "status": "machine",
+    "text": "Aucune transaction"
+  },
+  "No accounts to display.": {
+    "source": "No accounts to display.",
+    "status": "machine",
+    "text": "Aucun compte à afficher."
+  },
+  "No active payees found.": {
+    "source": "No active payees found.",
+    "status": "machine",
+    "text": "Aucun tiers actif trouvé."
+  },
+  "No active projects found.": {
+    "source": "No active projects found.",
+    "status": "machine",
+    "text": "Aucun projet actif trouvé."
+  },
+  "No amount was read.": {
+    "source": "No amount was read.",
+    "status": "machine",
+    "text": "Aucun montant n’a été lu."
+  },
+  "No attributes defined": {
+    "source": "No attributes defined",
+    "status": "machine",
+    "text": "Aucun attribut défini"
+  },
+  "No budgets for this period.": {
+    "source": "No budgets for this period.",
+    "status": "machine",
+    "text": "Aucun budget pour cette période."
+  },
+  "No camera is available. Choose a photo or a file instead.": {
+    "source": "No camera is available. Choose a photo or a file instead.",
+    "status": "machine",
+    "text": "Aucun appareil photo disponible. Choisissez plutôt une photo ou un fichier."
+  },
+  "No categories found.": {
+    "source": "No categories found.",
+    "status": "machine",
+    "text": "Aucune catégorie trouvée."
+  },
+  "No connection to the server.": {
+    "source": "No connection to the server.",
+    "status": "machine",
+    "text": "Pas de connexion au serveur."
+  },
+  "No date was read.": {
+    "source": "No date was read.",
+    "status": "machine",
+    "text": "Aucune date n’a été lue."
+  },
+  "No exchange rate on %@ to convert %@ to %@.": {
+    "source": "No exchange rate on %1$@ to convert %2$@ to %3$@.",
+    "status": "machine",
+    "text": "Aucun taux de change au %1$@ pour convertir %2$@ en %3$@."
+  },
+  "No locations found.": {
+    "source": "No locations found.",
+    "status": "machine",
+    "text": "Aucun lieu trouvé."
+  },
+  "No payee": {
+    "source": "No payee",
+    "status": "machine",
+    "text": "Aucun tiers"
+  },
+  "No payees found.": {
+    "source": "No payees found.",
+    "status": "machine",
+    "text": "Aucun tiers trouvé."
+  },
+  "No recurrence": {
+    "source": "No recurrence",
+    "status": "machine",
+    "text": "Aucune récurrence"
+  },
+  "No transactions for this period.": {
+    "source": "No transactions for this period.",
+    "status": "machine",
+    "text": "Aucune transaction pour cette période."
+  },
+  "No transactions found for the selected filters.": {
+    "source": "No transactions found for the selected filters.",
+    "status": "machine",
+    "text": "Aucune transaction trouvée pour les filtres sélectionnés."
+  },
+  "None": {
+    "source": "None",
+    "status": "machine",
+    "text": "Aucun"
+  },
+  "Not Synced": {
+    "source": "Not Synced",
+    "status": "machine",
+    "text": "Non synchronisé"
+  },
+  "Not a Transfer": {
+    "source": "Not a Transfer",
+    "status": "machine",
+    "text": "Pas un virement"
+  },
+  "Not selected": {
+    "source": "Not selected",
+    "status": "machine",
+    "text": "Non sélectionnée"
+  },
+  "Not synced yet": {
+    "source": "Not synced yet",
+    "status": "machine",
+    "text": "Pas encore synchronisé"
+  },
+  "Not synced: no connection": {
+    "source": "Not synced: no connection",
+    "status": "machine",
+    "text": "Non synchronisé : pas de connexion"
+  },
+  "Not synced: the server didn't accept a change": {
+    "source": "Not synced: the server didn't accept a change",
+    "status": "machine",
+    "text": "Non synchronisé : le serveur a refusé une modification"
+  },
+  "Not synced: will try again": {
+    "source": "Not synced: will try again",
+    "status": "machine",
+    "text": "Non synchronisé : nouvelle tentative à venir"
+  },
+  "Note": {
+    "source": "Note",
+    "status": "machine",
+    "text": "Note"
+  },
+  "Nothing was imported.": {
+    "source": "Nothing was imported.",
+    "status": "machine",
+    "text": "Rien n’a été importé."
+  },
+  "Number": {
+    "source": "Number",
+    "status": "machine",
+    "text": "Nombre"
+  },
+  "OK": {
+    "source": "OK",
+    "status": "machine",
+    "text": "OK"
+  },
+  "Oldest First": {
+    "source": "Oldest First",
+    "status": "machine",
+    "text": "Plus anciennes d’abord"
+  },
+  "On Date": {
+    "source": "On Date",
+    "status": "machine",
+    "text": "À une date"
+  },
+  "On day %lld": {
+    "source": "On day %lld",
+    "status": "machine",
+    "text": "Le %lld"
+  },
+  "On the statement": {
+    "source": "On the statement",
+    "status": "machine",
+    "text": "Sur le relevé"
+  },
+  "Open Settings": {
+    "source": "Open Settings",
+    "status": "machine",
+    "text": "Ouvrir Réglages"
+  },
+  "Opening Balance": {
+    "source": "Opening Balance",
+    "status": "machine",
+    "text": "Solde initial"
+  },
+  "Opening amount (%@)": {
+    "source": "Opening amount (%@)",
+    "status": "machine",
+    "text": "Montant initial (%@)"
+  },
+  "Operation": {
+    "source": "Operation",
+    "status": "machine",
+    "text": "Opération"
+  },
+  "Ordinal": {
+    "source": "Ordinal",
+    "status": "machine",
+    "text": "Rang"
+  },
+  "Other": {
+    "source": "Other",
+    "status": "machine",
+    "text": "Autre"
+  },
+  "PDF document": {
+    "source": "PDF document",
+    "status": "machine",
+    "text": "Document PDF"
+  },
+  "Paid with": {
+    "source": "Paid with",
+    "status": "machine",
+    "text": "Payé avec"
+  },
+  "Parent": {
+    "source": "Parent",
+    "status": "machine",
+    "text": "Catégorie parente"
+  },
+  "Parsing backup...": {
+    "source": "Parsing backup...",
+    "status": "machine",
+    "text": "Analyse de la sauvegarde..."
+  },
+  "Partly selected": {
+    "source": "Partly selected",
+    "status": "machine",
+    "text": "Partiellement sélectionnée"
+  },
+  "Payee": {
+    "source": "Payee",
+    "status": "machine",
+    "text": "Tiers"
+  },
+  "Payee Name": {
+    "source": "Payee Name",
+    "status": "machine",
+    "text": "Nom du tiers"
+  },
+  "Payee name is required": {
+    "source": "Payee name is required",
+    "status": "machine",
+    "text": "Le nom du tiers est obligatoire"
+  },
+  "Payees": {
+    "source": "Payees",
+    "status": "machine",
+    "text": "Tiers"
+  },
+  "Payment Day": {
+    "source": "Payment Day",
+    "status": "machine",
+    "text": "Jour de prélèvement"
+  },
+  "Payment Type": {
+    "source": "Payment Type",
+    "status": "machine",
+    "text": "Service de paiement"
+  },
+  "Payment day must be between 1 and 31": {
+    "source": "Payment day must be between 1 and 31",
+    "status": "machine",
+    "text": "Le jour de prélèvement doit être compris entre 1 et 31"
+  },
+  "Pending": {
+    "source": "Pending",
+    "status": "machine",
+    "text": "En attente"
+  },
+  "Pending changes": {
+    "source": "Pending changes",
+    "status": "machine",
+    "text": "Modifications en attente"
+  },
+  "Period": {
+    "source": "Period",
+    "status": "machine",
+    "text": "Période"
+  },
+  "Photo": {
+    "source": "Photo",
+    "status": "machine",
+    "text": "Photo"
+  },
+  "Photos": {
+    "source": "Photos",
+    "status": "machine",
+    "text": "Photos"
+  },
+  "Please select a currency.": {
+    "source": "Please select a currency.",
+    "status": "machine",
+    "text": "Veuillez sélectionner une devise."
+  },
+  "Previous Month": {
+    "source": "Previous Month",
+    "status": "machine",
+    "text": "Mois précédent"
+  },
+  "Previous Week": {
+    "source": "Previous Week",
+    "status": "machine",
+    "text": "Semaine précédente"
+  },
+  "Previous Year": {
+    "source": "Previous Year",
+    "status": "machine",
+    "text": "Année précédente"
+  },
+  "Privacy Policy": {
+    "source": "Privacy Policy",
+    "status": "machine",
+    "text": "Politique de confidentialité"
+  },
+  "Probably already entered": {
+    "source": "Probably already entered",
+    "status": "machine",
+    "text": "Probablement déjà saisie"
+  },
+  "Project": {
+    "source": "Project",
+    "status": "machine",
+    "text": "Projet"
+  },
+  "Project Name": {
+    "source": "Project Name",
+    "status": "machine",
+    "text": "Nom du projet"
+  },
+  "Project name is required": {
+    "source": "Project name is required",
+    "status": "machine",
+    "text": "Le nom du projet est obligatoire"
+  },
+  "Projects": {
+    "source": "Projects",
+    "status": "machine",
+    "text": "Projets"
+  },
+  "QIF file": {
+    "source": "QIF file",
+    "status": "machine",
+    "text": "Fichier QIF"
+  },
+  "Rate": {
+    "source": "Rate",
+    "status": "machine",
+    "text": "Taux"
+  },
+  "Rate must be a positive number.": {
+    "source": "Rate must be a positive number.",
+    "status": "machine",
+    "text": "Le taux doit être un nombre positif."
+  },
+  "Reading documents is unavailable right now. Try again in a few minutes.": {
+    "source": "Reading documents is unavailable right now. Try again in a few minutes.",
+    "status": "machine",
+    "text": "La lecture des documents est indisponible pour le moment. Réessayez dans quelques minutes."
+  },
+  "Reading the document…": {
+    "source": "Reading the document…",
+    "status": "machine",
+    "text": "Lecture du document…"
+  },
+  "Ready to review.": {
+    "source": "Ready to review.",
+    "status": "machine",
+    "text": "Prêt à vérifier."
+  },
+  "Rebuilding balances...": {
+    "source": "Rebuilding balances...",
+    "status": "machine",
+    "text": "Recalcul des soldes..."
+  },
+  "Receipt": {
+    "source": "Receipt",
+    "status": "machine",
+    "text": "Reçu"
+  },
+  "Receipt in %lld Photos": {
+    "source": {
+      "one": "Receipt in %lld Photo",
+      "other": "Receipt in %lld Photos"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Reçu en %lld photos",
+      "one": "Reçu en %lld photo",
+      "other": "Reçu en %lld photos"
+    }
+  },
+  "Reconcile": {
+    "source": "Reconcile",
+    "status": "machine",
+    "text": "Rapprocher"
+  },
+  "Reconcile %lld transactions?": {
+    "source": {
+      "one": "Reconcile %lld transaction?",
+      "other": "Reconcile %lld transactions?"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Rapprocher %lld transactions ?",
+      "one": "Rapprocher %lld transaction ?",
+      "other": "Rapprocher %lld transactions ?"
+    }
+  },
+  "Reconcile failed: %@": {
+    "source": "Reconcile failed: %@",
+    "status": "machine",
+    "text": "Échec du rapprochement : %@"
+  },
+  "Reconciled": {
+    "source": "Reconciled",
+    "status": "machine",
+    "text": "Rapproché"
+  },
+  "Reconciling %lld transactions…": {
+    "source": {
+      "one": "Reconciling %lld transaction…",
+      "other": "Reconciling %lld transactions…"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Rapprochement de %lld transactions…",
+      "one": "Rapprochement de %lld transaction…",
+      "other": "Rapprochement de %lld transactions…"
+    }
+  },
+  "Reconstructing categories...": {
+    "source": "Reconstructing categories...",
+    "status": "machine",
+    "text": "Reconstruction des catégories..."
+  },
+  "Recurrence": {
+    "source": "Recurrence",
+    "status": "machine",
+    "text": "Récurrence"
+  },
+  "Reference Currency": {
+    "source": "Reference Currency",
+    "status": "machine",
+    "text": "Devise de référence"
+  },
+  "Refreshing…": {
+    "source": "Refreshing…",
+    "status": "machine",
+    "text": "Actualisation…"
+  },
+  "Remember Last Account": {
+    "source": "Remember Last Account",
+    "status": "machine",
+    "text": "Mémoriser le dernier compte"
+  },
+  "Remove Photo %lld": {
+    "source": "Remove Photo %lld",
+    "status": "machine",
+    "text": "Retirer la photo %lld"
+  },
+  "Repeat %lld times": {
+    "source": {
+      "one": "Repeat %lld time",
+      "other": "Repeat %lld times"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Répéter %lld fois",
+      "one": "Répéter %lld fois",
+      "other": "Répéter %lld fois"
+    }
+  },
+  "Repeat On": {
+    "source": "Repeat On",
+    "status": "machine",
+    "text": "Répéter le"
+  },
+  "Report Filter": {
+    "source": "Report Filter",
+    "status": "machine",
+    "text": "Filtre du rapport"
+  },
+  "Report Preferences": {
+    "source": "Report Preferences",
+    "status": "machine",
+    "text": "Préférences des rapports"
+  },
+  "Reports": {
+    "source": "Reports",
+    "status": "machine",
+    "text": "Rapports"
+  },
+  "Reset": {
+    "source": "Reset",
+    "status": "machine",
+    "text": "Réinitialiser"
+  },
+  "Restore": {
+    "source": "Restore",
+    "status": "machine",
+    "text": "Restaurer"
+  },
+  "Restored": {
+    "source": "Restored",
+    "status": "machine",
+    "text": "Restauré"
+  },
+  "Restoring %@… %lld rows processed": {
+    "source": {
+      "one": "Restoring %1$@… %2$lld row processed",
+      "other": "Restoring %1$@… %2$lld rows processed"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Restauration de %1$@… %2$lld lignes traitées",
+      "one": "Restauration de %1$@… %2$lld ligne traitée",
+      "other": "Restauration de %1$@… %2$lld lignes traitées"
+    }
+  },
+  "Restoring system entities...": {
+    "source": "Restoring system entities...",
+    "status": "machine",
+    "text": "Restauration des données système..."
+  },
+  "Review and Save": {
+    "source": "Review and Save",
+    "status": "machine",
+    "text": "Vérifier et enregistrer"
+  },
+  "Right": {
+    "source": "Right",
+    "status": "machine",
+    "text": "À droite"
+  },
+  "Right with space": {
+    "source": "Right with space",
+    "status": "machine",
+    "text": "À droite avec espace"
+  },
+  "Run": {
+    "source": "Run",
+    "status": "machine",
+    "text": "Lancer"
+  },
+  "Run Integrity Fix?": {
+    "source": "Run Integrity Fix?",
+    "status": "machine",
+    "text": "Lancer la réparation des données ?"
+  },
+  "Running restore scripts...": {
+    "source": "Running restore scripts...",
+    "status": "machine",
+    "text": "Exécution des scripts de restauration..."
+  },
+  "Save": {
+    "source": "Save",
+    "status": "machine",
+    "text": "Enregistrer"
+  },
+  "Save %lld Transactions": {
+    "source": {
+      "one": "Save 1 Transaction",
+      "other": "Save %lld Transactions"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Enregistrer %lld transactions",
+      "one": "Enregistrer %lld transaction",
+      "other": "Enregistrer %lld transactions"
+    }
+  },
+  "Save & New": {
+    "source": "Save & New",
+    "status": "machine",
+    "text": "Enregistrer et nouveau"
+  },
+  "Save as Template": {
+    "source": "Save as Template",
+    "status": "machine",
+    "text": "Enregistrer comme modèle"
+  },
+  "Saved.": {
+    "source": "Saved.",
+    "status": "machine",
+    "text": "Enregistré."
+  },
+  "Saving Mode": {
+    "source": "Saving Mode",
+    "status": "machine",
+    "text": "Objectif d’épargne"
+  },
+  "Saving to device… %@ of %@ rows": {
+    "source": "Saving to device… %1$@ of %2$@ rows",
+    "status": "machine",
+    "text": "Enregistrement sur l’appareil… %1$@ lignes sur %2$@"
+  },
+  "Say It": {
+    "source": "Say It",
+    "status": "machine",
+    "text": "Dites-le"
+  },
+  "Say It…": {
+    "source": "Say It…",
+    "status": "machine",
+    "text": "Dites-le…"
+  },
+  "Scheduled Transactions": {
+    "source": "Scheduled Transactions",
+    "status": "machine",
+    "text": "Transactions planifiées"
+  },
+  "Search Categories": {
+    "source": "Search Categories",
+    "status": "machine",
+    "text": "Rechercher des catégories"
+  },
+  "Search notes": {
+    "source": "Search notes",
+    "status": "machine",
+    "text": "Rechercher dans les notes"
+  },
+  "Search payees": {
+    "source": "Search payees",
+    "status": "machine",
+    "text": "Rechercher des tiers"
+  },
+  "Search templates": {
+    "source": "Search templates",
+    "status": "machine",
+    "text": "Rechercher des modèles"
+  },
+  "Select Account": {
+    "source": "Select Account",
+    "status": "machine",
+    "text": "Choisir un compte"
+  },
+  "Select All": {
+    "source": "Select All",
+    "status": "machine",
+    "text": "Tout sélectionner"
+  },
+  "Select Categories": {
+    "source": "Select Categories",
+    "status": "machine",
+    "text": "Choisir des catégories"
+  },
+  "Select Category": {
+    "source": "Select Category",
+    "status": "machine",
+    "text": "Choisir une catégorie"
+  },
+  "Select Currency": {
+    "source": "Select Currency",
+    "status": "machine",
+    "text": "Choisir une devise"
+  },
+  "Select Locations": {
+    "source": "Select Locations",
+    "status": "machine",
+    "text": "Choisir des lieux"
+  },
+  "Select Parent": {
+    "source": "Select Parent",
+    "status": "machine",
+    "text": "Choisir la catégorie parente"
+  },
+  "Select Payee": {
+    "source": "Select Payee",
+    "status": "machine",
+    "text": "Choisir un tiers"
+  },
+  "Select Payees": {
+    "source": "Select Payees",
+    "status": "machine",
+    "text": "Choisir des tiers"
+  },
+  "Select Projects": {
+    "source": "Select Projects",
+    "status": "machine",
+    "text": "Choisir des projets"
+  },
+  "Select Template": {
+    "source": "Select Template",
+    "status": "machine",
+    "text": "Choisir un modèle"
+  },
+  "Select Transactions": {
+    "source": "Select Transactions",
+    "status": "machine",
+    "text": "Sélectionner des transactions"
+  },
+  "Selected": {
+    "source": "Selected",
+    "status": "machine",
+    "text": "Sélectionnée"
+  },
+  "Selected account has no currency.": {
+    "source": "Selected account has no currency.",
+    "status": "machine",
+    "text": "Le compte sélectionné n’a pas de devise."
+  },
+  "Server retrying %@… %lld rows processed": {
+    "source": {
+      "one": "Server retrying %1$@… %2$lld row processed",
+      "other": "Server retrying %1$@… %2$lld rows processed"
+    },
+    "status": "machine",
+    "text": {
+      "many": "Le serveur réessaie %1$@… %2$lld lignes traitées",
+      "one": "Le serveur réessaie %1$@… %2$lld ligne traitée",
+      "other": "Le serveur réessaie %1$@… %2$lld lignes traitées"
+    }
+  },
+  "Server retrying restore…": {
+    "source": "Server retrying restore…",
+    "status": "machine",
+    "text": "Le serveur réessaie la restauration…"
+  },
+  "Set Recurrence": {
+    "source": "Set Recurrence",
+    "status": "machine",
+    "text": "Définir la récurrence"
+  },
+  "Set as Default": {
+    "source": "Set as Default",
+    "status": "machine",
+    "text": "Définir par défaut"
+  },
+  "Set home currency": {
+    "source": "Set home currency",
+    "status": "machine",
+    "text": "Définir la devise principale"
+  },
+  "Setting up…": {
+    "source": "Setting up…",
+    "status": "machine",
+    "text": "Configuration…"
+  },
+  "Settings": {
+    "source": "Settings",
+    "status": "machine",
+    "text": "Réglages"
+  },
+  "Setup couldn't be finished.": {
+    "source": "Setup couldn't be finished.",
+    "status": "machine",
+    "text": "Impossible de terminer la configuration."
+  },
+  "Share Analytics": {
+    "source": "Share Analytics",
+    "status": "machine",
+    "text": "Partager les analyses"
+  },
+  "Share usage data and crash reports to help improve Financisto": {
+    "source": "Share usage data and crash reports to help improve Financisto",
+    "status": "machine",
+    "text": "Partager des données d’utilisation et des rapports de plantage pour aider à améliorer Financisto"
+  },
+  "Short Code": {
+    "source": "Short Code",
+    "status": "machine",
+    "text": "Code court"
+  },
+  "Show Category in Transfers": {
+    "source": "Show Category in Transfers",
+    "status": "machine",
+    "text": "Afficher la catégorie dans les virements"
+  },
+  "Show Location": {
+    "source": "Show Location",
+    "status": "machine",
+    "text": "Afficher le lieu"
+  },
+  "Show Payee": {
+    "source": "Show Payee",
+    "status": "machine",
+    "text": "Afficher le tiers"
+  },
+  "Show Tip": {
+    "source": "Show Tip",
+    "status": "machine",
+    "text": "Afficher l’astuce"
+  },
+  "Sign in again to import documents.": {
+    "source": "Sign in again to import documents.",
+    "status": "machine",
+    "text": "Reconnectez-vous pour importer des documents."
+  },
+  "Sign in before syncing.": {
+    "source": "Sign in before syncing.",
+    "status": "machine",
+    "text": "Connectez-vous avant de synchroniser."
+  },
+  "Sign-in failed (%lld): %@": {
+    "source": "Sign-in failed (%1$lld): %2$@",
+    "status": "machine",
+    "text": "Échec de la connexion (%1$lld) : %2$@"
+  },
+  "Signing out failed.": {
+    "source": "Signing out failed.",
+    "status": "machine",
+    "text": "Échec de la déconnexion."
+  },
+  "Some changes on this device haven't reached the server. Log out anyway and lose them?": {
+    "source": "Some changes on this device haven't reached the server. Log out anyway and lose them?",
+    "status": "machine",
+    "text": "Certaines modifications de cet appareil n’ont pas atteint le serveur. Se déconnecter quand même et les perdre ?"
+  },
+  "Sort": {
+    "source": "Sort",
+    "status": "machine",
+    "text": "Trier"
+  },
+  "Sort Alphabetically": {
+    "source": "Sort Alphabetically",
+    "status": "machine",
+    "text": "Trier par ordre alphabétique"
+  },
+  "Sort Order": {
+    "source": "Sort Order",
+    "status": "machine",
+    "text": "Ordre de tri"
+  },
+  "Sort Subcategories A–Z": {
+    "source": "Sort Subcategories A–Z",
+    "status": "machine",
+    "text": "Trier les sous-catégories par ordre alphabétique"
+  },
+  "Source": {
+    "source": "Source",
+    "status": "machine",
+    "text": "Source"
+  },
+  "Speak": {
+    "source": "Speak",
+    "status": "machine",
+    "text": "Parler"
+  },
+  "Speech recognition isn't available for this language on this iPhone. Type instead.": {
+    "source": "Speech recognition isn't available for this language on this iPhone. Type instead.",
+    "status": "machine",
+    "text": "La reconnaissance vocale n’est pas disponible pour cette langue sur cet iPhone. Saisissez le texte."
+  },
+  "Speech recognition stopped. Tap to try again, or type.": {
+    "source": "Speech recognition stopped. Tap to try again, or type.",
+    "status": "machine",
+    "text": "La reconnaissance vocale s’est arrêtée. Touchez pour réessayer ou saisissez le texte."
+  },
+  "Split": {
+    "source": "Split",
+    "status": "machine",
+    "text": "Ventilation"
+  },
+  "Splits must equal the transaction amount": {
+    "source": "Splits must equal the transaction amount",
+    "status": "machine",
+    "text": "Le total des ventilations doit être égal au montant de la transaction"
+  },
+  "Spoken Language": {
+    "source": "Spoken Language",
+    "status": "machine",
+    "text": "Langue parlée"
+  },
+  "Start Date": {
+    "source": "Start Date",
+    "status": "machine",
+    "text": "Date de début"
+  },
+  "Statement": {
+    "source": "Statement",
+    "status": "machine",
+    "text": "Relevé"
+  },
+  "Status": {
+    "source": "Status",
+    "status": "machine",
+    "text": "Statut"
+  },
+  "Stop Listening": {
+    "source": "Stop Listening",
+    "status": "machine",
+    "text": "Arrêter l’écoute"
+  },
+  "Stopped.": {
+    "source": "Stopped.",
+    "status": "machine",
+    "text": "Interrompu."
+  },
+  "Stops on date": {
+    "source": "Stops on date",
+    "status": "machine",
+    "text": "S’arrête à une date"
+  },
+  "Summary": {
+    "source": "Summary",
+    "status": "machine",
+    "text": "Résumé"
+  },
+  "Support": {
+    "source": "Support",
+    "status": "machine",
+    "text": "Assistance"
+  },
+  "Symbol": {
+    "source": "Symbol",
+    "status": "machine",
+    "text": "Symbole"
+  },
+  "Symbol Format": {
+    "source": "Symbol Format",
+    "status": "machine",
+    "text": "Position du symbole"
+  },
+  "Sync Complete": {
+    "source": "Sync Complete",
+    "status": "machine",
+    "text": "Synchronisation terminée"
+  },
+  "Sync Failed": {
+    "source": "Sync Failed",
+    "status": "machine",
+    "text": "Échec de la synchronisation"
+  },
+  "Sync Now": {
+    "source": "Sync Now",
+    "status": "machine",
+    "text": "Synchroniser"
+  },
+  "Sync failed, so the document cannot be matched to your accounts. %@": {
+    "source": "Sync failed, so the document cannot be matched to your accounts. %@",
+    "status": "machine",
+    "text": "La synchronisation a échoué : le document ne peut pas être associé à vos comptes. %@"
+  },
+  "Sync failed, so the transaction cannot be matched to your accounts. %@": {
+    "source": "Sync failed, so the transaction cannot be matched to your accounts. %@",
+    "status": "machine",
+    "text": "La synchronisation a échoué : la transaction ne peut pas être associée à vos comptes. %@"
+  },
+  "Synced %@": {
+    "source": "Synced %@",
+    "status": "machine",
+    "text": "Synchronisé %@"
+  },
+  "Synced just now": {
+    "source": "Synced just now",
+    "status": "machine",
+    "text": "Synchronisé à l’instant"
+  },
+  "Syncing your data…": {
+    "source": "Syncing your data…",
+    "status": "machine",
+    "text": "Synchronisation de vos données…"
+  },
+  "Syncing…": {
+    "source": "Syncing…",
+    "status": "machine",
+    "text": "Synchronisation…"
+  },
+  "TOTAL IN HOME CURRENCY": {
+    "source": "TOTAL IN HOME CURRENCY",
+    "status": "machine",
+    "text": "TOTAL EN DEVISE PRINCIPALE"
+  },
+  "Take Next Photo": {
+    "source": "Take Next Photo",
+    "status": "machine",
+    "text": "Prendre la photo suivante"
+  },
+  "Take Photo": {
+    "source": "Take Photo",
+    "status": "machine",
+    "text": "Prendre une photo"
+  },
+  "Tap + to add your first attribute.": {
+    "source": "Tap + to add your first attribute.",
+    "status": "machine",
+    "text": "Touchez + pour ajouter votre premier attribut."
+  },
+  "Tap + to add your first category.": {
+    "source": "Tap + to add your first category.",
+    "status": "machine",
+    "text": "Touchez + pour ajouter votre première catégorie."
+  },
+  "Tap + to add your first currency.": {
+    "source": "Tap + to add your first currency.",
+    "status": "machine",
+    "text": "Touchez + pour ajouter votre première devise."
+  },
+  "Tap + to add your first location.": {
+    "source": "Tap + to add your first location.",
+    "status": "machine",
+    "text": "Touchez + pour ajouter votre premier lieu."
+  },
+  "Tap + to add your first payee.": {
+    "source": "Tap + to add your first payee.",
+    "status": "machine",
+    "text": "Touchez + pour ajouter votre premier tiers."
+  },
+  "Tap + to add your first project.": {
+    "source": "Tap + to add your first project.",
+    "status": "machine",
+    "text": "Touchez + pour ajouter votre premier projet."
+  },
+  "Tap + to create a new template, or save an existing transaction as a template from the Transactions tab.": {
+    "source": "Tap + to create a new template, or save an existing transaction as a template from the Transactions tab.",
+    "status": "machine",
+    "text": "Touchez + pour créer un modèle, ou enregistrez une transaction existante comme modèle depuis l’onglet Transactions."
+  },
+  "Tap + to create a recurring transaction template.": {
+    "source": "Tap + to create a recurring transaction template.",
+    "status": "machine",
+    "text": "Touchez + pour créer un modèle de transaction récurrente."
+  },
+  "Tap + to create your first budget.": {
+    "source": "Tap + to create your first budget.",
+    "status": "machine",
+    "text": "Touchez + pour créer votre premier budget."
+  },
+  "Tap + to record your first transaction.": {
+    "source": "Tap + to record your first transaction.",
+    "status": "machine",
+    "text": "Touchez + pour saisir votre première transaction."
+  },
+  "Tap to speak, or tap the text to type.": {
+    "source": "Tap to speak, or tap the text to type.",
+    "status": "machine",
+    "text": "Touchez pour parler ou touchez le texte pour le saisir."
+  },
+  "Template Name": {
+    "source": "Template Name",
+    "status": "machine",
+    "text": "Nom du modèle"
+  },
+  "Template Saved": {
+    "source": "Template Saved",
+    "status": "machine",
+    "text": "Modèle enregistré"
+  },
+  "Templates": {
+    "source": "Templates",
+    "status": "machine",
+    "text": "Modèles"
+  },
+  "Terms of Use": {
+    "source": "Terms of Use",
+    "status": "machine",
+    "text": "Conditions d’utilisation"
+  },
+  "Text": {
+    "source": "Text",
+    "status": "machine",
+    "text": "Texte"
+  },
+  "The account was not deleted. Check the connection and try again.": {
+    "source": "The account was not deleted. Check the connection and try again.",
+    "status": "machine",
+    "text": "Le compte n’a pas été supprimé. Vérifiez la connexion et réessayez."
+  },
+  "The connection was interrupted. Try again.": {
+    "source": "The connection was interrupted. Try again.",
+    "status": "machine",
+    "text": "La connexion a été interrompue. Réessayez."
+  },
+  "The database couldn't be updated for this version of the app. To keep your data safe, the app stays closed and nothing is synced.": {
+    "source": "The database couldn't be updated for this version of the app. To keep your data safe, the app stays closed and nothing is synced.",
+    "status": "machine",
+    "text": "La base de données n’a pas pu être mise à jour pour cette version de l’app. Pour protéger vos données, l’app reste fermée et rien n’est synchronisé."
+  },
+  "The document could not be read.": {
+    "source": "The document could not be read.",
+    "status": "machine",
+    "text": "Le document n’a pas pu être lu."
+  },
+  "The import failed. Try again.": {
+    "source": "The import failed. Try again.",
+    "status": "machine",
+    "text": "L’importation a échoué. Réessayez."
+  },
+  "The operations do not match the statement's balances; some may be missing or misread.": {
+    "source": "The operations do not match the statement's balances; some may be missing or misread.",
+    "status": "machine",
+    "text": "Les opérations ne correspondent pas aux soldes du relevé ; certaines manquent peut-être ou ont été mal lues."
+  },
+  "The operations match the statement's balances.": {
+    "source": "The operations match the statement's balances.",
+    "status": "machine",
+    "text": "Les opérations correspondent aux soldes du relevé."
+  },
+  "The photo could not be taken. Try again.": {
+    "source": "The photo could not be taken. Try again.",
+    "status": "machine",
+    "text": "La photo n’a pas pu être prise. Réessayez."
+  },
+  "The photos don't look like one receipt. Import each receipt on its own.": {
+    "source": "The photos don't look like one receipt. Import each receipt on its own.",
+    "status": "machine",
+    "text": "Ces photos ne semblent pas provenir d’un même reçu. Importez chaque reçu séparément."
+  },
+  "The secure sign-in window could not be opened.": {
+    "source": "The secure sign-in window could not be opened.",
+    "status": "machine",
+    "text": "La fenêtre de connexion sécurisée n’a pas pu s’ouvrir."
+  },
+  "The server address in Settings → Sync is not valid.": {
+    "source": "The server address in Settings → Sync is not valid.",
+    "status": "machine",
+    "text": "L’adresse du serveur dans Réglages → Synchronisation n’est pas valide."
+  },
+  "The server could not import this device's data: %@": {
+    "source": "The server could not import this device's data: %@",
+    "status": "machine",
+    "text": "Le serveur n’a pas pu importer les données de cet appareil : %@"
+  },
+  "The server did not accept the sign-in. Sign in again.": {
+    "source": "The server did not accept the sign-in. Sign in again.",
+    "status": "machine",
+    "text": "Le serveur n’a pas accepté la connexion. Reconnectez-vous."
+  },
+  "The server did not finish importing this device's data in time.": {
+    "source": "The server did not finish importing this device's data in time.",
+    "status": "machine",
+    "text": "Le serveur n’a pas terminé à temps l’importation des données de cet appareil."
+  },
+  "The server didn't accept a change made on this device. Last synced: %@.": {
+    "source": "The server didn't accept a change made on this device. Last synced: %@.",
+    "status": "machine",
+    "text": "Le serveur a refusé une modification faite sur cet appareil. Dernière synchronisation : %@."
+  },
+  "The server failed (HTTP %lld). Try again later.": {
+    "source": "The server failed (HTTP %lld). Try again later.",
+    "status": "machine",
+    "text": "Erreur du serveur (HTTP %lld). Réessayez plus tard."
+  },
+  "The server rejected the request (HTTP %lld).": {
+    "source": "The server rejected the request (HTTP %lld).",
+    "status": "machine",
+    "text": "Le serveur a refusé la requête (HTTP %lld)."
+  },
+  "The server rejected the request (HTTP %lld): %@": {
+    "source": "The server rejected the request (HTTP %1$lld): %2$@",
+    "status": "machine",
+    "text": "Le serveur a refusé la requête (HTTP %1$lld) : %2$@"
+  },
+  "The server sent a response the app could not read.": {
+    "source": "The server sent a response the app could not read.",
+    "status": "machine",
+    "text": "Le serveur a envoyé une réponse que l’app n’a pas pu lire."
+  },
+  "The session could not be saved securely (Keychain error %d).": {
+    "source": "The session could not be saved securely (Keychain error %d).",
+    "status": "machine",
+    "text": "La session n’a pas pu être enregistrée de manière sécurisée (erreur du trousseau %d)."
+  },
+  "The sign-in response did not match this request. Please try again.": {
+    "source": "The sign-in response did not match this request. Please try again.",
+    "status": "machine",
+    "text": "La réponse de connexion ne correspond pas à cette requête. Veuillez réessayer."
+  },
+  "The sign-in response was not valid. Please try again.": {
+    "source": "The sign-in response was not valid. Please try again.",
+    "status": "machine",
+    "text": "La réponse de connexion n’était pas valide. Veuillez réessayer."
+  },
+  "The sign-in response was not valid: %@.": {
+    "source": "The sign-in response was not valid: %@.",
+    "status": "machine",
+    "text": "La réponse de connexion n’était pas valide : %@."
+  },
+  "The statement closes on the closing day; the payment is due on the payment day.": {
+    "source": "The statement closes on the closing day; the payment is due on the payment day.",
+    "status": "machine",
+    "text": "Le relevé est arrêté le jour d’arrêté ; le paiement est dû le jour de prélèvement."
+  },
+  "The sync server could not be reached.": {
+    "source": "The sync server could not be reached.",
+    "status": "machine",
+    "text": "Le serveur de synchronisation est injoignable."
+  },
+  "The sync tables are missing: the database migration has not run.": {
+    "source": "The sync tables are missing: the database migration has not run.",
+    "status": "machine",
+    "text": "Les tables de synchronisation sont absentes : la migration de la base de données n’a pas été exécutée."
+  },
+  "The transaction is saved on this device and synced as usual.": {
+    "source": "The transaction is saved on this device and synced as usual.",
+    "status": "machine",
+    "text": "La transaction est enregistrée sur cet appareil et synchronisée normalement."
+  },
+  "The transactions are saved on this device and synced as usual.": {
+    "source": "The transactions are saved on this device and synced as usual.",
+    "status": "machine",
+    "text": "Les transactions sont enregistrées sur cet appareil et synchronisées normalement."
+  },
+  "The upload did not finish. Try again.": {
+    "source": "The upload did not finish. Try again.",
+    "status": "machine",
+    "text": "L’envoi n’a pas abouti. Réessayez."
+  },
+  "The upload failed. Try again.": {
+    "source": "The upload failed. Try again.",
+    "status": "machine",
+    "text": "L’envoi a échoué. Réessayez."
+  },
+  "There are no market rates for this currency: add a rate in Settings → Exchange Rates.": {
+    "source": "There are no market rates for this currency: add a rate in Settings → Exchange Rates.",
+    "status": "machine",
+    "text": "Aucun taux du marché pour cette devise : ajoutez un taux dans Réglages → Taux de change."
+  },
+  "There are no market rates for this pair.": {
+    "source": "There are no market rates for this pair.",
+    "status": "machine",
+    "text": "Aucun taux du marché pour cette paire."
+  },
+  "There is no market rate for this date.": {
+    "source": "There is no market rate for this date.",
+    "status": "machine",
+    "text": "Aucun taux du marché pour cette date."
+  },
+  "These photos don't look like parts of one receipt or one statement. Try again with clearer photos.": {
+    "source": "These photos don't look like parts of one receipt or one statement. Try again with clearer photos.",
+    "status": "machine",
+    "text": "Ces photos ne semblent pas faire partie d’un même reçu ou relevé. Réessayez avec des photos plus nettes."
+  },
+  "These screenshots are from different accounts. Import each account on its own.": {
+    "source": "These screenshots are from different accounts. Import each account on its own.",
+    "status": "machine",
+    "text": "Ces captures d’écran proviennent de comptes différents. Importez chaque compte séparément."
+  },
+  "These words don't describe a transaction. Say what you paid or received, how much, and from which account.": {
+    "source": "These words don't describe a transaction. Say what you paid or received, how much, and from which account.",
+    "status": "machine",
+    "text": "Ces mots ne décrivent aucune transaction. Dites ce que vous avez payé ou reçu, combien et depuis quel compte."
+  },
+  "This CSV file is larger than 10 MB.": {
+    "source": "This CSV file is larger than 10 MB.",
+    "status": "machine",
+    "text": "Ce fichier CSV dépasse 10 Mo."
+  },
+  "This Entry": {
+    "source": "This Entry",
+    "status": "machine",
+    "text": "Cette période"
+  },
+  "This PDF is larger than 50 MB.": {
+    "source": "This PDF is larger than 50 MB.",
+    "status": "machine",
+    "text": "Ce PDF dépasse 50 Mo."
+  },
+  "This QIF file is larger than 10 MB.": {
+    "source": "This QIF file is larger than 10 MB.",
+    "status": "machine",
+    "text": "Ce fichier QIF dépasse 10 Mo."
+  },
+  "This account has been deleted.": {
+    "source": "This account has been deleted.",
+    "status": "machine",
+    "text": "Ce compte a été supprimé."
+  },
+  "This attribute is used by categories or transactions. Remove it from those first.": {
+    "source": "This attribute is used by categories or transactions. Remove it from those first.",
+    "status": "machine",
+    "text": "Cet attribut est utilisé par des catégories ou des transactions. Retirez-le d’abord de celles-ci."
+  },
+  "This cannot be undone.": {
+    "source": "This cannot be undone.",
+    "status": "machine",
+    "text": "Cette action est irréversible."
+  },
+  "This cannot be undone. Running balances will be recalculated.": {
+    "source": "This cannot be undone. Running balances will be recalculated.",
+    "status": "machine",
+    "text": "Cette action est irréversible. Les soldes progressifs seront recalculés."
+  },
+  "This category has subcategories. Delete them first.": {
+    "source": "This category has subcategories. Delete them first.",
+    "status": "machine",
+    "text": "Cette catégorie contient des sous-catégories. Supprimez-les d’abord."
+  },
+  "This category is used by transactions.": {
+    "source": "This category is used by transactions.",
+    "status": "machine",
+    "text": "Cette catégorie est utilisée par des transactions."
+  },
+  "This currency is used by %lld accounts. Remove the currency from those accounts first.": {
+    "source": {
+      "one": "This currency is used by %lld account. Remove the currency from that account first.",
+      "other": "This currency is used by %lld accounts. Remove the currency from those accounts first."
+    },
+    "status": "machine",
+    "text": {
+      "many": "Cette devise est utilisée par %lld comptes. Retirez d’abord la devise de ces comptes.",
+      "one": "Cette devise est utilisée par %lld compte. Retirez d’abord la devise de ce compte.",
+      "other": "Cette devise est utilisée par %lld comptes. Retirez d’abord la devise de ces comptes."
+    }
+  },
+  "This document can't be imported yet.": {
+    "source": "This document can't be imported yet.",
+    "status": "machine",
+    "text": "Ce document ne peut pas encore être importé."
+  },
+  "This document is too long to import at once: at most 20 pages, or about 150 statement lines.": {
+    "source": "This document is too long to import at once: at most 20 pages, or about 150 statement lines.",
+    "status": "machine",
+    "text": "Ce document est trop long pour être importé en une fois : 20 pages au maximum, ou environ 150 lignes de relevé."
+  },
+  "This doesn't look like a receipt or a statement.": {
+    "source": "This doesn't look like a receipt or a statement.",
+    "status": "machine",
+    "text": "Ceci ne ressemble ni à un reçu ni à un relevé."
+  },
+  "This file could not be read.": {
+    "source": "This file could not be read.",
+    "status": "machine",
+    "text": "Ce fichier n’a pas pu être lu."
+  },
+  "This file has several accounts. Import each account on its own.": {
+    "source": "This file has several accounts. Import each account on its own.",
+    "status": "machine",
+    "text": "Ce fichier contient plusieurs comptes. Importez chaque compte séparément."
+  },
+  "This image could not be read.": {
+    "source": "This image could not be read.",
+    "status": "machine",
+    "text": "Cette image n’a pas pu être lue."
+  },
+  "This kind of file cannot be imported.": {
+    "source": "This kind of file cannot be imported.",
+    "status": "machine",
+    "text": "Ce type de fichier ne peut pas être importé."
+  },
+  "This payee is used by transactions. Remove it from those transactions first.": {
+    "source": "This payee is used by transactions. Remove it from those transactions first.",
+    "status": "machine",
+    "text": "Ce tiers est utilisé par des transactions. Retirez-le d’abord de ces transactions."
+  },
+  "This project is used by transactions. Remove it from those transactions first.": {
+    "source": "This project is used by transactions. Remove it from those transactions first.",
+    "status": "machine",
+    "text": "Ce projet est utilisé par des transactions. Retirez-le d’abord de ces transactions."
+  },
+  "This statement has too many operations to import at once: %lld. The limit is %lld.": {
+    "source": "This statement has too many operations to import at once: %1$lld. The limit is %2$lld.",
+    "status": "machine",
+    "text": "Ce relevé contient trop d’opérations pour être importé en une fois : %lld. La limite est de %lld."
+  },
+  "This will mark the selected transactions as cleared.": {
+    "source": "This will mark the selected transactions as cleared.",
+    "status": "machine",
+    "text": "Les transactions sélectionnées seront marquées comme comptabilisées."
+  },
+  "This will mark the selected transactions as reconciled.": {
+    "source": "This will mark the selected transactions as reconciled.",
+    "status": "machine",
+    "text": "Les transactions sélectionnées seront marquées comme rapprochées."
+  },
+  "This will permanently delete this scheduled transaction template.": {
+    "source": "This will permanently delete this scheduled transaction template.",
+    "status": "machine",
+    "text": "Ce modèle de transaction planifiée sera définitivement supprimé."
+  },
+  "This will permanently delete this template.": {
+    "source": "This will permanently delete this template.",
+    "status": "machine",
+    "text": "Ce modèle sera définitivement supprimé."
+  },
+  "This will repair account balances and system entities.": {
+    "source": "This will repair account balances and system entities.",
+    "status": "machine",
+    "text": "Les soldes des comptes et les données système seront réparés."
+  },
+  "To": {
+    "source": "To",
+    "status": "machine",
+    "text": "Au"
+  },
+  "To Account": {
+    "source": "To Account",
+    "status": "machine",
+    "text": "Compte de destination"
+  },
+  "To Currency": {
+    "source": "To Currency",
+    "status": "machine",
+    "text": "Devise cible"
+  },
+  "Today": {
+    "source": "Today",
+    "status": "machine",
+    "text": "Aujourd’hui"
+  },
+  "Tomorrow": {
+    "source": "Tomorrow",
+    "status": "machine",
+    "text": "Demain"
+  },
+  "Total": {
+    "source": "Total",
+    "status": "machine",
+    "text": "Total"
+  },
+  "Totals use market rates automatically. Tap + to use your own rates for a pair.": {
+    "source": "Totals use market rates automatically. Tap + to use your own rates for a pair.",
+    "status": "machine",
+    "text": "Les totaux utilisent automatiquement les taux du marché. Touchez + pour utiliser vos propres taux pour une paire."
+  },
+  "Transaction": {
+    "source": "Transaction",
+    "status": "machine",
+    "text": "Transaction"
+  },
+  "Transaction Form": {
+    "source": "Transaction Form",
+    "status": "machine",
+    "text": "Formulaire de transaction"
+  },
+  "Transaction Total": {
+    "source": "Transaction Total",
+    "status": "machine",
+    "text": "Total de la transaction"
+  },
+  "Transaction Total: %@": {
+    "source": "Transaction Total: %@",
+    "status": "machine",
+    "text": "Total de la transaction : %@"
+  },
+  "Transaction Total: Set home currency": {
+    "source": "Transaction Total: Set home currency",
+    "status": "machine",
+    "text": "Total de la transaction : définir la devise principale"
+  },
+  "Transaction saved as a reusable template.": {
+    "source": "Transaction saved as a reusable template.",
+    "status": "machine",
+    "text": "Transaction enregistrée comme modèle réutilisable."
+  },
+  "Transactions": {
+    "source": "Transactions",
+    "status": "machine",
+    "text": "Transactions"
+  },
+  "Transfer": {
+    "source": "Transfer",
+    "status": "machine",
+    "text": "Virement"
+  },
+  "Transfer from %@": {
+    "source": "Transfer from %@",
+    "status": "machine",
+    "text": "Virement depuis %@"
+  },
+  "Transfer to %@": {
+    "source": "Transfer to %@",
+    "status": "machine",
+    "text": "Virement vers %@"
+  },
+  "Try Again": {
+    "source": "Try Again",
+    "status": "machine",
+    "text": "Réessayer"
+  },
+  "Try Another Document": {
+    "source": "Try Another Document",
+    "status": "machine",
+    "text": "Essayer un autre document"
+  },
+  "Try adjusting your filters.": {
+    "source": "Try adjusting your filters.",
+    "status": "machine",
+    "text": "Essayez de modifier vos filtres."
+  },
+  "Type": {
+    "source": "Type",
+    "status": "machine",
+    "text": "Type"
+  },
+  "Type cannot be changed while attribute is in use.": {
+    "source": "Type cannot be changed while attribute is in use.",
+    "status": "machine",
+    "text": "Le type ne peut pas être modifié tant que l’attribut est utilisé."
+  },
+  "Unable to save category. Try again.": {
+    "source": "Unable to save category. Try again.",
+    "status": "machine",
+    "text": "Impossible d’enregistrer la catégorie. Réessayez."
+  },
+  "Unchecked operations are not saved. Operations that look like transactions you already have start unchecked.": {
+    "source": "Unchecked operations are not saved. Operations that look like transactions you already have start unchecked.",
+    "status": "machine",
+    "text": "Les opérations non cochées ne sont pas enregistrées. Les opérations qui ressemblent à des transactions existantes sont décochées au départ."
+  },
+  "Understanding your words…": {
+    "source": "Understanding your words…",
+    "status": "machine",
+    "text": "Analyse de vos mots…"
+  },
+  "Unknown": {
+    "source": "Unknown",
+    "status": "machine",
+    "text": "Inconnu"
+  },
+  "Unknown error": {
+    "source": "Unknown error",
+    "status": "machine",
+    "text": "Erreur inconnue"
+  },
+  "Unreconciled": {
+    "source": "Unreconciled",
+    "status": "machine",
+    "text": "Non rapproché"
+  },
+  "Unsplit": {
+    "source": "Unsplit",
+    "status": "machine",
+    "text": "Non ventilé"
+  },
+  "Update This Transaction": {
+    "source": "Update This Transaction",
+    "status": "machine",
+    "text": "Mettre à jour cette transaction"
+  },
+  "Uploading…": {
+    "source": "Uploading…",
+    "status": "machine",
+    "text": "Envoi…"
+  },
+  "Values": {
+    "source": "Values",
+    "status": "machine",
+    "text": "Valeurs"
+  },
+  "Waiting for server restore…": {
+    "source": "Waiting for server restore…",
+    "status": "machine",
+    "text": "En attente de la restauration du serveur…"
+  },
+  "Waiting to be read…": {
+    "source": "Waiting to be read…",
+    "status": "machine",
+    "text": "En attente de lecture…"
+  },
+  "Week": {
+    "source": "Week",
+    "status": "machine",
+    "text": "Semaine"
+  },
+  "Weekly": {
+    "source": "Weekly",
+    "status": "machine",
+    "text": "Hebdomadaire"
+  },
+  "When off, this account's transactions are left out of totals and reports.": {
+    "source": "When off, this account's transactions are left out of totals and reports.",
+    "status": "machine",
+    "text": "Désactivé, les opérations de ce compte ne comptent ni dans les totaux ni dans les rapports."
+  },
+  "Working…": {
+    "source": "Working…",
+    "status": "machine",
+    "text": "Traitement…"
+  },
+  "Year": {
+    "source": "Year",
+    "status": "machine",
+    "text": "Année"
+  },
+  "Yes": {
+    "source": "Yes",
+    "status": "machine",
+    "text": "Oui"
+  },
+  "Yesterday": {
+    "source": "Yesterday",
+    "status": "machine",
+    "text": "Hier"
+  },
+  "You manage the pairs below: totals use only your rates for them, never market rates. Delete a pair's rates to use market rates again.": {
+    "source": "You manage the pairs below: totals use only your rates for them, never market rates. Delete a pair's rates to use market rates again.",
+    "status": "machine",
+    "text": "Vous gérez les paires ci-dessous : les totaux n’utilisent que vos taux pour elles, jamais les taux du marché. Supprimez les taux d’une paire pour revenir aux taux du marché."
+  },
+  "You manage this pair's rates: add one on or before that date in Settings → Exchange Rates.": {
+    "source": "You manage this pair's rates: add one on or before that date in Settings → Exchange Rates.",
+    "status": "machine",
+    "text": "Vous gérez les taux de cette paire : ajoutez-en un à cette date ou avant dans Réglages → Taux de change."
+  },
+  "You've reached this month's limit for importing documents. Try again next month.": {
+    "source": "You've reached this month's limit for importing documents. Try again next month.",
+    "status": "machine",
+    "text": "Vous avez atteint la limite mensuelle d’importation de documents. Réessayez le mois prochain."
+  },
+  "You've reached today's limit for Say It. Try again tomorrow.": {
+    "source": "You've reached today's limit for Say It. Try again tomorrow.",
+    "status": "machine",
+    "text": "Vous avez atteint la limite du jour pour Dites-le. Réessayez demain."
+  },
+  "You've reached today's limit for importing documents. Try again tomorrow.": {
+    "source": "You've reached today's limit for importing documents. Try again tomorrow.",
+    "status": "machine",
+    "text": "Vous avez atteint la limite quotidienne d’importation de documents. Réessayez demain."
+  },
+  "Your data has been imported successfully.": {
+    "source": "Your data has been imported successfully.",
+    "status": "machine",
+    "text": "Vos données ont été importées."
+  },
+  "[Custom: %@]": {
+    "source": "[Custom: %@]",
+    "status": "machine",
+    "text": "[Personnalisée : %@]"
+  },
+  "category.alcohol": {
+    "source": "Alcohol & Tobacco",
+    "status": "machine",
+    "text": "Alcool et tabac"
+  },
+  "category.alcohol.alcohol": {
+    "source": "Alcohol",
+    "status": "machine",
+    "text": "Alcool"
+  },
+  "category.alcohol.tobacco": {
+    "source": "Tobacco",
+    "status": "machine",
+    "text": "Tabac"
+  },
+  "category.education": {
+    "source": "Education",
+    "status": "machine",
+    "text": "Éducation"
+  },
+  "category.education.supplies": {
+    "source": "Books & Supplies",
+    "status": "machine",
+    "text": "Livres et fournitures"
+  },
+  "category.education.tuition": {
+    "source": "Tuition & Courses",
+    "status": "machine",
+    "text": "Scolarité et cours"
+  },
+  "category.entertainment": {
+    "source": "Entertainment",
+    "status": "machine",
+    "text": "Loisirs"
+  },
+  "category.entertainment.events": {
+    "source": "Events & Tickets",
+    "status": "machine",
+    "text": "Événements et billets"
+  },
+  "category.entertainment.hobbies": {
+    "source": "Hobbies",
+    "status": "machine",
+    "text": "Passe-temps"
+  },
+  "category.entertainment.subscriptions": {
+    "source": "Subscriptions",
+    "status": "machine",
+    "text": "Abonnements"
+  },
+  "category.family": {
+    "source": "Family & Pets",
+    "status": "machine",
+    "text": "Famille et animaux"
+  },
+  "category.family.childcare": {
+    "source": "Childcare",
+    "status": "machine",
+    "text": "Garde d'enfants"
+  },
+  "category.family.kids": {
+    "source": "Kids' Activities",
+    "status": "machine",
+    "text": "Activités des enfants"
+  },
+  "category.family.pets": {
+    "source": "Pets",
+    "status": "machine",
+    "text": "Animaux"
+  },
+  "category.finance": {
+    "source": "Finance",
+    "status": "machine",
+    "text": "Finances"
+  },
+  "category.finance.fees": {
+    "source": "Bank Fees & Interest",
+    "status": "machine",
+    "text": "Frais et intérêts"
+  },
+  "category.finance.fines": {
+    "source": "Fines",
+    "status": "machine",
+    "text": "Amendes"
+  },
+  "category.finance.insurance": {
+    "source": "Insurance",
+    "status": "machine",
+    "text": "Assurances"
+  },
+  "category.finance.taxes": {
+    "source": "Taxes",
+    "status": "machine",
+    "text": "Impôts"
+  },
+  "category.food": {
+    "source": "Food",
+    "status": "machine",
+    "text": "Alimentation"
+  },
+  "category.food.groceries": {
+    "source": "Groceries",
+    "status": "machine",
+    "text": "Courses"
+  },
+  "category.food.restaurants": {
+    "source": "Restaurants & Cafés",
+    "status": "machine",
+    "text": "Restaurants et cafés"
+  },
+  "category.food.takeaway": {
+    "source": "Takeaway & Delivery",
+    "status": "machine",
+    "text": "À emporter et livraison"
+  },
+  "category.gifts": {
+    "source": "Gifts & Donations",
+    "status": "machine",
+    "text": "Cadeaux et dons"
+  },
+  "category.gifts.charity": {
+    "source": "Charity",
+    "status": "machine",
+    "text": "Dons caritatifs"
+  },
+  "category.gifts.gifts": {
+    "source": "Gifts",
+    "status": "machine",
+    "text": "Cadeaux"
+  },
+  "category.health": {
+    "source": "Health & Personal Care",
+    "status": "machine",
+    "text": "Santé et soins"
+  },
+  "category.health.beauty": {
+    "source": "Hair & Beauty",
+    "status": "machine",
+    "text": "Coiffure et beauté"
+  },
+  "category.health.fitness": {
+    "source": "Sport & Fitness",
+    "status": "machine",
+    "text": "Sport et fitness"
+  },
+  "category.health.medical": {
+    "source": "Medical",
+    "status": "machine",
+    "text": "Frais médicaux"
+  },
+  "category.health.pharmacy": {
+    "source": "Pharmacy",
+    "status": "machine",
+    "text": "Pharmacie"
+  },
+  "category.housing": {
+    "source": "Housing",
+    "status": "machine",
+    "text": "Logement"
+  },
+  "category.housing.household": {
+    "source": "Repairs & Household",
+    "status": "machine",
+    "text": "Travaux et équipement"
+  },
+  "category.housing.internet": {
+    "source": "Internet & Phone",
+    "status": "machine",
+    "text": "Internet et téléphone"
+  },
+  "category.housing.mortgage": {
+    "source": "Mortgage",
+    "status": "machine",
+    "text": "Prêt immobilier"
+  },
+  "category.housing.rent": {
+    "source": "Rent",
+    "status": "machine",
+    "text": "Loyer"
+  },
+  "category.housing.utilities": {
+    "source": "Utilities",
+    "status": "machine",
+    "text": "Énergie et eau"
+  },
+  "category.income": {
+    "source": "Income",
+    "status": "machine",
+    "text": "Revenus"
+  },
+  "category.income.bonus": {
+    "source": "Bonus",
+    "status": "machine",
+    "text": "Prime"
+  },
+  "category.income.freelance": {
+    "source": "Freelance & Business",
+    "status": "machine",
+    "text": "Freelance et entreprise"
+  },
+  "category.income.gifts": {
+    "source": "Gifts Received",
+    "status": "machine",
+    "text": "Cadeaux reçus"
+  },
+  "category.income.investments": {
+    "source": "Interest & Dividends",
+    "status": "machine",
+    "text": "Intérêts et dividendes"
+  },
+  "category.income.refunds": {
+    "source": "Refunds",
+    "status": "machine",
+    "text": "Remboursements"
+  },
+  "category.income.rental": {
+    "source": "Rental Income",
+    "status": "machine",
+    "text": "Revenus locatifs"
+  },
+  "category.income.salary": {
+    "source": "Salary",
+    "status": "machine",
+    "text": "Salaire"
+  },
+  "category.shopping": {
+    "source": "Shopping",
+    "status": "machine",
+    "text": "Achats"
+  },
+  "category.shopping.clothing": {
+    "source": "Clothing & Shoes",
+    "status": "machine",
+    "text": "Vêtements et chaussures"
+  },
+  "category.shopping.electronics": {
+    "source": "Electronics",
+    "status": "machine",
+    "text": "Électronique"
+  },
+  "category.transport": {
+    "source": "Transport",
+    "status": "machine",
+    "text": "Transports"
+  },
+  "category.transport.car": {
+    "source": "Car Service & Repairs",
+    "status": "machine",
+    "text": "Entretien et réparations"
+  },
+  "category.transport.fuel": {
+    "source": "Fuel",
+    "status": "machine",
+    "text": "Carburant"
+  },
+  "category.transport.parking": {
+    "source": "Parking & Tolls",
+    "status": "machine",
+    "text": "Parking et péages"
+  },
+  "category.transport.public": {
+    "source": "Public Transport & Taxi",
+    "status": "machine",
+    "text": "Transports en commun et taxi"
+  },
+  "category.travel": {
+    "source": "Travel",
+    "status": "machine",
+    "text": "Voyages"
+  },
+  "category.travel.bookings": {
+    "source": "Tickets & Bookings",
+    "status": "machine",
+    "text": "Billets et réservations"
+  },
+  "category.travel.holiday": {
+    "source": "Holiday Spending",
+    "status": "machine",
+    "text": "Dépenses de vacances"
+  },
+  "day": {
+    "source": "day",
+    "status": "machine",
+    "text": "jour"
+  },
+  "first": {
+    "source": "first",
+    "status": "machine",
+    "text": "premier"
+  },
+  "fourth": {
+    "source": "fourth",
+    "status": "machine",
+    "text": "quatrième"
+  },
+  "home currency": {
+    "source": "home currency",
+    "status": "machine",
+    "text": "devise principale"
+  },
+  "last": {
+    "source": "last",
+    "status": "machine",
+    "text": "dernier"
+  },
+  "never": {
+    "source": "never",
+    "status": "machine",
+    "text": "jamais"
+  },
+  "on the first Friday": {
+    "source": "on the first Friday",
+    "status": "machine",
+    "text": "le premier vendredi"
+  },
+  "on the first Monday": {
+    "source": "on the first Monday",
+    "status": "machine",
+    "text": "le premier lundi"
+  },
+  "on the first Saturday": {
+    "source": "on the first Saturday",
+    "status": "machine",
+    "text": "le premier samedi"
+  },
+  "on the first Sunday": {
+    "source": "on the first Sunday",
+    "status": "machine",
+    "text": "le premier dimanche"
+  },
+  "on the first Thursday": {
+    "source": "on the first Thursday",
+    "status": "machine",
+    "text": "le premier jeudi"
+  },
+  "on the first Tuesday": {
+    "source": "on the first Tuesday",
+    "status": "machine",
+    "text": "le premier mardi"
+  },
+  "on the first Wednesday": {
+    "source": "on the first Wednesday",
+    "status": "machine",
+    "text": "le premier mercredi"
+  },
+  "on the first day": {
+    "source": "on the first day",
+    "status": "machine",
+    "text": "le premier jour"
+  },
+  "on the first weekday": {
+    "source": "on the first weekday",
+    "status": "machine",
+    "text": "le premier jour ouvré"
+  },
+  "on the first weekend day": {
+    "source": "on the first weekend day",
+    "status": "machine",
+    "text": "le premier samedi ou dimanche"
+  },
+  "on the fourth Friday": {
+    "source": "on the fourth Friday",
+    "status": "machine",
+    "text": "le quatrième vendredi"
+  },
+  "on the fourth Monday": {
+    "source": "on the fourth Monday",
+    "status": "machine",
+    "text": "le quatrième lundi"
+  },
+  "on the fourth Saturday": {
+    "source": "on the fourth Saturday",
+    "status": "machine",
+    "text": "le quatrième samedi"
+  },
+  "on the fourth Sunday": {
+    "source": "on the fourth Sunday",
+    "status": "machine",
+    "text": "le quatrième dimanche"
+  },
+  "on the fourth Thursday": {
+    "source": "on the fourth Thursday",
+    "status": "machine",
+    "text": "le quatrième jeudi"
+  },
+  "on the fourth Tuesday": {
+    "source": "on the fourth Tuesday",
+    "status": "machine",
+    "text": "le quatrième mardi"
+  },
+  "on the fourth Wednesday": {
+    "source": "on the fourth Wednesday",
+    "status": "machine",
+    "text": "le quatrième mercredi"
+  },
+  "on the fourth day": {
+    "source": "on the fourth day",
+    "status": "machine",
+    "text": "le quatrième jour"
+  },
+  "on the fourth weekday": {
+    "source": "on the fourth weekday",
+    "status": "machine",
+    "text": "le quatrième jour ouvré"
+  },
+  "on the fourth weekend day": {
+    "source": "on the fourth weekend day",
+    "status": "machine",
+    "text": "le quatrième samedi ou dimanche"
+  },
+  "on the last Friday": {
+    "source": "on the last Friday",
+    "status": "machine",
+    "text": "le dernier vendredi"
+  },
+  "on the last Monday": {
+    "source": "on the last Monday",
+    "status": "machine",
+    "text": "le dernier lundi"
+  },
+  "on the last Saturday": {
+    "source": "on the last Saturday",
+    "status": "machine",
+    "text": "le dernier samedi"
+  },
+  "on the last Sunday": {
+    "source": "on the last Sunday",
+    "status": "machine",
+    "text": "le dernier dimanche"
+  },
+  "on the last Thursday": {
+    "source": "on the last Thursday",
+    "status": "machine",
+    "text": "le dernier jeudi"
+  },
+  "on the last Tuesday": {
+    "source": "on the last Tuesday",
+    "status": "machine",
+    "text": "le dernier mardi"
+  },
+  "on the last Wednesday": {
+    "source": "on the last Wednesday",
+    "status": "machine",
+    "text": "le dernier mercredi"
+  },
+  "on the last day": {
+    "source": "on the last day",
+    "status": "machine",
+    "text": "le dernier jour"
+  },
+  "on the last weekday": {
+    "source": "on the last weekday",
+    "status": "machine",
+    "text": "le dernier jour ouvré"
+  },
+  "on the last weekend day": {
+    "source": "on the last weekend day",
+    "status": "machine",
+    "text": "le dernier samedi ou dimanche"
+  },
+  "on the second Friday": {
+    "source": "on the second Friday",
+    "status": "machine",
+    "text": "le deuxième vendredi"
+  },
+  "on the second Monday": {
+    "source": "on the second Monday",
+    "status": "machine",
+    "text": "le deuxième lundi"
+  },
+  "on the second Saturday": {
+    "source": "on the second Saturday",
+    "status": "machine",
+    "text": "le deuxième samedi"
+  },
+  "on the second Sunday": {
+    "source": "on the second Sunday",
+    "status": "machine",
+    "text": "le deuxième dimanche"
+  },
+  "on the second Thursday": {
+    "source": "on the second Thursday",
+    "status": "machine",
+    "text": "le deuxième jeudi"
+  },
+  "on the second Tuesday": {
+    "source": "on the second Tuesday",
+    "status": "machine",
+    "text": "le deuxième mardi"
+  },
+  "on the second Wednesday": {
+    "source": "on the second Wednesday",
+    "status": "machine",
+    "text": "le deuxième mercredi"
+  },
+  "on the second day": {
+    "source": "on the second day",
+    "status": "machine",
+    "text": "le deuxième jour"
+  },
+  "on the second weekday": {
+    "source": "on the second weekday",
+    "status": "machine",
+    "text": "le deuxième jour ouvré"
+  },
+  "on the second weekend day": {
+    "source": "on the second weekend day",
+    "status": "machine",
+    "text": "le deuxième samedi ou dimanche"
+  },
+  "on the third Friday": {
+    "source": "on the third Friday",
+    "status": "machine",
+    "text": "le troisième vendredi"
+  },
+  "on the third Monday": {
+    "source": "on the third Monday",
+    "status": "machine",
+    "text": "le troisième lundi"
+  },
+  "on the third Saturday": {
+    "source": "on the third Saturday",
+    "status": "machine",
+    "text": "le troisième samedi"
+  },
+  "on the third Sunday": {
+    "source": "on the third Sunday",
+    "status": "machine",
+    "text": "le troisième dimanche"
+  },
+  "on the third Thursday": {
+    "source": "on the third Thursday",
+    "status": "machine",
+    "text": "le troisième jeudi"
+  },
+  "on the third Tuesday": {
+    "source": "on the third Tuesday",
+    "status": "machine",
+    "text": "le troisième mardi"
+  },
+  "on the third Wednesday": {
+    "source": "on the third Wednesday",
+    "status": "machine",
+    "text": "le troisième mercredi"
+  },
+  "on the third day": {
+    "source": "on the third day",
+    "status": "machine",
+    "text": "le troisième jour"
+  },
+  "on the third weekday": {
+    "source": "on the third weekday",
+    "status": "machine",
+    "text": "le troisième jour ouvré"
+  },
+  "on the third weekend day": {
+    "source": "on the third weekend day",
+    "status": "machine",
+    "text": "le troisième samedi ou dimanche"
+  },
+  "recurrence.monthlyOnDay": {
+    "source": "%1$@ %2$@",
+    "status": "machine",
+    "text": "%1$@ %2$@"
+  },
+  "second": {
+    "source": "second",
+    "status": "machine",
+    "text": "deuxième"
+  },
+  "third": {
+    "source": "third",
+    "status": "machine",
+    "text": "troisième"
+  },
+  "unknown date": {
+    "source": "unknown date",
+    "status": "machine",
+    "text": "date inconnue"
+  },
+  "via %@": {
+    "source": "via %@",
+    "status": "machine",
+    "text": "via %@"
+  },
+  "weekday": {
+    "source": "weekday",
+    "status": "machine",
+    "text": "jour ouvré"
+  },
+  "weekend day": {
+    "source": "weekend day",
+    "status": "machine",
+    "text": "jour de week-end"
+  }
+}

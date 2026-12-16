@@ -1,0 +1,150 @@
+{
+  "style": "Informal du, as in Apple's Norwegian (Bokmål) iOS. Buttons use the imperative (Lagre, Slett, Avbryt), confirmation questions the infinitive (Slette budsjettet?); labels are in sentence case and prefer the shorter word where room is tight.",
+  "terms": {
+    "account": {
+      "note": "A place money is kept: bank account, card, cash, and so on",
+      "translation": "konto"
+    },
+    "assets": {
+      "translation": "eiendeler"
+    },
+    "attribute": {
+      "note": "A custom field the user adds to a category",
+      "translation": "attributt"
+    },
+    "backup": {
+      "note": "Noun: a saved copy of the user's data",
+      "translation": "sikkerhetskopi"
+    },
+    "balance": {
+      "note": "The amount in an account",
+      "translation": "saldo"
+    },
+    "budget": {
+      "note": "A spending limit for a period",
+      "translation": "budsjett"
+    },
+    "card issuer": {
+      "note": "The card's brand, such as Visa or Mastercard",
+      "translation": "kortutsteder"
+    },
+    "cash": {
+      "translation": "kontanter"
+    },
+    "category": {
+      "note": "Spending or income group, may be nested",
+      "translation": "kategori"
+    },
+    "cleared": {
+      "note": "Transaction status: the bank has processed it",
+      "translation": "bokført"
+    },
+    "credit card": {
+      "translation": "kredittkort"
+    },
+    "credit limit": {
+      "translation": "kredittgrense"
+    },
+    "currency": {
+      "translation": "valuta"
+    },
+    "debit card": {
+      "translation": "debetkort"
+    },
+    "exchange rate": {
+      "translation": "valutakurs"
+    },
+    "expense": {
+      "translation": "utgift"
+    },
+    "filter": {
+      "translation": "filter"
+    },
+    "income": {
+      "translation": "inntekt"
+    },
+    "liabilities": {
+      "translation": "gjeld"
+    },
+    "location": {
+      "note": "Where a transaction happened",
+      "translation": "sted"
+    },
+    "net worth": {
+      "note": "Assets minus liabilities",
+      "translation": "nettoformue"
+    },
+    "opening balance": {
+      "note": "The amount an account starts with",
+      "translation": "startsaldo"
+    },
+    "payee": {
+      "note": "Who was paid, or who paid the user",
+      "translation": "motpart"
+    },
+    "pending": {
+      "note": "Transaction status: not yet processed",
+      "translation": "ventende"
+    },
+    "project": {
+      "note": "A user-defined tag that groups transactions across categories",
+      "translation": "prosjekt"
+    },
+    "receipt": {
+      "note": "Proof of a purchase, from a shop",
+      "translation": "kvittering"
+    },
+    "reconcile": {
+      "note": "Verb: confirm a transaction against the bank's statement",
+      "translation": "avstemme"
+    },
+    "reconciled": {
+      "note": "Transaction status: confirmed against a statement",
+      "translation": "avstemt"
+    },
+    "recurring": {
+      "note": "Adjective: repeating on a schedule",
+      "translation": "gjentakende"
+    },
+    "report": {
+      "note": "A chart or summary of spending",
+      "translation": "rapport"
+    },
+    "restore": {
+      "note": "Verb: bring data back from a backup",
+      "translation": "gjenopprette"
+    },
+    "scheduled": {
+      "note": "Adjective: a transaction set to happen at a future date",
+      "translation": "planlagt"
+    },
+    "split": {
+      "note": "Noun: one transaction divided across several categories",
+      "translation": "oppdeling"
+    },
+    "statement": {
+      "note": "A document from the bank listing transactions",
+      "translation": "kontoutskrift"
+    },
+    "sync": {
+      "note": "Keeping data the same across the user's devices",
+      "translation": "synkronisering"
+    },
+    "template": {
+      "note": "A saved transaction to reuse",
+      "translation": "mal"
+    },
+    "transaction": {
+      "note": "One recorded money movement",
+      "translation": "transaksjon"
+    },
+    "transfer": {
+      "note": "Noun: money moved between two of the user's own accounts",
+      "translation": "overføring"
+    },
+    "unreconciled": {
+      "note": "Transaction status: not yet confirmed",
+      "translation": "ikke avstemt"
+    }
+  }
+}

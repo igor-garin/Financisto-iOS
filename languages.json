@@ -1,0 +1,21 @@
+{
+  "ca": {"english": "Catalan", "native": "Català", "plurals": ["one", "many", "other"]},
+  "cs": {"english": "Czech", "native": "Čeština", "plurals": ["one", "few", "many", "other"]},
+  "da": {"english": "Danish", "native": "Dansk", "plurals": ["one", "other"]},
+  "de": {"english": "German", "native": "Deutsch", "plurals": ["one", "other"]},
+  "es": {"english": "Spanish", "native": "Español", "plurals": ["one", "many", "other"]},
+  "fr": {"english": "French", "native": "Français", "plurals": ["one", "many", "other"]},
+  "hu": {"english": "Hungarian", "native": "Magyar", "plurals": ["one", "other"]},
+  "it": {"english": "Italian", "native": "Italiano", "plurals": ["one", "many", "other"]},
+  "ko": {"english": "Korean", "native": "한국어", "plurals": ["other"]},
+  "nb": {"english": "Norwegian Bokmål", "native": "Norsk bokmål", "plurals": ["one", "other"]},
+  "pl": {"english": "Polish", "native": "Polski", "plurals": ["one", "few", "many", "other"]},
+  "pt-BR": {"english": "Portuguese (Brazil)", "native": "Português (Brasil)", "plurals": ["one", "many", "other"]},
+  "pt-PT": {"english": "Portuguese (Portugal)", "native": "Português (Portugal)", "plurals": ["one", "many", "other"]},
+  "ro": {"english": "Romanian", "native": "Română", "plurals": ["one", "few", "other"]},
+  "ru": {"english": "Russian", "native": "Русский", "plurals": ["one", "few", "many", "other"]},
+  "sk": {"english": "Slovak", "native": "Slovenčina", "plurals": ["one", "few", "many", "other"]},
+  "uk": {"english": "Ukrainian", "native": "Українська", "plurals": ["one", "few", "many", "other"]},
+  "zh-Hans": {"english": "Chinese (Simplified)", "native": "简体中文", "plurals": ["other"]},
+  "zh-Hant": {"english": "Chinese (Traditional)", "native": "繁體中文", "plurals": ["other"]}
+}

@@ -1,0 +1,150 @@
+{
+  "style": "Vouvoiement and a neutral register, as in Apple's French iOS; buttons use the infinitive (Enregistrer, Supprimer), titles use sentence case, and a non-breaking space goes before : ; ? ! and inside « ».",
+  "terms": {
+    "account": {
+      "note": "A place money is kept: bank account, card, cash, and so on",
+      "translation": "compte"
+    },
+    "assets": {
+      "translation": "actifs"
+    },
+    "attribute": {
+      "note": "A custom field the user adds to a category",
+      "translation": "attribut"
+    },
+    "backup": {
+      "note": "Noun: a saved copy of the user's data",
+      "translation": "sauvegarde"
+    },
+    "balance": {
+      "note": "The amount in an account",
+      "translation": "solde"
+    },
+    "budget": {
+      "note": "A spending limit for a period",
+      "translation": "budget"
+    },
+    "card issuer": {
+      "note": "The card's brand, such as Visa or Mastercard",
+      "translation": "réseau de la carte"
+    },
+    "cash": {
+      "translation": "espèces"
+    },
+    "category": {
+      "note": "Spending or income group, may be nested",
+      "translation": "catégorie"
+    },
+    "cleared": {
+      "note": "Transaction status: the bank has processed it",
+      "translation": "comptabilisé"
+    },
+    "credit card": {
+      "translation": "carte de crédit"
+    },
+    "credit limit": {
+      "translation": "plafond de crédit"
+    },
+    "currency": {
+      "translation": "devise"
+    },
+    "debit card": {
+      "translation": "carte de débit"
+    },
+    "exchange rate": {
+      "translation": "taux de change"
+    },
+    "expense": {
+      "translation": "dépense"
+    },
+    "filter": {
+      "translation": "filtre"
+    },
+    "income": {
+      "translation": "revenu"
+    },
+    "liabilities": {
+      "translation": "passifs"
+    },
+    "location": {
+      "note": "Where a transaction happened",
+      "translation": "lieu"
+    },
+    "net worth": {
+      "note": "Assets minus liabilities",
+      "translation": "patrimoine net"
+    },
+    "opening balance": {
+      "note": "The amount an account starts with",
+      "translation": "solde initial"
+    },
+    "payee": {
+      "note": "Who was paid, or who paid the user",
+      "translation": "tiers"
+    },
+    "pending": {
+      "note": "Transaction status: not yet processed",
+      "translation": "en attente"
+    },
+    "project": {
+      "note": "A user-defined tag that groups transactions across categories",
+      "translation": "projet"
+    },
+    "receipt": {
+      "note": "Proof of a purchase, from a shop",
+      "translation": "reçu"
+    },
+    "reconcile": {
+      "note": "Verb: confirm a transaction against the bank's statement",
+      "translation": "rapprocher"
+    },
+    "reconciled": {
+      "note": "Transaction status: confirmed against a statement",
+      "translation": "rapproché"
+    },
+    "recurring": {
+      "note": "Adjective: repeating on a schedule",
+      "translation": "récurrent"
+    },
+    "report": {
+      "note": "A chart or summary of spending",
+      "translation": "rapport"
+    },
+    "restore": {
+      "note": "Verb: bring data back from a backup",
+      "translation": "restaurer"
+    },
+    "scheduled": {
+      "note": "Adjective: a transaction set to happen at a future date",
+      "translation": "planifié"
+    },
+    "split": {
+      "note": "Noun: one transaction divided across several categories",
+      "translation": "ventilation"
+    },
+    "statement": {
+      "note": "A document from the bank listing transactions",
+      "translation": "relevé"
+    },
+    "sync": {
+      "note": "Keeping data the same across the user's devices",
+      "translation": "synchronisation"
+    },
+    "template": {
+      "note": "A saved transaction to reuse",
+      "translation": "modèle"
+    },
+    "transaction": {
+      "note": "One recorded money movement",
+      "translation": "transaction"
+    },
+    "transfer": {
+      "note": "Noun: money moved between two of the user's own accounts",
+      "translation": "virement"
+    },
+    "unreconciled": {
+      "note": "Transaction status: not yet confirmed",
+      "translation": "non rapproché"
+    }
+  }
+}

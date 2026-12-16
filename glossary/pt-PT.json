@@ -1,0 +1,150 @@
+{
+  "style": "Formal address without a pronoun, as in Apple's iOS for Portugal (Toque em +, Tente novamente); buttons use the infinitive (Guardar, Apagar, Cancelar). European vocabulary and spelling after the 1990 Agreement: Definições, ficheiro, câmara, fotografia, ecrã, registar, património, eletrónico; progress messages use a + infinitive (A guardar…), and labels use sentence case.",
+  "terms": {
+    "account": {
+      "note": "A place money is kept: bank account, card, cash, and so on",
+      "translation": "conta"
+    },
+    "assets": {
+      "translation": "ativos"
+    },
+    "attribute": {
+      "note": "A custom field the user adds to a category",
+      "translation": "atributo"
+    },
+    "backup": {
+      "note": "Noun: a saved copy of the user's data",
+      "translation": "cópia de segurança"
+    },
+    "balance": {
+      "note": "The amount in an account",
+      "translation": "saldo"
+    },
+    "budget": {
+      "note": "A spending limit for a period",
+      "translation": "orçamento"
+    },
+    "card issuer": {
+      "note": "The card's brand, such as Visa or Mastercard",
+      "translation": "emissor do cartão"
+    },
+    "cash": {
+      "translation": "dinheiro"
+    },
+    "category": {
+      "note": "Spending or income group, may be nested",
+      "translation": "categoria"
+    },
+    "cleared": {
+      "note": "Transaction status: the bank has processed it",
+      "translation": "processada"
+    },
+    "credit card": {
+      "translation": "cartão de crédito"
+    },
+    "credit limit": {
+      "translation": "limite de crédito"
+    },
+    "currency": {
+      "translation": "moeda"
+    },
+    "debit card": {
+      "translation": "cartão de débito"
+    },
+    "exchange rate": {
+      "translation": "taxa de câmbio"
+    },
+    "expense": {
+      "translation": "despesa"
+    },
+    "filter": {
+      "translation": "filtro"
+    },
+    "income": {
+      "translation": "receita"
+    },
+    "liabilities": {
+      "translation": "passivos"
+    },
+    "location": {
+      "note": "Where a transaction happened",
+      "translation": "local"
+    },
+    "net worth": {
+      "note": "Assets minus liabilities",
+      "translation": "património líquido"
+    },
+    "opening balance": {
+      "note": "The amount an account starts with",
+      "translation": "saldo inicial"
+    },
+    "payee": {
+      "note": "Who was paid, or who paid the user",
+      "translation": "contraparte"
+    },
+    "pending": {
+      "note": "Transaction status: not yet processed",
+      "translation": "pendente"
+    },
+    "project": {
+      "note": "A user-defined tag that groups transactions across categories",
+      "translation": "projeto"
+    },
+    "receipt": {
+      "note": "Proof of a purchase, from a shop",
+      "translation": "talão"
+    },
+    "reconcile": {
+      "note": "Verb: confirm a transaction against the bank's statement",
+      "translation": "reconciliar"
+    },
+    "reconciled": {
+      "note": "Transaction status: confirmed against a statement",
+      "translation": "reconciliada"
+    },
+    "recurring": {
+      "note": "Adjective: repeating on a schedule",
+      "translation": "recorrente"
+    },
+    "report": {
+      "note": "A chart or summary of spending",
+      "translation": "relatório"
+    },
+    "restore": {
+      "note": "Verb: bring data back from a backup",
+      "translation": "restaurar"
+    },
+    "scheduled": {
+      "note": "Adjective: a transaction set to happen at a future date",
+      "translation": "agendada"
+    },
+    "split": {
+      "note": "Noun: one transaction divided across several categories",
+      "translation": "divisão"
+    },
+    "statement": {
+      "note": "A document from the bank listing transactions",
+      "translation": "extrato"
+    },
+    "sync": {
+      "note": "Keeping data the same across the user's devices",
+      "translation": "sincronização"
+    },
+    "template": {
+      "note": "A saved transaction to reuse",
+      "translation": "modelo"
+    },
+    "transaction": {
+      "note": "One recorded money movement",
+      "translation": "transação"
+    },
+    "transfer": {
+      "note": "Noun: money moved between two of the user's own accounts",
+      "translation": "transferência"
+    },
+    "unreconciled": {
+      "note": "Transaction status: not yet confirmed",
+      "translation": "não reconciliada"
+    }
+  }
+}

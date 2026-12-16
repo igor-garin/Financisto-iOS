@@ -1,0 +1,17 @@
+{
+  "NSCameraUsageDescription": {
+    "source": "Financisto uses the camera to photograph receipts you import.",
+    "status": "machine",
+    "text": "Financisto používa fotoaparát na fotografovanie účteniek, ktoré importujete."
+  },
+  "NSMicrophoneUsageDescription": {
+    "source": "Financisto listens when you tap the microphone in Say It, to turn what you say into a transaction. What you say is recognised on your iPhone.",
+    "status": "machine",
+    "text": "Financisto počúva, keď vo funkcii Nadiktovať klepnete na mikrofón, aby z toho, čo poviete, vytvoril transakciu. Reč sa rozpoznáva priamo vo vašom iPhone."
+  },
+  "NSSpeechRecognitionUsageDescription": {
+    "source": "Financisto turns what you say in Say It into text on your iPhone.",
+    "status": "machine",
+    "text": "Financisto prevádza to, čo poviete vo funkcii Nadiktovať, na text priamo vo vašom iPhone."
+  }
+}

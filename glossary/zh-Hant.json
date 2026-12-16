@@ -1,0 +1,150 @@
+{
+  "style": "Polite and concise, as in Apple's Traditional Chinese (Taiwan) iOS, with Taiwan vocabulary (帳戶, 檔案, 設定, 儲存, 匯入); use 您 only where a pronoun is needed, and buttons are short verb phrases (儲存, 刪除, 標為已入帳). Use full-width Chinese punctuation, put a space between Chinese and Latin text or numbers as Apple does, and give counts one plural form.",
+  "terms": {
+    "account": {
+      "note": "A place money is kept: bank account, card, cash, and so on",
+      "translation": "帳戶"
+    },
+    "assets": {
+      "translation": "資產"
+    },
+    "attribute": {
+      "note": "A custom field the user adds to a category",
+      "translation": "屬性"
+    },
+    "backup": {
+      "note": "Noun: a saved copy of the user's data",
+      "translation": "備份"
+    },
+    "balance": {
+      "note": "The amount in an account",
+      "translation": "餘額"
+    },
+    "budget": {
+      "note": "A spending limit for a period",
+      "translation": "預算"
+    },
+    "card issuer": {
+      "note": "The card's brand, such as Visa or Mastercard",
+      "translation": "發卡機構"
+    },
+    "cash": {
+      "translation": "現金"
+    },
+    "category": {
+      "note": "Spending or income group, may be nested",
+      "translation": "類別"
+    },
+    "cleared": {
+      "note": "Transaction status: the bank has processed it",
+      "translation": "已入帳"
+    },
+    "credit card": {
+      "translation": "信用卡"
+    },
+    "credit limit": {
+      "translation": "信用額度"
+    },
+    "currency": {
+      "translation": "貨幣"
+    },
+    "debit card": {
+      "translation": "簽帳金融卡"
+    },
+    "exchange rate": {
+      "translation": "匯率"
+    },
+    "expense": {
+      "translation": "支出"
+    },
+    "filter": {
+      "translation": "篩選"
+    },
+    "income": {
+      "translation": "收入"
+    },
+    "liabilities": {
+      "translation": "負債"
+    },
+    "location": {
+      "note": "Where a transaction happened",
+      "translation": "地點"
+    },
+    "net worth": {
+      "note": "Assets minus liabilities",
+      "translation": "淨資產"
+    },
+    "opening balance": {
+      "note": "The amount an account starts with",
+      "translation": "期初餘額"
+    },
+    "payee": {
+      "note": "Who was paid, or who paid the user",
+      "translation": "交易對象"
+    },
+    "pending": {
+      "note": "Transaction status: not yet processed",
+      "translation": "待處理"
+    },
+    "project": {
+      "note": "A user-defined tag that groups transactions across categories",
+      "translation": "專案"
+    },
+    "receipt": {
+      "note": "Proof of a purchase, from a shop",
+      "translation": "收據"
+    },
+    "reconcile": {
+      "note": "Verb: confirm a transaction against the bank's statement",
+      "translation": "對帳"
+    },
+    "reconciled": {
+      "note": "Transaction status: confirmed against a statement",
+      "translation": "已對帳"
+    },
+    "recurring": {
+      "note": "Adjective: repeating on a schedule",
+      "translation": "重複"
+    },
+    "report": {
+      "note": "A chart or summary of spending",
+      "translation": "報表"
+    },
+    "restore": {
+      "note": "Verb: bring data back from a backup",
+      "translation": "回復"
+    },
+    "scheduled": {
+      "note": "Adjective: a transaction set to happen at a future date",
+      "translation": "排程"
+    },
+    "split": {
+      "note": "Noun: one transaction divided across several categories",
+      "translation": "分拆"
+    },
+    "statement": {
+      "note": "A document from the bank listing transactions",
+      "translation": "對帳單"
+    },
+    "sync": {
+      "note": "Keeping data the same across the user's devices",
+      "translation": "同步"
+    },
+    "template": {
+      "note": "A saved transaction to reuse",
+      "translation": "範本"
+    },
+    "transaction": {
+      "note": "One recorded money movement",
+      "translation": "交易"
+    },
+    "transfer": {
+      "note": "Noun: money moved between two of the user's own accounts",
+      "translation": "轉帳"
+    },
+    "unreconciled": {
+      "note": "Transaction status: not yet confirmed",
+      "translation": "未對帳"
+    }
+  }
+}

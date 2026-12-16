@@ -1,0 +1,14 @@
+{
+  "NSCameraUsageDescription": {
+    "comment": "Shown by iOS when the app first asks to use the camera.",
+    "text": "Financisto uses the camera to photograph receipts you import."
+  },
+  "NSMicrophoneUsageDescription": {
+    "comment": "Shown by iOS when the app first asks to use the microphone, for Say It (a transaction described by voice).",
+    "text": "Financisto listens when you tap the microphone in Say It, to turn what you say into a transaction. What you say is recognised on your iPhone."
+  },
+  "NSSpeechRecognitionUsageDescription": {
+    "comment": "Shown by iOS when the app first asks to recognise speech, for Say It (a transaction described by voice).",
+    "text": "Financisto turns what you say in Say It into text on your iPhone."
+  }
+}

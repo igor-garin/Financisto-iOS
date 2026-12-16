@@ -1,0 +1,150 @@
+{
+  "style": "Formal address (vy, lowercase) and the neutral register of Apple's Czech iOS (Klepněte, Vyberte). Buttons and menu items use the infinitive (Uložit, Smazat, Zrušit), confirmation questions too (Smazat rozpočet?); status adjectives agree with transakce (zaúčtovaná, odsouhlasená), and home/default currency is always hlavní měna.",
+  "terms": {
+    "account": {
+      "note": "A place money is kept: bank account, card, cash, and so on",
+      "translation": "účet"
+    },
+    "assets": {
+      "translation": "aktiva"
+    },
+    "attribute": {
+      "note": "A custom field the user adds to a category",
+      "translation": "atribut"
+    },
+    "backup": {
+      "note": "Noun: a saved copy of the user's data",
+      "translation": "záloha"
+    },
+    "balance": {
+      "note": "The amount in an account",
+      "translation": "zůstatek"
+    },
+    "budget": {
+      "note": "A spending limit for a period",
+      "translation": "rozpočet"
+    },
+    "card issuer": {
+      "note": "The card's brand, such as Visa or Mastercard",
+      "translation": "vydavatel karty"
+    },
+    "cash": {
+      "translation": "hotovost"
+    },
+    "category": {
+      "note": "Spending or income group, may be nested",
+      "translation": "kategorie"
+    },
+    "cleared": {
+      "note": "Transaction status: the bank has processed it. The Clear action is Označit jako zaúčtované, never a word for paying",
+      "translation": "zaúčtovaná"
+    },
+    "credit card": {
+      "translation": "kreditní karta"
+    },
+    "credit limit": {
+      "translation": "úvěrový limit"
+    },
+    "currency": {
+      "translation": "měna"
+    },
+    "debit card": {
+      "translation": "debetní karta"
+    },
+    "exchange rate": {
+      "translation": "směnný kurz"
+    },
+    "expense": {
+      "translation": "výdaj"
+    },
+    "filter": {
+      "translation": "filtr"
+    },
+    "income": {
+      "translation": "příjem"
+    },
+    "liabilities": {
+      "translation": "závazky"
+    },
+    "location": {
+      "note": "Where a transaction happened",
+      "translation": "místo"
+    },
+    "net worth": {
+      "note": "Assets minus liabilities",
+      "translation": "čisté jmění"
+    },
+    "opening balance": {
+      "note": "The amount an account starts with",
+      "translation": "počáteční zůstatek"
+    },
+    "payee": {
+      "note": "Who was paid, or who paid the user",
+      "translation": "protistrana"
+    },
+    "pending": {
+      "note": "Transaction status: not yet processed",
+      "translation": "čekající"
+    },
+    "project": {
+      "note": "A user-defined tag that groups transactions across categories",
+      "translation": "projekt"
+    },
+    "receipt": {
+      "note": "Proof of a purchase, from a shop",
+      "translation": "účtenka"
+    },
+    "reconcile": {
+      "note": "Verb: confirm a transaction against the bank's statement",
+      "translation": "odsouhlasit"
+    },
+    "reconciled": {
+      "note": "Transaction status: confirmed against a statement",
+      "translation": "odsouhlasená"
+    },
+    "recurring": {
+      "note": "Adjective: repeating on a schedule",
+      "translation": "opakovaný"
+    },
+    "report": {
+      "note": "A chart or summary of spending",
+      "translation": "přehled"
+    },
+    "restore": {
+      "note": "Verb: bring data back from a backup",
+      "translation": "obnovit"
+    },
+    "scheduled": {
+      "note": "Adjective: a transaction set to happen at a future date",
+      "translation": "plánovaný"
+    },
+    "split": {
+      "note": "Noun: one transaction divided across several categories. One line of it is část (rozdělení)",
+      "translation": "rozdělení"
+    },
+    "statement": {
+      "note": "A document from the bank listing transactions",
+      "translation": "výpis"
+    },
+    "sync": {
+      "note": "Keeping data the same across the user's devices",
+      "translation": "synchronizace"
+    },
+    "template": {
+      "note": "A saved transaction to reuse",
+      "translation": "šablona"
+    },
+    "transaction": {
+      "note": "One recorded money movement",
+      "translation": "transakce"
+    },
+    "transfer": {
+      "note": "Noun: money moved between two of the user's own accounts",
+      "translation": "převod"
+    },
+    "unreconciled": {
+      "note": "Transaction status: not yet confirmed",
+      "translation": "neodsouhlasená"
+    }
+  }
+}
